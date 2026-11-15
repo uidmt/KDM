@@ -308,487 +308,585 @@
 		</div>
 		<!-- ===== END HERO SECTION ===== -->
 
-            <!-- ===== 1B. KDM-IND-CLIENTS-SHOWCASE: INDUSTRY CLIENTS SHOWCASE SECTION ===== -->
-      <section class="kdm-industry-clients-section">
-        <div class="container">
-          <div class="text-center" style="max-width: 900px; margin: 0 auto 35px auto;">
-            <div class="kdm-client-pill-badge">
-              <i class="fa fa-star" style="color: #f59e0b;"></i> TRUSTED BY LEADING ASTROLOGY MOBILE APPS & PLATFORMS
-            </div>
-            <h2 class="kdm-client-main-title">
-              Astrology Mobile Apps &amp; Clients <span class="kdm-blue-gradient">We Have Worked With</span>
-            </h2>
-            <p class="kdm-client-subtitle">
-              From live video/audio consultation apps and automated Kundli platforms to AI-driven horoscope solutions — explore the astrology mobile apps built, scaled, and empowered by <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
-            </p>
-          </div>
+		<!-- ===== 1B. KDM-IND-CLIENTS-SHOWCASE: INDUSTRY CLIENTS SHOWCASE SECTION ===== -->
+		<section class="kdm-industry-clients-section">
+			<div class="container">
+				<div class="text-center" style="max-width: 900px; margin: 0 auto 35px auto;">
+					<div class="kdm-client-pill-badge">
+						<i class="fa fa-star" style="color: #f59e0b;"></i> TRUSTED BY LEADING ASTROLOGY MOBILE APPS &
+						PLATFORMS
+					</div>
+					<h2 class="kdm-client-main-title">
+						Astrology Mobile Apps &amp; Clients <span class="kdm-blue-gradient">We Have Worked With</span>
+					</h2>
+					<p class="kdm-client-subtitle">
+						We have worked for promotion of multiple astrology apps From live video/audio consultation apps
+						and automated Kundli platforms to AI-driven horoscope solutions — explore the astrology mobile
+						apps built, scaled, and promoted by <a href="Default.aspx" class="kdm-brand-link">King of
+							Digital Marketing</a>.
+					</p>
+				</div>
 
-          <!-- Dual Smooth Infinite Ticker / Marquee -->
-          <div class="kdm-client-marquee-wrapper">
-            <!-- Row 1: Left Scroll -->
-            <div class="kdm-client-marquee-track kdm-marquee-left">
-              <div class="kdm-client-marquee-group" style="animation-duration: 21s;">
-                
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroCaller App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroChats App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astroficial AI App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroPush App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astrovedayani App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">JyotishCall App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Kundali Expert App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Life Chakra App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">My Mystic Master App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Prarthana App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Sugandhim Astro App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">YuvaAstro App</span>
-        </div>
-              </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 21s;">
-                
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroCaller App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroChats App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astroficial AI App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroPush App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astrovedayani App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">JyotishCall App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Kundali Expert App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Life Chakra App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">My Mystic Master App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Prarthana App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Sugandhim Astro App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">YuvaAstro App</span>
-        </div>
-              </div>
-            </div>
+				<!-- Dual Smooth Infinite Ticker / Marquee -->
+				<div class="kdm-client-marquee-wrapper">
+					<!-- Row 1: Left Scroll -->
+					<div class="kdm-client-marquee-track kdm-marquee-left">
+						<div class="kdm-client-marquee-group" style="animation-duration: 21s;">
 
-            <!-- Row 2: Right Scroll -->
-            <div class="kdm-client-marquee-track kdm-marquee-right">
-              <div class="kdm-client-marquee-group" style="animation-duration: 21s;">
-                
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">YuvaAstro App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Sugandhim Astro App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Prarthana App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">My Mystic Master App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Life Chakra App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Kundali Expert App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">JyotishCall App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astrovedayani App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroPush App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astroficial AI App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroChats App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroCaller App</span>
-        </div>
-              </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 21s;">
-                
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">YuvaAstro App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Sugandhim Astro App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Prarthana App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">My Mystic Master App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Life Chakra App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Kundali Expert App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">JyotishCall App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astrovedayani App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroPush App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Astroficial AI App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroChats App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AstroCaller App</span>
-        </div>
-              </div>
-            </div>
-          </div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp"
+										alt="AstroCaller App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroCaller App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp"
+										alt="AstroChats App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroChats App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp"
+										alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astroficial AI App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp"
+										alt="AstroPush App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroPush App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp"
+										alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astrovedayani App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp"
+										alt="JyotishCall App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">JyotishCall App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp"
+										alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Kundali Expert App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp"
+										alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Life Chakra App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp"
+										alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">My Mystic Master App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp"
+										alt="Prarthana App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Prarthana App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp"
+										alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Sugandhim Astro App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp"
+										alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">YuvaAstro App</span>
+							</div>
+						</div>
+						<div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 21s;">
 
-          <!-- Real-Time Client Search Bar -->
-          <div class="kdm-client-search-box">
-            <i class="fa fa-search kdm-client-search-icon"></i>
-            <input type="text" id="kdmIndustryClientSearch" class="kdm-client-search-input" placeholder="Search astrology app clients by brand name (e.g., AstroChats, AstroCaller, Prarthana, YuvaAstro)..." onkeyup="filterIndustryClients()" oninput="filterIndustryClients()" aria-label="Search client logos" />
-            <button type="button" class="kdm-client-search-clear" id="kdmIndustrySearchClear" onclick="clearIndustryClientSearch()" title="Clear Search"><i class="fa fa-times"></i></button>
-          </div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp"
+										alt="AstroCaller App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroCaller App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp"
+										alt="AstroChats App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroChats App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp"
+										alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astroficial AI App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp"
+										alt="AstroPush App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroPush App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp"
+										alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astrovedayani App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp"
+										alt="JyotishCall App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">JyotishCall App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp"
+										alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Kundali Expert App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp"
+										alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Life Chakra App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp"
+										alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">My Mystic Master App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp"
+										alt="Prarthana App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Prarthana App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp"
+										alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Sugandhim Astro App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp"
+										alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">YuvaAstro App</span>
+							</div>
+						</div>
+					</div>
 
-          <!-- 12 Client Logos Responsive Grid (Strict A to Z) -->
-          <div class="kdm-industry-clients-grid" id="kdmIndustryClientsGrid">
-            
-        <div class="kdm-industry-client-card" data-name="astrocaller app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Live Calling App</span>
-            <h4 class="kdm-industry-client-title">AstroCaller App</h4>
-            <p class="kdm-industry-client-desc">Real-Time Voice & Video Consultations with Verified Astrologers Worldwide</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="astrochats app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Astrology Chat App</span>
-            <h4 class="kdm-industry-client-title">AstroChats App</h4>
-            <p class="kdm-industry-client-desc">Instant 24/7 Astrologer Chat, Kundli Matching & Daily Horoscope Predictions</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="astroficial ai app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">AI Astrology App</span>
-            <h4 class="kdm-industry-client-title">Astroficial AI App</h4>
-            <p class="kdm-industry-client-desc">Next-Gen AI Astrological Intelligence, Instant Chart Analysis & Predictions</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="astropush app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Kundli & Transit App</span>
-            <h4 class="kdm-industry-client-title">AstroPush App</h4>
-            <p class="kdm-industry-client-desc">Automated Kundli Generation, Daily Panchang & Planetary Transit Alerts</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="astrovedayani app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Vedic Jyotish App</span>
-            <h4 class="kdm-industry-client-title">Astrovedayani App</h4>
-            <p class="kdm-industry-client-desc">Authentic Vedic Horoscopes, Kundli Milan, Remedial Gemstones & Puja Booking</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="jyotishcall app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Consultation App</span>
-            <h4 class="kdm-industry-client-title">JyotishCall App</h4>
-            <p class="kdm-industry-client-desc">Low-Latency Live Astrologer Audio/Video Calls with Automated Wallet Billing</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="kundali expert app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Vedic Kundli App</span>
-            <h4 class="kdm-industry-client-title">Kundali Expert App</h4>
-            <p class="kdm-industry-client-desc">Precision Swiss Ephemeris Kundli Charts, Dasha Calculation & Gun Milan Matching</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="life chakra app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Chakra & Astro App</span>
-            <h4 class="kdm-industry-client-title">Life Chakra App</h4>
-            <p class="kdm-industry-client-desc">Chakra Healing, Astrological Meditation, Tarot Card Readings & Aura Balancing</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="my mystic master app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Mystic Astro App</span>
-            <h4 class="kdm-industry-client-title">My Mystic Master App</h4>
-            <p class="kdm-industry-client-desc">Multi-Disciplinary Astrology, Tarot Reading, Palmistry & Spiritual Mentorship</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="prarthana app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Puja & Astro App</span>
-            <h4 class="kdm-industry-client-title">Prarthana App</h4>
-            <p class="kdm-industry-client-desc">Daily Prayers, Live Temple Darshan, Vedic Rituals & Astrology Consultations</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="sugandhim astro app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Spiritual & Astro App</span>
-            <h4 class="kdm-industry-client-title">Sugandhim Astro App</h4>
-            <p class="kdm-industry-client-desc">Personalized Horoscopes, Vastu Guidance, Gemology & Jyotish Consultations</p>
-          </div>
-        </div>
-        <div class="kdm-industry-client-card" data-name="yuvaastro app">
-          <div class="kdm-industry-client-logo-box">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="kdm-industry-client-info">
-            <span class="kdm-client-badge kdm-cat-aesthetic">Youth Astro App</span>
-            <h4 class="kdm-industry-client-title">YuvaAstro App</h4>
-            <p class="kdm-industry-client-desc">Youth-Centric Modern Astrology, Career Guidance, Love Synastry & Compatibility</p>
-          </div>
-        </div>
-          </div>
+					<!-- Row 2: Right Scroll -->
+					<div class="kdm-client-marquee-track kdm-marquee-right">
+						<div class="kdm-client-marquee-group" style="animation-duration: 21s;">
 
-          <!-- Empty Search State -->
-          <div id="kdmIndustryEmptyState" class="kdm-industry-empty-state" style="display: none;">
-            <i class="fa fa-search" style="font-size: 38px; color: #94a3b8; margin-bottom: 12px;"></i>
-            <h4 style="font-size: 18px; font-weight: 700; color: #1e293b;">No Astrology App Client Found</h4>
-            <p style="font-size: 14px; color: #64748b;">Try searching with a different brand keyword or clear the search query.</p>
-            <button type="button" class="btn btn-sm btn-primary" onclick="clearIndustryClientSearch()" style="margin-top: 10px; border-radius: 20px; padding: 6px 18px;">Reset Search</button>
-          </div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp"
+										alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">YuvaAstro App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp"
+										alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Sugandhim Astro App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp"
+										alt="Prarthana App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Prarthana App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp"
+										alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">My Mystic Master App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp"
+										alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Life Chakra App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp"
+										alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Kundali Expert App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp"
+										alt="JyotishCall App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">JyotishCall App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp"
+										alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astrovedayani App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp"
+										alt="AstroPush App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroPush App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp"
+										alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astroficial AI App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp"
+										alt="AstroChats App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroChats App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp"
+										alt="AstroCaller App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroCaller App</span>
+							</div>
+						</div>
+						<div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 21s;">
 
-          <!-- Bottom Direct CTA Banner -->
-          <div class="kdm-industry-clients-cta-strip">
-            <div class="kdm-industry-cta-content">
-              <span class="kdm-industry-cta-badge"><i class="fa fa-check-circle"></i> PROVEN INDUSTRY DOMINANCE</span>
-              <h3 class="kdm-industry-cta-title">Want to Build &amp; Scale Your Own Astrology Mobile App?</h3>
-              <p class="kdm-industry-cta-desc">Partner with India's leading astrology app development agency. Get custom iOS &amp; Android apps, WebRTC consultation engines, and high-ROI user acquisition campaigns.</p>
-            </div>
-            <div class="kdm-industry-cta-btn-wrap">
-              <a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="kdm-industry-cta-button">
-                <i class="fa fa-calendar-check"></i> Book Free Strategy Call <i class="fa fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp"
+										alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">YuvaAstro App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp"
+										alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Sugandhim Astro App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp"
+										alt="Prarthana App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Prarthana App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp"
+										alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">My Mystic Master App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp"
+										alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Life Chakra App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp"
+										alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Kundali Expert App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp"
+										alt="JyotishCall App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">JyotishCall App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp"
+										alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astrovedayani App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp"
+										alt="AstroPush App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroPush App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp"
+										alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">Astroficial AI App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp"
+										alt="AstroChats App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroChats App</span>
+							</div>
+							<div class="kdm-client-marquee-item">
+								<div class="kdm-client-marquee-img-wrap">
+									<img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp"
+										alt="AstroCaller App Logo" loading="lazy" decoding="async" />
+								</div>
+								<span class="kdm-client-marquee-name">AstroCaller App</span>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Real-Time Client Search Bar -->
+				<div class="kdm-client-search-box">
+					<i class="fa fa-search kdm-client-search-icon"></i>
+					<input type="text" id="kdmIndustryClientSearch" class="kdm-client-search-input"
+						placeholder="Search astrology app clients by brand name (e.g., AstroChats, AstroCaller, Prarthana, YuvaAstro)..."
+						onkeyup="filterIndustryClients()" oninput="filterIndustryClients()"
+						aria-label="Search client logos" />
+					<button type="button" class="kdm-client-search-clear" id="kdmIndustrySearchClear"
+						onclick="clearIndustryClientSearch()" title="Clear Search"><i class="fa fa-times"></i></button>
+				</div>
+
+				<!-- 12 Client Logos Responsive Grid (Strict A to Z) -->
+				<div class="kdm-industry-clients-grid" id="kdmIndustryClientsGrid">
+
+					<div class="kdm-industry-client-card" data-name="astrocaller app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp"
+								alt="AstroCaller App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Live Calling App</span>
+							<h4 class="kdm-industry-client-title">AstroCaller App</h4>
+							<p class="kdm-industry-client-desc">Real-Time Voice & Video Consultations with Verified
+								Astrologers Worldwide</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="astrochats app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp"
+								alt="AstroChats App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Astrology Chat App</span>
+							<h4 class="kdm-industry-client-title">AstroChats App</h4>
+							<p class="kdm-industry-client-desc">Instant 24/7 Astrologer Chat, Kundli Matching & Daily
+								Horoscope Predictions</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="astroficial ai app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp"
+								alt="Astroficial AI App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">AI Astrology App</span>
+							<h4 class="kdm-industry-client-title">Astroficial AI App</h4>
+							<p class="kdm-industry-client-desc">Next-Gen AI Astrological Intelligence, Instant Chart
+								Analysis & Predictions</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="astropush app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp"
+								alt="AstroPush App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Kundli & Transit App</span>
+							<h4 class="kdm-industry-client-title">AstroPush App</h4>
+							<p class="kdm-industry-client-desc">Automated Kundli Generation, Daily Panchang & Planetary
+								Transit Alerts</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="astrovedayani app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp"
+								alt="Astrovedayani App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Vedic Jyotish App</span>
+							<h4 class="kdm-industry-client-title">Astrovedayani App</h4>
+							<p class="kdm-industry-client-desc">Authentic Vedic Horoscopes, Kundli Milan, Remedial
+								Gemstones & Puja Booking</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="jyotishcall app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp"
+								alt="JyotishCall App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Consultation App</span>
+							<h4 class="kdm-industry-client-title">JyotishCall App</h4>
+							<p class="kdm-industry-client-desc">Low-Latency Live Astrologer Audio/Video Calls with
+								Automated Wallet Billing</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="kundali expert app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp"
+								alt="Kundali Expert App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Vedic Kundli App</span>
+							<h4 class="kdm-industry-client-title">Kundali Expert App</h4>
+							<p class="kdm-industry-client-desc">Precision Swiss Ephemeris Kundli Charts, Dasha
+								Calculation & Gun Milan Matching</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="life chakra app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp"
+								alt="Life Chakra App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Chakra & Astro App</span>
+							<h4 class="kdm-industry-client-title">Life Chakra App</h4>
+							<p class="kdm-industry-client-desc">Chakra Healing, Astrological Meditation, Tarot Card
+								Readings & Aura Balancing</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="my mystic master app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp"
+								alt="My Mystic Master App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Mystic Astro App</span>
+							<h4 class="kdm-industry-client-title">My Mystic Master App</h4>
+							<p class="kdm-industry-client-desc">Multi-Disciplinary Astrology, Tarot Reading, Palmistry &
+								Spiritual Mentorship</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="prarthana app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp"
+								alt="Prarthana App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Puja & Astro App</span>
+							<h4 class="kdm-industry-client-title">Prarthana App</h4>
+							<p class="kdm-industry-client-desc">Daily Prayers, Live Temple Darshan, Vedic Rituals &
+								Astrology Consultations</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="sugandhim astro app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp"
+								alt="Sugandhim Astro App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Spiritual & Astro App</span>
+							<h4 class="kdm-industry-client-title">Sugandhim Astro App</h4>
+							<p class="kdm-industry-client-desc">Personalized Horoscopes, Vastu Guidance, Gemology &
+								Jyotish Consultations</p>
+						</div>
+					</div>
+					<div class="kdm-industry-client-card" data-name="yuvaastro app">
+						<div class="kdm-industry-client-logo-box">
+							<img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp"
+								alt="YuvaAstro App Logo" class="kdm-industry-client-img" loading="lazy"
+								decoding="async" />
+						</div>
+						<div class="kdm-industry-client-info">
+							<span class="kdm-client-badge kdm-cat-aesthetic">Youth Astro App</span>
+							<h4 class="kdm-industry-client-title">YuvaAstro App</h4>
+							<p class="kdm-industry-client-desc">Youth-Centric Modern Astrology, Career Guidance, Love
+								Synastry & Compatibility</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Empty Search State -->
+				<div id="kdmIndustryEmptyState" class="kdm-industry-empty-state" style="display: none;">
+					<i class="fa fa-search" style="font-size: 38px; color: #94a3b8; margin-bottom: 12px;"></i>
+					<h4 style="font-size: 18px; font-weight: 700; color: #1e293b;">No Astrology App Client Found</h4>
+					<p style="font-size: 14px; color: #64748b;">Try searching with a different brand keyword or clear
+						the search query.</p>
+					<button type="button" class="btn btn-sm btn-primary" onclick="clearIndustryClientSearch()"
+						style="margin-top: 10px; border-radius: 20px; padding: 6px 18px;">Reset Search</button>
+				</div>
+
+				<!-- Bottom Direct CTA Banner -->
+				<div class="kdm-industry-clients-cta-strip">
+					<div class="kdm-industry-cta-content">
+						<span class="kdm-industry-cta-badge"><i class="fa fa-check-circle"></i> PROVEN INDUSTRY
+							DOMINANCE</span>
+						<h3 class="kdm-industry-cta-title">Want to Build &amp; Scale Your Own Astrology Mobile App?</h3>
+						<p class="kdm-industry-cta-desc">Partner with India's leading astrology app development agency.
+							Get custom iOS &amp; Android apps, WebRTC consultation engines, and high-ROI user
+							acquisition campaigns.</p>
+					</div>
+					<div class="kdm-industry-cta-btn-wrap">
+						<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="kdm-industry-cta-button">
+							<i class="fa fa-calendar-check"></i> Book Free Strategy Call <i
+								class="fa fa-arrow-right"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
 
 		<!-- ===== 2. INTRO - BEST SERVICES IN DELHI, INDIA (300 WORDS + HIGHLIGHTS) ===== -->
 		<section class="kdm-loc-intro-section"
@@ -1761,16 +1859,14 @@
 			<div class="container">
 				<div class="kdm-testimonial-header">
 					<span class="kdm-testimonial-badge"><i class="fa fa-star"></i> CLIENT TESTIMONIALS</span>
-					<h2 class="kdm-testimonial-title">What Our Clients Say About <strong>Astrology App Development
-							Services</strong></h2>
-					<p class="kdm-testimonial-subtitle">Real feedback from spiritual entrepreneurs and business leaders
-						who launched top-grossing mobile apps with King of Digital Marketing.</p>
+					<h2 class="kdm-testimonial-title">What Our Clients Say About <strong>Astrology App Experience &amp; Promotion Services</strong></h2>
+					<p class="kdm-testimonial-subtitle">Real feedback from astrology app founders, platform owners, and spiritual brands who scaled their mobile app experience, development, and user acquisition with King of Digital Marketing.</p>
 				</div>
 
 				<div class="kdm-testimonial-wrapper">
 					<div class="kdm-testimonial-slides">
 
-						<!-- Slide 1: Aji Jeeva -->
+						<!-- Slide 1: Prarthana - Amardeep Vedi (Development & Promotion) -->
 						<div class="kdm-testimonial-card active">
 							<div class="kdm-testimonial-quote-icon">
 								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
@@ -1783,20 +1879,18 @@
 									class="fa fa-star"></i><i class="fa fa-star"></i>
 							</div>
 							<p class="kdm-testimonial-quote">
-								"King of Digital Marketing developed our live astrologer consultation app with
-								audio/video calls and wallet billing. The WebRTC connection is crystal clear and our app
-								crossed 100,000 downloads in just four months!"
+								"King of Digital Marketing took full ownership of both the native mobile app development and promotion for Prarthana. From engineering a responsive spiritual consultation engine with live pooja bookings to driving high-volume user acquisition on Google Play Store, their team executed everything flawlessly. Gaurav Dubey and his technical developers made our entire app launch and user growth effortless."
 							</p>
 							<div class="kdm-testimonial-author-box">
-								<div class="kdm-testimonial-avatar grad-1">AJ</div>
+								<div class="kdm-testimonial-avatar grad-1">AV</div>
 								<div class="kdm-testimonial-info">
-									<h4 class="kdm-testimonial-name">Aji Jeeva</h4>
-									<span class="kdm-testimonial-role">Founder — AstroVani Platform</span>
+									<h4 class="kdm-testimonial-name">Amardeep Vedi</h4>
+									<span class="kdm-testimonial-role">Prarthana</span>
 								</div>
 							</div>
 						</div>
 
-						<!-- Slide 2: Roopak Gupta -->
+						<!-- Slide 2: Kundali Expert - KM Sinha -->
 						<div class="kdm-testimonial-card">
 							<div class="kdm-testimonial-quote-icon">
 								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
@@ -1809,20 +1903,18 @@
 									class="fa fa-star"></i><i class="fa fa-star"></i>
 							</div>
 							<p class="kdm-testimonial-quote">
-								"The precision of the Kundli calculation engine and the intuitive UI designed by KDM is
-								world-class. Our astrologers love the portal and the wallet payout automation has saved
-								us hundreds of operational hours."
+								"The improvement in our app experience has been phenomenal since partnering with King of Digital Marketing. They optimized our Vedic chart rendering speed and simplified the consultation booking flow, significantly reducing screen drop-offs. Their targeted app promotion campaigns also scaled our daily active users and consultation bookings consistently."
 							</p>
 							<div class="kdm-testimonial-author-box">
-								<div class="kdm-testimonial-avatar grad-2">RG</div>
+								<div class="kdm-testimonial-avatar grad-2">KS</div>
 								<div class="kdm-testimonial-info">
-									<h4 class="kdm-testimonial-name">Roopak Gupta</h4>
-									<span class="kdm-testimonial-role">Director — Vedic Horizon Tech</span>
+									<h4 class="kdm-testimonial-name">KM Sinha</h4>
+									<span class="kdm-testimonial-role">Kundali Expert</span>
 								</div>
 							</div>
 						</div>
 
-						<!-- Slide 3: Younus Al-Maktoum (Dubai) -->
+						<!-- Slide 3: AstroCaller - Pankaj Ji -->
 						<div class="kdm-testimonial-card">
 							<div class="kdm-testimonial-quote-icon">
 								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
@@ -1835,20 +1927,18 @@
 									class="fa fa-star"></i><i class="fa fa-star"></i>
 							</div>
 							<p class="kdm-testimonial-quote">
-								"Gaurav Dubey and his in-house team not only coded our astrology app flawlessly for iOS
-								and Android, but also ran Google App Campaigns that brought down our Cost Per Install
-								significantly."
+								"KDM transformed our caller app experience by eliminating call connect latency and upgrading the in-app wallet recharge flow for our astrologers and users. On the promotion front, their Google App Campaigns brought us thousands of high-intent daily installs at an exceptionally low CPI. The overall ROI and retention have been outstanding."
 							</p>
 							<div class="kdm-testimonial-author-box">
-								<div class="kdm-testimonial-avatar grad-3">YA</div>
+								<div class="kdm-testimonial-avatar grad-3">PJ</div>
 								<div class="kdm-testimonial-info">
-									<h4 class="kdm-testimonial-name">Younus Al-Maktoum</h4>
-									<span class="kdm-testimonial-role">Managing Director — Dubai Spiritual Tech</span>
+									<h4 class="kdm-testimonial-name">Pankaj Ji</h4>
+									<span class="kdm-testimonial-role">AstroCaller</span>
 								</div>
 							</div>
 						</div>
 
-						<!-- Slide 4: David Miller (USA) -->
+						<!-- Slide 4: JyotishCall - Uttam Dwivedi -->
 						<div class="kdm-testimonial-card">
 							<div class="kdm-testimonial-quote-icon">
 								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
@@ -1861,20 +1951,18 @@
 									class="fa fa-star"></i><i class="fa fa-star"></i>
 							</div>
 							<p class="kdm-testimonial-quote">
-								"The AI astrology bot integration was a complete game-changer for user retention. Users
-								can get instant answers at midnight, which increased our daily active users (DAU) by
-								over 140%."
+								"We were seeing user drop-offs during peak consultation hours before King of Digital Marketing came in. They redesigned our astrologer queue management and streamlined call routing to make user recharges effortless. Their app promotion campaigns expanded our reach across Tier-1 and Tier-2 cities with paying consultation seekers."
 							</p>
 							<div class="kdm-testimonial-author-box">
-								<div class="kdm-testimonial-avatar grad-4">DM</div>
+								<div class="kdm-testimonial-avatar grad-4">UD</div>
 								<div class="kdm-testimonial-info">
-									<h4 class="kdm-testimonial-name">David Miller</h4>
-									<span class="kdm-testimonial-role">Co-Founder — ZodiacAI Solutions (USA)</span>
+									<h4 class="kdm-testimonial-name">Uttam Dwivedi</h4>
+									<span class="kdm-testimonial-role">JyotishCall</span>
 								</div>
 							</div>
 						</div>
 
-						<!-- Slide 5: Dr. Sanjay Sharma -->
+						<!-- Slide 5: Astroficial - Mr. Nitesh -->
 						<div class="kdm-testimonial-card">
 							<div class="kdm-testimonial-quote-icon">
 								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
@@ -1887,20 +1975,18 @@
 									class="fa fa-star"></i><i class="fa fa-star"></i>
 							</div>
 							<p class="kdm-testimonial-quote">
-								"From Apple App Store compliance to multi-currency Razorpay/Stripe setups, KDM managed
-								every detail seamlessly. They are undeniably the top mobile app developers for spiritual
-								products."
+								"For an AI-powered astrology app like Astroficial, instant UI responsiveness and clean chart outputs are critical. KDM completely elevated our in-app user journey, making astrological queries feel instantaneous. Their targeted promotional ads on Meta and Google drove genuine astrology enthusiasts to download our app, doubling active users."
 							</p>
 							<div class="kdm-testimonial-author-box">
-								<div class="kdm-testimonial-avatar grad-5">DS</div>
+								<div class="kdm-testimonial-avatar grad-5">MN</div>
 								<div class="kdm-testimonial-info">
-									<h4 class="kdm-testimonial-name">Dr. Sanjay Sharma</h4>
-									<span class="kdm-testimonial-role">Chairman — Divine Healing Foundation</span>
+									<h4 class="kdm-testimonial-name">Mr. Nitesh</h4>
+									<span class="kdm-testimonial-role">Astroficial</span>
 								</div>
 							</div>
 						</div>
 
-						<!-- Slide 6: Kejsi B. (Turkey) -->
+						<!-- Slide 6: AstroChats - Mr. Vansh -->
 						<div class="kdm-testimonial-card">
 							<div class="kdm-testimonial-quote-icon">
 								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
@@ -1913,14 +1999,157 @@
 									class="fa fa-star"></i><i class="fa fa-star"></i>
 							</div>
 							<p class="kdm-testimonial-quote">
-								"13+ years of experience and 900+ projects proved why KDM is the best. Outstanding
-								architecture, rock-solid security, and on-time delivery. Highly recommended!"
+								"The real-time chat interface and per-minute wallet balance deduction were optimized by KDM to give our users an instant, frictionless experience. Combined with their high-converting app promotion strategies on Google and Play Store, our daily consultation traffic and repeat user recharges have scaled tremendously."
 							</p>
 							<div class="kdm-testimonial-author-box">
-								<div class="kdm-testimonial-avatar grad-6">KB</div>
+								<div class="kdm-testimonial-avatar grad-6">MV</div>
 								<div class="kdm-testimonial-info">
-									<h4 class="kdm-testimonial-name">Kejsi B.</h4>
-									<span class="kdm-testimonial-role">Product Lead — AstroConnect Europe</span>
+									<h4 class="kdm-testimonial-name">Mr. Vansh</h4>
+									<span class="kdm-testimonial-role">AstroChats</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Slide 7: Astrovedayani - Mr. Ved Ji -->
+						<div class="kdm-testimonial-card">
+							<div class="kdm-testimonial-quote-icon">
+								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
+									<path
+										d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+								</svg>
+							</div>
+							<div class="kdm-testimonial-stars">
+								<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+									class="fa fa-star"></i><i class="fa fa-star"></i>
+							</div>
+							<p class="kdm-testimonial-quote">
+								"Partnering with King of Digital Marketing transformed our digital presence. They enhanced our app's visual structure and simplified the consultation booking flow, making it easy for users of all age groups. Their App Store Optimization and targeted promotion helped Astrovedayani secure top search rankings and organic install momentum."
+							</p>
+							<div class="kdm-testimonial-author-box">
+								<div class="kdm-testimonial-avatar grad-1">VJ</div>
+								<div class="kdm-testimonial-info">
+									<h4 class="kdm-testimonial-name">Mr. Ved Ji</h4>
+									<span class="kdm-testimonial-role">Astrovedayani</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Slide 8: Yuva Astro - Manish Kishore Ji -->
+						<div class="kdm-testimonial-card">
+							<div class="kdm-testimonial-quote-icon">
+								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
+									<path
+										d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+								</svg>
+							</div>
+							<div class="kdm-testimonial-stars">
+								<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+									class="fa fa-star"></i><i class="fa fa-star"></i>
+							</div>
+							<p class="kdm-testimonial-quote">
+								"Our goal was to engage younger generations with Vedic astrology and daily guidance. KDM refreshed our mobile app experience to be intuitive, vibrant, and fast. Their targeted promotion campaigns across Instagram and Google Ads connected directly with our target audience, driving consistent verified installs and high session retention."
+							</p>
+							<div class="kdm-testimonial-author-box">
+								<div class="kdm-testimonial-avatar grad-2">MK</div>
+								<div class="kdm-testimonial-info">
+									<h4 class="kdm-testimonial-name">Manish Kishore Ji</h4>
+									<span class="kdm-testimonial-role">Yuva Astro</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Slide 9: Sugandhim Astro - Mukesh Choubey Ji -->
+						<div class="kdm-testimonial-card">
+							<div class="kdm-testimonial-quote-icon">
+								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
+									<path
+										d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+								</svg>
+							</div>
+							<div class="kdm-testimonial-stars">
+								<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+									class="fa fa-star"></i><i class="fa fa-star"></i>
+							</div>
+							<p class="kdm-testimonial-quote">
+								"King of Digital Marketing did a commendable job refining our app checkout screens and astrologer connection speed. Their focused app promotion campaigns brought our install costs down while delivering users who are genuinely looking for customized astrological solutions and consultations."
+							</p>
+							<div class="kdm-testimonial-author-box">
+								<div class="kdm-testimonial-avatar grad-3">MC</div>
+								<div class="kdm-testimonial-info">
+									<h4 class="kdm-testimonial-name">Mukesh Choubey Ji</h4>
+									<span class="kdm-testimonial-role">Sugandhim Astro</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Slide 10: AstroPush (Brand Name Only) -->
+						<div class="kdm-testimonial-card">
+							<div class="kdm-testimonial-quote-icon">
+								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
+									<path
+										d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+								</svg>
+							</div>
+							<div class="kdm-testimonial-stars">
+								<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+									class="fa fa-star"></i><i class="fa fa-star"></i>
+							</div>
+							<p class="kdm-testimonial-quote">
+								"Our user retention and daily horoscope notification interaction improved noticeably after KDM streamlined our notification triggers and in-app navigation. Their multi-channel app promotion generated consistent, qualified downloads that translated into active consultation calls."
+							</p>
+							<div class="kdm-testimonial-author-box">
+								<div class="kdm-testimonial-avatar grad-4">AP</div>
+								<div class="kdm-testimonial-info">
+									<h4 class="kdm-testimonial-name">AstroPush</h4>
+									<span class="kdm-testimonial-role">AstroPush App</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Slide 11: Life Chakra (Brand Name Only) -->
+						<div class="kdm-testimonial-card">
+							<div class="kdm-testimonial-quote-icon">
+								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
+									<path
+										d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+								</svg>
+							</div>
+							<div class="kdm-testimonial-stars">
+								<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+									class="fa fa-star"></i><i class="fa fa-star"></i>
+							</div>
+							<p class="kdm-testimonial-quote">
+								"KDM brought clarity and speed to our spiritual reading screens and chakra assessment workflows. Their targeted app install campaigns connected Life Chakra with serious spiritual seekers, leading to higher consultation recharges and exceptional 5-star ratings."
+							</p>
+							<div class="kdm-testimonial-author-box">
+								<div class="kdm-testimonial-avatar grad-5">LC</div>
+								<div class="kdm-testimonial-info">
+									<h4 class="kdm-testimonial-name">Life Chakra</h4>
+									<span class="kdm-testimonial-role">Life Chakra App</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Slide 12: My Mystic Master (Brand Name Only) -->
+						<div class="kdm-testimonial-card">
+							<div class="kdm-testimonial-quote-icon">
+								<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
+									<path
+										d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+								</svg>
+							</div>
+							<div class="kdm-testimonial-stars">
+								<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+									class="fa fa-star"></i><i class="fa fa-star"></i>
+							</div>
+							<p class="kdm-testimonial-quote">
+								"Our astrologers now experience a frictionless appointment booking and user profile interface thanks to KDM's UX enhancements. Their continuous app promotion and search visibility efforts have maintained a predictable, high-volume flow of daily app downloads."
+							</p>
+							<div class="kdm-testimonial-author-box">
+								<div class="kdm-testimonial-avatar grad-6">MM</div>
+								<div class="kdm-testimonial-info">
+									<h4 class="kdm-testimonial-name">My Mystic Master</h4>
+									<span class="kdm-testimonial-role">My Mystic Master App</span>
 								</div>
 							</div>
 						</div>
