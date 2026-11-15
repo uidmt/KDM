@@ -1,700 +1,479 @@
-.image-scroll-box{
-	width:100%;
-	min-height:400px;
-	border:5px solid white;
-	box-shadow:0px 1px 5px 1px rgb(0,136,204,0.5);
-	background-size:cover;
-	background-position:top;
-	transition:10s;
+/* ==========================================================================
+   King of Digital Marketing - Interactive Full-Length Website Scroll CSS
+   ========================================================================== */
+
+.image-scroll-box {
+  width: 100%;
+  height: 300px;
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  transition: background-position 7s ease-in-out;
+  cursor: pointer;
 }
 
-.image-scroll-box:hover{
-	background-position:bottom;
+.image-scroll-box:hover {
+  background-position: bottom center;
 }
 
-.padding-tob{padding-top:10px;
-				padding-bottom:10px;}
-
-.margin-tob{margin-top: 10px;
-				margin-bottom:10px;}
-
-@media only screen and (max-width:450px){
-	.image-scroll-box{
-		background-attachment:scroll;
-	}
+/* Blank / Upload Placeholder for Latest Websites */
+.image-scroll-box.kdm-portfolio-placeholder {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  text-align: center;
+  padding: 30px 20px;
+  border: 2px dashed #cbd5e1;
+  transition: all 0.3s ease;
 }
 
-/*Website Designing Portfolio*/
-.astrologycourses{background-image: url('images/portfolio/webdesign portfolio/astrologycourse.jpg');}
-
-.chavan{background-image: url('images/portfolio/webdesign portfolio/CHAVAN.webp');}
-
-.visakingsindia{background-image: url('images/portfolio/webdesign portfolio/visakingsindia.png');}
-
-.zotails{background-image: url('images/portfolio/webdesign portfolio/zotails.jpg');}
-
-.vlcc-hair{background-image: url('images/portfolio/webdesign portfolio/vlcc-hair.jpg');}
-
-.kljplatinumheight{background-image: url('images/portfolio/webdesign portfolio/kljplatinumheight.jpg');}
-
-.afodd{
-	background-image:url('images/portfolio/webdesign portfolio/afodd.jpeg');
+.image-scroll-box.kdm-portfolio-placeholder:hover {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border-color: #0284c7;
+  color: #0284c7;
+  transform: scale(1.01);
 }
 
-.astrologysangam{
-	
-	background-image:url('images/portfolio/webdesign portfolio/astrologysangam.webp');
+.kdm-placeholder-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+  color: #0284c7;
+  opacity: 0.85;
 }
 
-.auqual-hair-services{
-	
-	background-image:url('images/portfolio/webdesign portfolio/auqual-hair-services.jpeg');
+.kdm-placeholder-text {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
 }
 
-.difa{
-	
-	background-image:url('images/portfolio/webdesign portfolio/DIFA.webp');
+.kdm-placeholder-sub {
+  font-size: 12.5px;
+  color: #64748b;
 }
 
-.dkcastrology{
-	
-	background-image:url('images/portfolio/webdesign portfolio/dkcastrology.jpeg');
+@media only screen and (max-width: 480px) {
+  .image-scroll-box {
+    height: 250px;
+  }
 }
 
+/* ==========================================================================
+   Verified Client Portfolio Background Rules (137 Websites)
+   ========================================================================== */
 
-
-.dr-pk-talwar{
-	
-	background-image:url('images/portfolio/webdesign portfolio/dr pk talwar.webp');
+.astrologycourses {
+  background-image: url('img/portfolio/webdesign%20portfolio/astrologycourse.jpg');
 }
-
-.health-first-wellness-center{
-	
-	background-image:url('images/portfolio/webdesign portfolio/health-first-wellness-center.jpeg');
+.chavan {
+  background-image: url('img/portfolio/webdesign%20portfolio/chavan.jpg');
 }
-
-.kan-visa-direction{
-	
-	background-image:url('images/portfolio/webdesign portfolio/kan-visa-direction.jpeg');
-}
-
-.kodesware{
-	
-	background-image:url('images/portfolio/webdesign portfolio/kodesware.webp');
-}
-
-.kundali-expert{
-	
-	background-image:url('images/portfolio/webdesign portfolio/kundali expert.webp');
-}
-
-.marvelous-aesthetics{
-	
-	background-image:url('images/portfolio/webdesign portfolio/marvelous-aesthetics.jpeg');
-}
-
-.medispa-hair-transplant{
-	
-	background-image:url('images/portfolio/webdesign portfolio/Medispa Hair Transplant.jpg');
-}
-
-.meena-bazaar{
-	
-	background-image:url('images/portfolio/webdesign portfolio/meena bazaar.webp');
-}
-
-.ruketu{
-	
-	background-image:url('images/portfolio/webdesign portfolio/ruketu.webp');
-}
-
-.tanuj-astroseer{
-	
-	background-image:url('images/portfolio/webdesign portfolio/Tanuj Astroseer.jpg');
-}
-
-.topfillings{
-	
-	background-image:url('images/portfolio/webdesign portfolio/Topfillings.webp');
-}
-
-.wolk-coworking{
-	
-	background-image:url('images/portfolio/webdesign portfolio/wolk coworking.webp');
-}
-
-.gm-corporate-solution{
-	
-	background-image:url('images/portfolio/webdesign portfolio/gm-corporate-solution.jpeg');
-}
-
-.vijeta-travels{
-	
-	background-image:url('images/portfolio/webdesign portfolio/vijeta-travels.jpeg');
-}
-
-.koncept-academy{
-	
-	background-image:url('images/portfolio/webdesign portfolio/Koncept-Academy.webp');
-}
-
-.dreamzone{
-	
-	background-image:url('images/portfolio/webdesign portfolio/dreamzone.jpeg');
-}
-
-.asedutech{
-	
-	background-image:url('images/portfolio/webdesign portfolio/asedutech.jpeg');
-}
-
-.happy-pet-solution{
-	
-	background-image:url('images/portfolio/webdesign portfolio/happy-pet-solution.jpeg');
-}
-
-.kundali-shop{
-	
-	background-image:url('images/portfolio/webdesign portfolio/kundali-shop.jpeg');
-}
-
-.the-global-hues{
-	
-	background-image:url('images/portfolio/webdesign portfolio/the-global-hues.jpeg');
-}
-
-.healthsolutiongym{
-	
-	background-image:url('images/portfolio/webdesign portfolio/healthsolutiongym.jpeg');
-}
-
-.swarvandana{
-	
-	background-image:url('images/portfolio/webdesign portfolio/swarvandana.jpeg');
-}
-
-.renderbrix {
-	
-	background-image:url('images/portfolio/webdesign portfolio/renderbrix.webp');
-}
-
-.dietwithroshni {
-	
-	background-image:url('images/portfolio/webdesign portfolio/dietwithroshni.webp');
-}
-
-
-.retouchingglobal {
-	
-	background-image:url('images/portfolio/webdesign portfolio/retouchingglobal.jpg');
-}
-
-.sanjaytondon {
-	
-	background-image:url('images/portfolio/webdesign portfolio/sanjaytondon.jpg');
-}
-
-.rnpskincarehairtransplant {
-	
-	background-image:url('images/portfolio/webdesign portfolio/rnpskincarehairtransplant.jpg');
-}
-
 .visakingsindia {
-	
-	background-image:url('images/portfolio/webdesign portfolio/visakingsindia.png');
+  background-image: url('img/portfolio/webdesign%20portfolio/visakingsindia.png');
 }
-
-
-.monickaaguptanumerologist {	
-	background-image:url('images/portfolio/webdesign portfolio/monickaaguptanumerologist.jpg');
+.zotails {
+  background-image: url('img/portfolio/webdesign%20portfolio/zotails.jpg');
 }
-
+.vlcc-hair {
+  background-image: url('img/portfolio/webdesign%20portfolio/vlcc-hair.jpg');
+}
+.kljplatinumheight {
+  background-image: url('img/portfolio/webdesign%20portfolio/kljplatinumheight.jpg');
+}
+.afodd {
+  background-image: url('img/portfolio/webdesign%20portfolio/afodd.jpeg');
+}
+.astrologysangam {
+  background-image: url('img/portfolio/webdesign%20portfolio/astrologysangam.jpeg');
+}
+.auqual-hair-services {
+  background-image: url('img/portfolio/webdesign%20portfolio/auqual-hair-services.jpeg');
+}
+.difa {
+  background-image: url('img/portfolio/webdesign%20portfolio/difa.jpeg');
+}
+.dkcastrology {
+  background-image: url('img/portfolio/webdesign%20portfolio/dkcastrology.jpeg');
+}
+.dr-pk-talwar {
+  background-image: url('img/portfolio/webdesign%20portfolio/dr%20pk%20talwar.jpg');
+}
+.health-first-wellness-center {
+  background-image: url('img/portfolio/webdesign%20portfolio/health-first-wellness-center.jpeg');
+}
+.kan-visa-direction {
+  background-image: url('img/portfolio/webdesign%20portfolio/kan-visa-direction.jpeg');
+}
+.kodesware {
+  background-image: url('img/portfolio/webdesign%20portfolio/kodesware.png');
+}
+.kundali-expert {
+  background-image: url('img/portfolio/webdesign%20portfolio/kundali%20expert.jpg');
+}
+.marvelous-aesthetics {
+  background-image: url('img/portfolio/webdesign%20portfolio/marvelousaesthetics.jpg');
+}
+.medispa-hair-transplant {
+  background-image: url('img/portfolio/webdesign%20portfolio/Medispa%20Hair%20Transplant.jpg');
+}
+.meena-bazaar {
+  background-image: url('img/portfolio/webdesign%20portfolio/meena%20bazaar.jpg');
+}
+.ruketu {
+  background-image: url('img/portfolio/webdesign%20portfolio/ruketu.jpeg');
+}
+.tanuj-astroseer {
+  background-image: url('img/portfolio/webdesign%20portfolio/Tanuj%20Astroseer.jpg');
+}
+.topfillings {
+  background-image: url('img/portfolio/webdesign%20portfolio/Topfillings.png');
+}
+.wolk-coworking {
+  background-image: url('img/portfolio/webdesign%20portfolio/wolk%20coworking.jpg');
+}
+.gm-corporate-solution {
+  background-image: url('img/portfolio/webdesign%20portfolio/gm-corporate-solution.jpeg');
+}
+.vijeta-travels {
+  background-image: url('img/portfolio/webdesign%20portfolio/vijeta-travels.jpeg');
+}
+.koncept-academy {
+  background-image: url('img/portfolio/webdesign%20portfolio/koncept-academy.jpeg');
+}
+.dreamzone {
+  background-image: url('img/portfolio/webdesign%20portfolio/dreamzone.jpeg');
+}
+.asedutech {
+  background-image: url('img/portfolio/webdesign%20portfolio/asedutech.jpeg');
+}
+.happy-pet-solution {
+  background-image: url('img/portfolio/webdesign%20portfolio/happy-pet-solution.jpeg');
+}
+.kundali-shop {
+  background-image: url('img/portfolio/webdesign%20portfolio/kundali-shop.jpeg');
+}
+.the-global-hues {
+  background-image: url('img/portfolio/webdesign%20portfolio/the-global-hues.jpeg');
+}
+.healthsolutiongym {
+  background-image: url('img/portfolio/webdesign%20portfolio/healthsolutiongym.jpeg');
+}
+.swarvandana {
+  background-image: url('img/portfolio/webdesign%20portfolio/swarvandana.jpeg');
+}
+.renderbrix {
+  background-image: url('img/portfolio/webdesign%20portfolio/renderbrix.jpg');
+}
+.dietwithroshni {
+  background-image: url('img/portfolio/webdesign%20portfolio/dietwithroshni.jpg');
+}
+.retouchingglobal {
+  background-image: url('img/portfolio/webdesign%20portfolio/retouchingglobal.jpg');
+}
+.sanjaytondon {
+  background-image: url('img/portfolio/webdesign%20portfolio/sanjaytondon.jpg');
+}
+.rnpskincarehairtransplant {
+  background-image: url('img/portfolio/webdesign%20portfolio/rnpskincarehairtransplant.jpg');
+}
+.visakingsindia {
+  background-image: url('img/portfolio/webdesign%20portfolio/visakingsindia.png');
+}
+.monickaaguptanumerologist {
+  background-image: url('img/portfolio/webdesign%20portfolio/monickaaguptanumerologist.jpg');
+}
 .theacharyamuktiastrologer {
-	
-	background-image:url('images/portfolio/webdesign portfolio/theacharyamuktiastrologer.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/theacharyamuktiastrologer.jpg');
 }
-
 .sareenhairclinic {
-	
-	background-image:url('images/portfolio/webdesign portfolio/sareenhairclinic.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/sareenhairclinic.jpg');
 }
-
-
-.ramincrediblesolution {	
-	background-image:url('images/portfolio/webdesign portfolio/ramincrediblesolution.png');
+.ramincrediblesolution {
+  background-image: url('img/portfolio/webdesign%20portfolio/ramincrediblesolution.jpg');
 }
-
 .planeteducationnoida {
-	
-	background-image:url('images/portfolio/webdesign portfolio/planeteducationnoida.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/planeteducationnoida.jpg');
 }
-
 .panditjimahakalpuja {
-	
-	background-image:url('images/portfolio/webdesign portfolio/panditjimahakalpuja.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/panditjimahakalpuja.jpg');
 }
-
-
 .nurturers {
-	
-	background-image:url('images/portfolio/webdesign portfolio/nurturers.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/nurturers.jpg');
 }
-
 .getstudyvisa {
-	
-	background-image:url('images/portfolio/webdesign portfolio/getstudyvisa.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/getstudyvisa.jpg');
 }
-
 .heal24clinicpune {
-	
-	background-image:url('images/portfolio/webdesign portfolio/heal24clinicpune.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/heal24clinicpune.jpg');
 }
-
-
 .hair-transplant-in-varanasi {
-	
-	background-image:url('images/portfolio/webdesign portfolio/hair transplant in varanasi.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/hair%20transplant%20in%20varanasi.jpg');
 }
 .medhair {
-	
-	background-image:url('images/portfolio/webdesign portfolio/Medhair.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/medhair.jpg');
 }
-
 .marvelousaesthetics {
-	
-	background-image:url('images/portfolio/webdesign portfolio/marvelousaesthetics.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/marvelousaesthetics.jpg');
 }
-
 .marble-polishing {
-	
-	background-image:url('images/portfolio/webdesign portfolio/marble polishing.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/marble%20polishing.jpg');
 }
-
 .lojiqs-services {
-	
-	background-image:url('images/portfolio/webdesign portfolio/lojiqs services.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/lojiqs%20services.jpg');
 }
-
 .epaterdesignstudio {
-	
-	background-image:url('images/portfolio/webdesign portfolio/epaterdesignstudio.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/epaterdesignstudio.jpg');
 }
-
 .Enhance-Clinic {
-	
-	background-image:url('images/portfolio/webdesign portfolio/Enhance Clinic.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/Enhance%20Clinic.jpg');
 }
-
 .cliniqhairclinichyderabad {
-	
-	background-image:url('images/portfolio/webdesign portfolio/cliniqhairclinichyderabad.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/cliniqhairclinichyderabad.jpg');
 }
-
-
 .astrovijayujjain {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astrovijayujjain.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/astrovijayujjain.jpg');
 }
-
 .astrosatva {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astrosatva.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/astrosatva.jpg');
 }
-
 .astrologerhassija {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astrologerhassija.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/astrologerhassija.jpg');
 }
-
 .Astrobestlandingpage {
-	
-	background-image:url('images/portfolio/webdesign portfolio/Astrobestlandingpage.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/Astrobestlandingpage.jpg');
 }
-
-
 .astrobest {
-	
-	background-image:url('images/portfolio/webdesign portfolio/Astrobest.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/astrobest.jpg');
 }
-
 .ankitadhingrapermanentmakeup {
-	
-	background-image:url('images/portfolio/webdesign portfolio/ankitadhingrapermanentmakeup.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/ankitadhingrapermanentmakeup.jpg');
 }
-
-
 .afflatusglobalvisa {
-	
-	background-image:url('images/portfolio/webdesign portfolio/afflatusglobalvisa.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/afflatusglobalvisa.jpg');
 }
-
 .dnaksha {
-	
-	background-image:url('images/portfolio/webdesign portfolio/3dnaksha.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/3dnaksha.jpg');
 }
 .Enhance-Clinic {
-	
-	background-image:url('images/portfolio/webdesign portfolio/Enhance Clinic.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/Enhance%20Clinic.jpg');
 }
-
 .eianholidays {
-	
-	background-image:url('images/portfolio/webdesign portfolio/eianholidays.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/eianholidays.jpg');
 }
-
 .click2astrology {
-	
-	background-image:url('images/portfolio/webdesign portfolio/click2astrology.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/click2astrology.jpg');
 }
-
 .enrolbuddy {
-	
-	background-image:url('images/portfolio/webdesign portfolio/enrolbuddy.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/enrolbuddy.jpg');
 }
-
 .envisionoverseas {
-	
-	background-image:url('images/portfolio/webdesign portfolio/envisionoverseas.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/envisionoverseas.jpg');
 }
-
 .iresshh {
-	
-	background-image:url('images/portfolio/webdesign portfolio/iresshh.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/iresshh.jpg');
 }
-
 .vijayjoshiastro {
-	
-	background-image:url('images/portfolio/webdesign portfolio/vijayjoshiastro.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/vijayjoshiastro.jpg');
 }
-
 .meoimmigration {
-	
-	background-image:url('images/portfolio/webdesign portfolio/meoimmigration.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/meoimmigration.jpg');
 }
-
 .eventsolutionservice {
-	
-	background-image:url('images/portfolio/webdesign portfolio/eventsolutionservice.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/eventsolutionservice.jpg');
 }
-
 .myastrologeryogesh {
-	
-	background-image:url('images/portfolio/webdesign portfolio/myastrologeryogesh.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/myastrologeryogesh.jpg');
 }
-
 .astrorightsolution {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astrorightsolution.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/astrorightsolution.jpg');
 }
-
 .drhiranmayijhaplasticsurgeon {
-	
-	background-image:url('images/portfolio/webdesign portfolio/drhiranmayijhaplasticsurgeon.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/drhiranmayijhaplasticsurgeon.jpg');
 }
-
 .dncc {
-	
-	background-image:url('images/portfolio/webdesign portfolio/dncc.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/dncc.jpg');
 }
-
 .ihoroscopegpt {
-	
-	background-image:url('images/portfolio/webdesign portfolio/iHoroscopeGPT.webp');
+  background-image: url('img/portfolio/webdesign%20portfolio/ihoroscopegpt.jpg');
 }
-
 .unipathinternational {
-	
-	background-image:url('images/portfolio/webdesign portfolio/unipathinternational.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/unipathinternational.jpg');
 }
-
 .thealchamii {
-	
-	background-image:url('images/portfolio/webdesign portfolio/thealchamii.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/thealchamii.jpg');
 }
-
 .astromother {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astromother.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/astromother.jpg');
 }
-
 .olympushairclini {
-	
-	background-image:url('images/portfolio/webdesign portfolio/olympushairclini.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/olympushairclini.jpg');
 }
-
 .qhthyderabad {
-	
-	background-image:url('images/portfolio/webdesign portfolio/qhthyderabad.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/qhthyderabad.jpg');
 }
-
 .drcompass {
-	
-	background-image:url('images/portfolio/webdesign portfolio/drcompass.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/drcompass.jpg');
 }
-
 .bestvisaexpert {
-	
-	background-image:url('images/portfolio/webdesign portfolio/bestvisaexpert.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/bestvisaexpert.jpg');
 }
-
 .agehairtransplant {
-	
-	background-image:url('images/portfolio/webdesign portfolio/agehairtransplant.jpg');
+  background-image: url('img/portfolio/webdesign%20portfolio/agehairtransplant.jpg');
 }
-
 .stellarmatrimony {
-	
-	background-image:url('images/portfolio/webdesign portfolio/stellarmatrimony.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/stellarmatrimony.jpg');
 }
-
 .visagurujiglobal {
-	
-	background-image:url('images/portfolio/webdesign portfolio/visagurujiglobal.webp');  
+  background-image: url('img/portfolio/webdesign%20portfolio/visagurujiglobal.jpg');
 }
-
 .vistarworldwide {
-	
-	background-image:url('images/portfolio/webdesign portfolio/vistarworldwide.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/vistarworldwide.jpg');
 }
-
 .nebulacrafttech {
-	
-	background-image:url('images/portfolio/webdesign portfolio/Nebulacrafttech.webp');  
+  background-image: url('img/portfolio/webdesign%20portfolio/nebulacrafttech.jpg');
 }
-
 .clinicounselor {
-	
-	background-image:url('images/portfolio/webdesign portfolio/clinicounselor.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/clinicounselor.jpg');
 }
-
 .salientshoes {
-	
-	background-image:url('images/portfolio/webdesign portfolio/salientshoes.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/salientshoes.jpg');
 }
-
 .peaktrustconsultants {
-	
-	background-image:url('images/portfolio/webdesign portfolio/peaktrustconsultants.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/peaktrustconsultants.jpg');
 }
-
-
 .cocoona {
-	
-	background-image:url('images/portfolio/webdesign portfolio/cocoona.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/cocoona.jpg');
 }
-
 .vivaaaesthetic {
-	
-	background-image:url('images/portfolio/webdesign portfolio/vivaaaesthetic.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/vivaaaesthetic.jpg');
 }
-
 .askerpexperts {
-	
-	background-image:url('images/portfolio/webdesign portfolio/askerpexperts.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/askerpexperts.jpg');
 }
-
 .mahitechnicalservices {
-	
-	background-image:url('images/portfolio/webdesign portfolio/mahitechnicalservices.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/mahitechnicalservices.jpg');
 }
-
 .saabinternationalrealty {
-	
-	background-image:url('images/portfolio/webdesign portfolio/saabinternationalrealty.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/saabinternationalrealty.jpg');
 }
-
 .astroricha-ca {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astroricha-ca.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/astroricha-ca.jpg');
 }
-
 .skinlabclinics-in-lp {
-	
-	background-image:url('images/portfolio/webdesign portfolio/skinlabclinics-in-lp.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/skinlabclinics-in-lp.jpg');
 }
-
 .qht {
-	
-	background-image:url('images/portfolio/webdesign portfolio/QHT.webp');  
+  background-image: url('img/portfolio/webdesign%20portfolio/qht.jpg');
 }
-
 .drroshans {
-	
-	background-image:url('images/portfolio/webdesign portfolio/drroshans.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/drroshans.jpg');
 }
-
 .exportshippingfromindia {
-	
-	background-image:url('images/portfolio/webdesign portfolio/exportshippingfromindia.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/exportshippingfromindia.jpg');
 }
-
 .falcondistributo {
-	
-	background-image:url('images/portfolio/webdesign portfolio/falcondistributo.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/falcondistributo.jpg');
 }
-
 .propertylekha {
-	
-	background-image:url('images/portfolio/webdesign portfolio/propertylekha.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/propertylekha.jpg');
 }
-
 .jashviconsultant {
-	
-	background-image:url('images/portfolio/webdesign portfolio/jashviconsultant.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/jashviconsultant.jpg');
 }
-
 .mohamedelkhalouki {
-	
-	background-image:url('images/portfolio/webdesign portfolio/mohamedelkhalouki.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/mohamedelkhalouki.jpg');
 }
-
 .herahairsolutions {
-	
-	background-image:url('images/portfolio/webdesign portfolio/herahairsolutions.webp');  
+  background-image: url('img/portfolio/webdesign%20portfolio/herahairsolutions.jpg');
 }
-
 .reliableimmigration {
-	
-	background-image:url('images/portfolio/webdesign portfolio/reliableimmigration.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/reliableimmigration.jpg');
 }
-
 .ranglalshastri {
-	
-	background-image:url('images/portfolio/webdesign portfolio/ranglalshastri.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/ranglalshastri.jpg');
 }
-
 .precisionlegal {
-	
-	background-image:url('images/portfolio/webdesign portfolio/precisionlegal.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/precisionlegal.jpg');
 }
-
 .astrogagan {
-	
-	background-image:url('images/portfolio/webdesign portfolio/astrogagan.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/astrogagan.jpg');
 }
-
 .thegrowinfy {
-	
-	background-image:url('images/portfolio/webdesign portfolio/thegrowinfy.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/thegrowinfy.jpg');
 }
-
 .artofmakingmoney {
-	
-	background-image:url('images/portfolio/webdesign portfolio/artofmakingmoney.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/artofmakingmoney.jpg');
 }
-
 .aksiraeducation {
-	
-	background-image:url('images/portfolio/webdesign portfolio/aksiraeducation.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/aksiraeducation.jpg');
 }
-
 .bulkbuddy {
-	
-	background-image:url('images/portfolio/webdesign portfolio/bulkbuddy.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/bulkbuddy.jpg');
 }
-
 .drgirishsharma {
-	
-	background-image:url('images/portfolio/webdesign portfolio/drgirishsharma.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/drgirishsharma.jpg');
 }
-
 .studybbo {
-	
-	background-image:url('images/portfolio/webdesign portfolio/studybbo.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/studybbo.jpg');
 }
-
 .doctorgc {
-	
-	background-image:url('images/portfolio/webdesign portfolio/doctorgc.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/doctorgc.jpg');
 }
-
 .rebouncecareers-career {
-	
-	background-image:url('images/portfolio/webdesign portfolio/rebouncecareers-career.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/rebouncecareers-career.jpg');
 }
-
 .moralresearch {
-	
-	background-image:url('images/portfolio/webdesign portfolio/moralresearch.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/moralresearch.jpg');
 }
-
 .thesourcewire {
-	
-	background-image:url('images/portfolio/webdesign portfolio/thesourcewire.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/thesourcewire.jpg');
 }
-
 .drshrutisharmaobgyn {
-	
-	background-image:url('images/portfolio/webdesign portfolio/drshrutisharmaobgyn.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/drshrutisharmaobgyn.jpg');
 }
-
 .migrantmaster {
-	
-	background-image:url('images/portfolio/webdesign portfolio/migrantmaster.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/migrantmaster.jpg');
 }
-
 .fusehair-hairtransplant {
-	
-	background-image:url('images/portfolio/webdesign portfolio/fusehair-hairtransplant.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/fusehair-hairtransplant.jpg');
 }
-
 .qhthyderabad-medicines {
-	
-	background-image:url('images/portfolio/webdesign portfolio/qhthyderabad-medicines.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/qhthyderabad-medicines.jpg');
 }
-
 .cossmicconnection {
-	
-	background-image:url('images/portfolio/webdesign portfolio/cossmicconnection.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/cossmicconnection.jpg');
 }
-
 .continentalholiday {
-	
-	background-image:url('images/portfolio/webdesign portfolio/continentalholiday.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/continentalholiday.jpg');
 }
-
-
 .thefinancebulls {
-	
-	background-image:url('images/portfolio/webdesign portfolio/thefinancebulls.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/thefinancebulls.jpg');
 }
-
 .thetechnosparks {
-	
-	background-image:url('images/portfolio/webdesign portfolio/thetechnosparks.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/thetechnosparks.jpg');
 }
-
 .themediabeacon {
-	
-	background-image:url('images/portfolio/webdesign portfolio/themediabeacon.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/themediabeacon.jpg');
 }
-
 .qhtgurgaon {
-	
-	background-image:url('images/portfolio/webdesign portfolio/qhtgurgaon.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/qhtgurgaon.jpg');
 }
-
 .thequietspaceyoga {
-	
-	background-image:url('images/portfolio/webdesign portfolio/thequietspaceyoga.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/thequietspaceyoga.jpg');
 }
-
 .vidaskinandhairclinic {
-	
-	background-image:url('images/portfolio/webdesign portfolio/vidaskinandhairclinic.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/vidaskinandhairclinic.jpg');
 }
-
 .vastuwithajit {
-	
-	background-image:url('images/portfolio/webdesign portfolio/vastuwithajit.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/vastuwithajit.jpg');
 }
-
 .occultgyan {
-	
-	background-image:url('images/portfolio/webdesign portfolio/occultgyan.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/occultgyan.jpg');
 }
-
 .advotalks-familylawlawyer {
-	
-	background-image:url('images/portfolio/webdesign portfolio/advotalks-familylawlawyer.jpg');  
+  background-image: url('img/portfolio/webdesign%20portfolio/advotalks-familylawlawyer.jpg');
 }

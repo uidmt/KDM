@@ -1,19 +1,288 @@
 <%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="PPC-Services.aspx.cs" Inherits="PPC_Services" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
-<title>Website Design Portfolio | Website Development Portfolio | King of Digital Marketing</title>
-<meta name="keywords" content="Website Design Portfolio, Website Development Portfolio, Responsive Web Design Showcase, E-Commerce Website Portfolio">
-<meta name="description" content="Explore our website design portfolio featuring 100+ live corporate websites, e-commerce stores, custom landing pages, and web apps built for speed, SEO, and lead conversions.">
+<title>Website Design Portfolio | Web Development Showcase | King of Digital Marketing</title>
+<meta name="keywords" content="Website Design Portfolio, Website Development Portfolio, Responsive Web Design Showcase, E-Commerce Website Portfolio, Web Design Company Delhi, UI UX Portfolio">
+<meta name="description" content="Explore our website design portfolio featuring 130+ live corporate websites, e-commerce stores, custom landing pages, and web apps built for speed, SEO, and lead conversions.">
 <link rel="canonical" href="https://www.kingofdigitalmarketing.com/website-design-portfolio.aspx">
 <meta property="og:title" content="Website Design & Development Portfolio | King of Digital Marketing">
 <meta property="og:image" content="https://www.kingofdigitalmarketing.com/images/thumbnail/website%20design%20portfolio.jpg">
-<meta property="og:description" content="Explore 100+ live website design & development projects created across healthcare, legal, e-commerce, real estate, and education.">
+<meta property="og:description" content="Explore 130+ live website design & development projects created across healthcare, legal, e-commerce, real estate, and education.">
 <meta property="og:url" content="https://www.kingofdigitalmarketing.com/website-design-portfolio.aspx">
 <meta name="twitter:card" content="summary_large_image">
-<link href="Digital%20Marketing%20Program_files/style.css" rel="stylesheet">
 <link href="css/image-scroll.css" type="text/css" rel="stylesheet">
 <link rel="stylesheet" href="css/home-custom.css?v=25.0">
 <script src="js/kdm-faq.js"></script>
-</div>
+
+<style>
+/* Modern Portfolio UI & Browser Mockup Styling */
+.kdm-portfolio-wrapper {
+  background: #f8fafc;
+  padding: 70px 0 85px 0;
+  position: relative;
+}
+
+.kdm-portfolio-search-container {
+  max-width: 920px;
+  margin: 0 auto 35px auto;
+  text-align: center;
+}
+
+.kdm-portfolio-search-box {
+  position: relative;
+  width: 100%;
+  margin-bottom: 22px;
+}
+
+.kdm-portfolio-search-input {
+  width: 100%;
+  padding: 16px 24px 16px 54px;
+  font-size: 15.5px;
+  border-radius: 50px;
+  border: 2px solid #e2e8f0;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.kdm-portfolio-search-input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 10px 35px rgba(2, 132, 199, 0.15);
+}
+
+.kdm-portfolio-search-icon {
+  position: absolute;
+  left: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #0284c7;
+  pointer-events: none;
+}
+
+.kdm-portfolio-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.kdm-portfolio-tab-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kdm-portfolio-tab-btn:hover,
+.kdm-portfolio-tab-btn.active {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+}
+
+.kdm-portfolio-tab-btn.tab-latest {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.kdm-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 35px;
+}
+
+.kdm-portfolio-card {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(15, 23, 42, 0.05);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.kdm-portfolio-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(2, 132, 199, 0.15);
+  border-color: #93c5fd;
+}
+
+.kdm-browser-frame {
+  position: relative;
+  background: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.kdm-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #e2e8f0;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.kdm-browser-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kdm-browser-dots .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.kdm-browser-dots .dot.red { background: #ef4444; }
+.kdm-browser-dots .dot.yellow { background: #f59e0b; }
+.kdm-browser-dots .dot.green { background: #10b981; }
+
+.kdm-browser-url {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-size: 11px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: monospace;
+}
+
+.kdm-browser-url i {
+  color: #10b981;
+  margin-right: 4px;
+}
+
+.kdm-scroll-hint {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.85);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 50px;
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.kdm-browser-frame:hover .kdm-scroll-hint {
+  opacity: 1;
+}
+
+.kdm-portfolio-card-info {
+  padding: 20px 22px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.kdm-portfolio-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #0284c7;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.kdm-portfolio-badge.badge-latest {
+  background: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fde68a;
+}
+
+.kdm-portfolio-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 10px 0;
+  line-height: 1.35;
+}
+
+.kdm-portfolio-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #64748b;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.kdm-portfolio-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.kdm-portfolio-meta span i {
+  color: #0284c7;
+  font-size: 11px;
+}
+
+.kdm-offered-wrapper {
+  padding: 75px 0;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.kdm-offered-heading {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.kdm-offered-subheading {
+  font-size: 16px;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto 35px auto;
+}
+
+@media (max-width: 991px) {
+  .kdm-portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .kdm-portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
 <div role="main" class="main">
@@ -28,15 +297,16 @@
 					<li class="breadcrumb-sep">/</li>
 					<li class="breadcrumb-current">Website Design Portfolio</li>
 				</ul>
+			</div>
 
 			<!-- Badge Tag -->
 			<span class="kdm-service-hero-badge">
-				<i class="fa fa-laptop"></i> PREMIUM WEB DESIGNS & UI SHOWCASE
+				<i class="fa fa-laptop"></i> PREMIUM WEB DESIGNS &amp; UI SHOWCASE
 			</span>
 
 			<!-- Main H1 Title -->
 			<h1 class="kdm-service-hero-title">
-				Website Design & Development Portfolio <span class="kdm-gradient-highlight">Modern, Fast & High-Converting</span>
+				Website Design &amp; Development Portfolio <span class="kdm-gradient-highlight">Modern, Fast &amp; High-Converting</span>
 			</h1>
 
 			<!-- Subtitle Paragraph -->
@@ -46,11 +316,13 @@
 
 			<!-- Trust Stats Bar -->
 			<div class="kdm-service-hero-stats-bar">
-				<span class="kdm-service-hero-stat-highlight"><i class="fa fa-trophy"></i> 500+ Web Projects Built</span>
+				<span class="kdm-service-hero-stat-highlight"><i class="fa fa-trophy"></i> 900+ Completed Projects</span>
 				<span class="kdm-service-hero-stat-divider">|</span>
-				<span class="kdm-service-hero-stat-blue">⭐ 99.8% Client Satisfaction</span>
+				<span class="kdm-service-hero-stat-blue">⭐ 4.9 / 5 Client Rating</span>
 				<span class="kdm-service-hero-stat-divider">|</span>
-				<span class="kdm-service-hero-stat-green">⚡ Mobile-Responsive & Ultra Fast</span>
+				<span class="kdm-service-hero-stat-green">⚡ 13+ Years Experience</span>
+				<span class="kdm-service-hero-stat-divider">|</span>
+				<span class="kdm-service-hero-stat-highlight">🌍 15+ Countries Served</span>
 			</div>
 
 			<!-- Action CTA Button -->
@@ -62,9 +334,9 @@
 
 			<!-- Value Highlights Row -->
 			<div class="kdm-service-hero-highlights">
-				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> Custom UI/UX & Responsive Layouts</div>
-				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> SEO & Speed Optimized Code</div>
-				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> E-Commerce & CMS Development</div>
+				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> Custom UI/UX &amp; Responsive Layouts</div>
+				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> SEO &amp; Speed Optimized Code</div>
+				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> E-Commerce &amp; CMS Development</div>
 				<div class="kdm-service-hero-highlight-item"><i class="fa fa-check-circle"></i> High-Converting Lead Landing Pages</div>
 			</div>
 		</div>
@@ -79,7 +351,7 @@
 					<div class="kdm-intro-card">
 						<div class="kdm-intro-header-row">
 							<span class="kdm-badge-pill">CRAFTED FOR PERFORMANCE</span>
-							<h2 class="kdm-intro-heading">Custom Website Design & Engineering Portfolio — <strong class="kdm-highlight">King of Digital Marketing</strong></h2>
+							<h2 class="kdm-intro-heading">Custom Website Design &amp; Engineering Portfolio — <strong class="kdm-highlight">King of Digital Marketing</strong></h2>
 						</div>
 						
 						<p class="kdm-intro-lead-text">
@@ -87,7 +359,7 @@
 						</p>
 
 						<p class="kdm-intro-body-text">
-							Our portfolio showcases 100+ live web projects built across healthcare, legal, finance, immigration, astrology, e-commerce, real estate, and education. Each site is engineered with responsive UI/UX, fast page load speeds, SEO-friendly clean code, and interactive conversion triggers under senior direction from <strong>Gaurav Dubey</strong>.
+							Our portfolio showcases 130+ live web projects built across healthcare, legal, finance, immigration, astrology, e-commerce, real estate, and education. Each site is engineered with responsive UI/UX, fast page load speeds, SEO-friendly clean code, and interactive conversion triggers under senior direction from <strong>Gaurav Dubey</strong>.
 						</p>
 
 						<!-- Callout Banner -->
@@ -117,7 +389,7 @@
 								</div>
 								<div class="kdm-pillar-text">
 									<strong>Mobile-First Responsive UI</strong>
-									<span>Flawless cross-device rendering across mobile screens, tablets & desktops.</span>
+									<span>Flawless cross-device rendering across mobile screens, tablets &amp; desktops.</span>
 								</div>
 							</div>
 
@@ -141,7 +413,7 @@
 									</svg>
 								</div>
 								<div class="kdm-pillar-text">
-									<strong>Fast Page Speed & Security</strong>
+									<strong>Fast Page Speed &amp; Security</strong>
 									<span>Lightweight code, SSL protection, fast CDN delivery, and high Core Web Vitals.</span>
 								</div>
 							</div>
@@ -157,8 +429,8 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-12 text-center">
-					<h3 class="kdm-clients-title">Trusted By 800+ Brands & Industry Leaders Worldwide</h3>
-					<p class="kdm-clients-subtitle">Delivering High-Performance Websites & Conversion Solutions</p>
+					<h3 class="kdm-clients-title">Trusted By 900+ Brands &amp; Industry Leaders Worldwide</h3>
+					<p class="kdm-clients-subtitle">Delivering High-Performance Websites &amp; Conversion Solutions Across 15+ Countries</p>
 				</div>
 			</div>
 			<div class="slide-container">
@@ -203,1167 +475,3263 @@
 	</div>
 
 	<!-- Interactive Website Portfolio Gallery Section Starts -->
-	<div class="kdm-ppc-process-wrapper" style="background: #ffffff;">
+	<section class="kdm-portfolio-wrapper">
 		<div class="container">
 			<div class="row">
 				<div class="col-md-12 text-center">
-					<div class="kdm-section-header" style="margin-bottom: 35px;">
-						<span class="kdm-badge-pill">LIVE PORTFOLIO SHOWCASE (100+ WEBSITES)</span>
-						<h2 class="kdm-ppc-heading">Explore Live Website <strong class="kdm-highlight">Design & Development Projects</strong></h2>
-						<p class="kdm-ppc-subheading">Hover over any frame below to preview full-length scrolling website designs created for active agency clients.</p>
+					<div class="kdm-section-header" style="margin-bottom: 25px;">
+						<span class="kdm-badge-pill"><i class="fa fa-star" style="color: #f59e0b;"></i> LIVE PORTFOLIO SHOWCASE (130+ WEBSITES)</span>
+						<h2 class="kdm-ppc-heading">Explore Live Website <strong class="kdm-highlight">Design &amp; Development Projects</strong></h2>
+						<p class="kdm-ppc-subheading">Hover over any desktop preview frame below to experience full-length scrolling designs engineered for active agency clients by King of Digital Marketing.</p>
 					</div>
 				</div>
 			</div>
 
-			<div class="row">
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box advotalks-familylawlawyer" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Advotalks Familylawlawyer</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vastuwithajit" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vastuwithajit</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box occultgyan" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Occultgyan</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box qhtgurgaon" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Qhtgurgaon</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box thequietspaceyoga" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Thequietspaceyoga</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vidaskinandhairclinic" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vidaskinandhairclinic</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box cossmicconnection" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Cossmicconnection</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box continentalholiday" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Continentalholiday</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box migrantmaster" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Migrantmaster</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box thefinancebulls" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Thefinancebulls</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box themediabeacon" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Themediabeacon</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box thetechnosparks" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Thetechnosparks</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box qhthyderabad-medicines" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Qhthyderabad Medicines</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box fusehair-hairtransplant" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Fusehair Hairtransplant</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box thesourcewire" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Thesourcewire</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box aksiraeducation" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Aksiraeducation</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box bulkbuddy" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Bulkbuddy</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box drgirishsharma" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Drgirishsharma</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box reliableimmigration" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Reliableimmigration</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box ranglalshastri" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Ranglalshastri</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box precisionlegal" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Precisionlegal</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box falcondistributo" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Falcondistributo</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box cocoona" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Cocoona</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box propertylekha" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Propertylekha</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrogagan" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrogagan</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box thegrowinfy" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Thegrowinfy</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box artofmakingmoney" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Artofmakingmoney</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box exportshippingfromindia" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Exportshippingfromindia</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box askerpexperts" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Askerpexperts</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vivaaaesthetic" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vivaaaesthetic</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box mahitechnicalservices" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Mahitechnicalservices</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box saabinternationalrealty" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Saabinternationalrealty</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astroricha-ca" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astroricha Ca</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box clinicounselor" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Clinicounselor</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box salientshoes" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Salientshoes</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box peaktrustconsultants" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Peaktrustconsultants</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box jashviconsultant" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Jashviconsultant</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box mohamedelkhalouki" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Mohamedelkhalouki</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box herahairsolutions" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Herahairsolutions</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box drroshans" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Drroshans</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box skinlabclinics-in-lp" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Skinlabclinics In Lp</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box qht" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Qht</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box nebulacrafttech" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Nebulacrafttech</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vistarworldwide" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vistarworldwide</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box visagurujiglobal" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Visagurujiglobal</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box stellarmatrimony" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Stellarmatrimony</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box agehairtransplant" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Agehairtransplant</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box bestvisaexpert" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Bestvisaexpert</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box drcompass" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Drcompass</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box olympushairclini" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Olympushairclini</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astromother" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astromother</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box qhthyderabad" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Qhthyderabad</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box ihoroscopegpt" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Ihoroscopegpt</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box unipathinternational" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Unipathinternational</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box thealchamii" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Thealchamii</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrorightsolution" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrorightsolution</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box drhiranmayijhaplasticsurgeon" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Drhiranmayijhaplasticsurgeon</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box dncc" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Dncc</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box eventsolutionservice" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Eventsolutionservice</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box myastrologeryogesh" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Myastrologeryogesh</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box click2astrology" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Click2Astrology</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box enrolbuddy" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Enrolbuddy</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box envisionoverseas" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Envisionoverseas</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box iresshh" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Iresshh</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vijayjoshiastro" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vijayjoshiastro</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box meoimmigration" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Meoimmigration</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box eianholidays" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Eianholidays</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box Enhance-Clinic" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Enhance Clinic</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box afflatusglobalvisa" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Afflatusglobalvisa</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrosatva" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrosatva</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrologerhassija" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrologerhassija</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box Astrobestlandingpage" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrobestlandingpage</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrobest" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrobest</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box ankitadhingrapermanentmakeup" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Ankitadhingrapermanentmakeup</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box cliniqhairclinichyderabad" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Cliniqhairclinichyderabad</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrovijayujjain" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrovijayujjain</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box medhair" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Medhair</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box marvelousaesthetics" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Marvelousaesthetics</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box marble-polishing" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Marble Polishing</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box lojiqs-services" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Lojiqs Services</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box epaterdesignstudio" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Epaterdesignstudio</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box getstudyvisa" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Getstudyvisa</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box heal24clinicpune" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Heal24Clinicpune</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box hair-transplant-in-varanasi" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Hair Transplant In Varanasi</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box panditjimahakalpuja" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Panditjimahakalpuja</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box nurturers" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Nurturers</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box sareenhairclinic" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Sareenhairclinic</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box planeteducationnoida" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Planeteducationnoida</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box theacharyamuktiastrologer" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Theacharyamuktiastrologer</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box monickaaguptanumerologist" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Monickaaguptanumerologist</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box rnpskincarehairtransplant" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Rnpskincarehairtransplant</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box visakingsindia" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Visakingsindia</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box renderbrix" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Renderbrix</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box dietwithroshni" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Dietwithroshni</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box retouchingglobal" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Retouchingglobal</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box sanjaytondon" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Sanjaytondon</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrologycourses" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrologycourses</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box chavan" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Chavan</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box zotails" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Zotails</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box kundali-expert" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Kundali Expert</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box astrologysangam" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Astrologysangam</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box ruketu" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Ruketu</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box dr-pk-talwar" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Dr Pk Talwar</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box medispa-hair-transplant" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Medispa Hair Transplant</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box auqual-hair-services" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Auqual Hair Services</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vlcc-hair" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vlcc Hair</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box meena-bazaar" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Meena Bazaar</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box kundali-shop" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Kundali Shop</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box tanuj-astroseer" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Tanuj Astroseer</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box afodd" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Afodd</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box topfillings" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Topfillings</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box gm-corporate-solution" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Gm Corporate Solution</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box kan-visa-direction" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Kan Visa Direction</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box vijeta-travels" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Vijeta Travels</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box difa" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Difa</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box koncept-academy" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Koncept Academy</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box dreamzone" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Dreamzone</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box asedutech" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Asedutech</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box happy-pet-solution" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Happy Pet Solution</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box the-global-hues" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">The Global Hues</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box healthsolutiongym" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Healthsolutiongym</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box kljplatinumheight" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Kljplatinumheight</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box swarvandana" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Swarvandana</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box wolk-coworking" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Wolk Coworking</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box kodesware" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Kodesware</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box health-first-wellness-center" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Health First Wellness Center</h4>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-6 mb-4">
-					<div style="background: #ffffff; border-radius: 16px; border: 1px solid #e2e8f0; padding: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
-						<div class="image-scroll-box dkcastrology" style="border-radius: 12px; height: 300px; width: 100%; border: 1px solid #cbd5e1;"></div>
-						<div style="margin-top: 14px; text-align: center;">
-							<span class="kdm-badge-pill" style="font-size: 10px; padding: 3px 8px;">RESPONSIVE WEB DESIGN</span>
-							<h4 style="font-size: 15px; font-weight: 700; color: #0f172a; margin-top: 8px; margin-bottom: 0;">Dkcastrology</h4>
-						</div>
+			<!-- Real-Time Search Bar & Category Filter Tabs -->
+			<div class="kdm-portfolio-search-container">
+				<div class="kdm-portfolio-search-box">
+					<i class="fa fa-search kdm-portfolio-search-icon"></i>
+					<input type="text" id="kdmPortfolioSearch" class="kdm-portfolio-search-input" placeholder="Search 130+ websites by brand, domain, or industry (e.g. Healthcare, Law, Astrology, E-Commerce)..." onkeyup="filterWebPortfolio()" oninput="filterWebPortfolio()" aria-label="Search websites portfolio" />
+				</div>
+				<div class="kdm-portfolio-filter-tabs">
+					<button type="button" class="kdm-portfolio-tab-btn active" onclick="setPortfolioTab('all', this)"><i class="fa fa-th-large"></i> All Websites (130+)</button>
+					<button type="button" class="kdm-portfolio-tab-btn tab-latest" onclick="setPortfolioTab('latest', this)"><i class="fa fa-star"></i> ✨ Latest Projects (2025-2026)</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('healthcare', this)"><i class="fa fa-heartbeat"></i> Healthcare &amp; Clinics</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('astrology', this)"><i class="fa fa-gem"></i> Astrology &amp; Spiritual</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('immigration', this)"><i class="fa fa-plane"></i> Visa &amp; Immigration</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('ecommerce', this)"><i class="fa fa-shopping-bag"></i> E-Commerce &amp; Retail</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('legal', this)"><i class="fa fa-balance-scale"></i> Legal &amp; Corporate</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('education', this)"><i class="fa fa-graduation-cap"></i> Education &amp; Tech</button>
+					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('realestate', this)"><i class="fa fa-building"></i> Real Estate &amp; Travel</button>
+				</div>
+			</div>
+
+			<!-- Dynamic Portfolio Grid -->
+			<div class="kdm-portfolio-grid" id="kdmPortfolioGrid">
+
+				<!-- Top Slot Placeholder 1 (Blank - Ready for Screenshot Upload) -->
+				<div class="kdm-portfolio-card kdm-placeholder-card" data-category="latest" data-title="Latest Web Design Project #1">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://latest-project-01.preview</div>
+						</div>
+						<div class="image-scroll-box kdm-portfolio-placeholder">
+							<div class="kdm-placeholder-icon"><i class="fa fa-laptop-code"></i></div>
+							<div class="kdm-placeholder-text">Latest Website Project #1</div>
+							<div class="kdm-placeholder-sub">Screenshot Slot (Upload Ready)</div>
+						</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<h4 class="kdm-portfolio-title">Latest Website Project #1</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
+							<span><i class="fa fa-bolt"></i> Ultra Speed</span>
+							<span><i class="fa fa-shield-alt"></i> Modern Stack</span>
+						</div>
+					</div>
+				</div>
+				<!-- Top Slot Placeholder 2 (Blank - Ready for Screenshot Upload) -->
+				<div class="kdm-portfolio-card kdm-placeholder-card" data-category="latest" data-title="Latest Web Design Project #2">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://latest-project-02.preview</div>
+						</div>
+						<div class="image-scroll-box kdm-portfolio-placeholder">
+							<div class="kdm-placeholder-icon"><i class="fa fa-laptop-code"></i></div>
+							<div class="kdm-placeholder-text">Latest Website Project #2</div>
+							<div class="kdm-placeholder-sub">Screenshot Slot (Upload Ready)</div>
+						</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<h4 class="kdm-portfolio-title">Latest Website Project #2</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
+							<span><i class="fa fa-bolt"></i> Ultra Speed</span>
+							<span><i class="fa fa-shield-alt"></i> Modern Stack</span>
+						</div>
+					</div>
+				</div>
+				<!-- Top Slot Placeholder 3 (Blank - Ready for Screenshot Upload) -->
+				<div class="kdm-portfolio-card kdm-placeholder-card" data-category="latest" data-title="Latest Web Design Project #3">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://latest-project-03.preview</div>
+						</div>
+						<div class="image-scroll-box kdm-portfolio-placeholder">
+							<div class="kdm-placeholder-icon"><i class="fa fa-laptop-code"></i></div>
+							<div class="kdm-placeholder-text">Latest Website Project #3</div>
+							<div class="kdm-placeholder-sub">Screenshot Slot (Upload Ready)</div>
+						</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<h4 class="kdm-portfolio-title">Latest Website Project #3</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
+							<span><i class="fa fa-bolt"></i> Ultra Speed</span>
+							<span><i class="fa fa-shield-alt"></i> Modern Stack</span>
+						</div>
 					</div>
 				</div>
+				<!-- Top Slot Placeholder 4 (Blank - Ready for Screenshot Upload) -->
+				<div class="kdm-portfolio-card kdm-placeholder-card" data-category="latest" data-title="Latest Web Design Project #4">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://latest-project-04.preview</div>
+						</div>
+						<div class="image-scroll-box kdm-portfolio-placeholder">
+							<div class="kdm-placeholder-icon"><i class="fa fa-laptop-code"></i></div>
+							<div class="kdm-placeholder-text">Latest Website Project #4</div>
+							<div class="kdm-placeholder-sub">Screenshot Slot (Upload Ready)</div>
+						</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<h4 class="kdm-portfolio-title">Latest Website Project #4</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
+							<span><i class="fa fa-bolt"></i> Ultra Speed</span>
+							<span><i class="fa fa-shield-alt"></i> Modern Stack</span>
+						</div>
+					</div>
+				</div>
+				<!-- Top Slot Placeholder 5 (Blank - Ready for Screenshot Upload) -->
+				<div class="kdm-portfolio-card kdm-placeholder-card" data-category="latest" data-title="Latest Web Design Project #5">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://latest-project-05.preview</div>
+						</div>
+						<div class="image-scroll-box kdm-portfolio-placeholder">
+							<div class="kdm-placeholder-icon"><i class="fa fa-laptop-code"></i></div>
+							<div class="kdm-placeholder-text">Latest Website Project #5</div>
+							<div class="kdm-placeholder-sub">Screenshot Slot (Upload Ready)</div>
+						</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<h4 class="kdm-portfolio-title">Latest Website Project #5</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
+							<span><i class="fa fa-bolt"></i> Ultra Speed</span>
+							<span><i class="fa fa-shield-alt"></i> Modern Stack</span>
+						</div>
+					</div>
+				</div>
+				<!-- Top Slot Placeholder 6 (Blank - Ready for Screenshot Upload) -->
+				<div class="kdm-portfolio-card kdm-placeholder-card" data-category="latest" data-title="Latest Web Design Project #6">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://latest-project-06.preview</div>
+						</div>
+						<div class="image-scroll-box kdm-portfolio-placeholder">
+							<div class="kdm-placeholder-icon"><i class="fa fa-laptop-code"></i></div>
+							<div class="kdm-placeholder-text">Latest Website Project #6</div>
+							<div class="kdm-placeholder-sub">Screenshot Slot (Upload Ready)</div>
+						</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<h4 class="kdm-portfolio-title">Latest Website Project #6</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
+							<span><i class="fa fa-bolt"></i> Ultra Speed</span>
+							<span><i class="fa fa-shield-alt"></i> Modern Stack</span>
+						</div>
+					</div>
+				</div>
+
+				<!-- advotalks-familylawlawyer -->
+				<div class="kdm-portfolio-card" data-category="legal" data-title="Advotalks — Family Law & Divorce Advocates">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.advotalks.com</div>
+						</div>
+						<div class="image-scroll-box advotalks-familylawlawyer"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">LEGAL & ADVOCATE</span>
+						<h4 class="kdm-portfolio-title">Advotalks — Family Law & Divorce Advocates</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vastuwithajit -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Vastu With Ajit — Vedic Vastu Consultant">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vastuwithajit.com</div>
+						</div>
+						<div class="image-scroll-box vastuwithajit"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & VASTU</span>
+						<h4 class="kdm-portfolio-title">Vastu With Ajit — Vedic Vastu Consultant</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- occultgyan -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Occult Gyan — Vedic Astrology & Numerology">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.occultgyan.com</div>
+						</div>
+						<div class="image-scroll-box occultgyan"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & OCCULT</span>
+						<h4 class="kdm-portfolio-title">Occult Gyan — Vedic Astrology & Numerology</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- qhtgurgaon -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="QHT Hair Clinic Gurgaon — FUE Hair Restoration">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.qhtgurgaon.com</div>
+						</div>
+						<div class="image-scroll-box qhtgurgaon"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & HAIR CLINIC</span>
+						<h4 class="kdm-portfolio-title">QHT Hair Clinic Gurgaon — FUE Hair Restoration</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- thequietspaceyoga -->
+				<div class="kdm-portfolio-card" data-category="wellness" data-title="The Quiet Space Yoga — Holistic Wellness Studio">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.thequietspaceyoga.com</div>
+						</div>
+						<div class="image-scroll-box thequietspaceyoga"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">WELLNESS & YOGA</span>
+						<h4 class="kdm-portfolio-title">The Quiet Space Yoga — Holistic Wellness Studio</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vidaskinandhairclinic -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Vida Skin & Hair Clinic — Bangalore Aesthetics">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vidaskinhairclinic.com</div>
+						</div>
+						<div class="image-scroll-box vidaskinandhairclinic"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & DERMATOLOGY</span>
+						<h4 class="kdm-portfolio-title">Vida Skin & Hair Clinic — Bangalore Aesthetics</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- cossmicconnection -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Cossmic Connection — Numerology & Tarot">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.cossmicconnection.com</div>
+						</div>
+						<div class="image-scroll-box cossmicconnection"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & NUMEROLOGY</span>
+						<h4 class="kdm-portfolio-title">Cossmic Connection — Numerology & Tarot</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- continentalholiday -->
+				<div class="kdm-portfolio-card" data-category="travel" data-title="Continental Holidays — Global Tour Packages">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.continentalholiday.com</div>
+						</div>
+						<div class="image-scroll-box continentalholiday"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TRAVEL & TOURISM</span>
+						<h4 class="kdm-portfolio-title">Continental Holidays — Global Tour Packages</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- migrantmaster -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Migrant Master — PR & Study Visa Consultants">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.migrantmaster.com</div>
+						</div>
+						<div class="image-scroll-box migrantmaster"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Migrant Master — PR & Study Visa Consultants</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- thefinancebulls -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="The Finance Bulls — SEBI Equity Research">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.thefinancebulls.com</div>
+						</div>
+						<div class="image-scroll-box thefinancebulls"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">FINANCE & RESEARCH</span>
+						<h4 class="kdm-portfolio-title">The Finance Bulls — SEBI Equity Research</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- themediabeacon -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="The Media Beacon — PR & Digital Communications">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.themediabeacon.com</div>
+						</div>
+						<div class="image-scroll-box themediabeacon"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">MEDIA & COMMUNICATIONS</span>
+						<h4 class="kdm-portfolio-title">The Media Beacon — PR & Digital Communications</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- thetechnosparks -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="The Techno Sparks — AI & Cloud Engineering">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.thetechnosparks.com</div>
+						</div>
+						<div class="image-scroll-box thetechnosparks"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TECH & SOFTWARE</span>
+						<h4 class="kdm-portfolio-title">The Techno Sparks — AI & Cloud Engineering</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- qhthyderabad-medicines -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="QHT Hyderabad Medicines — Clinic E-Pharmacy">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.qhthyderabad.com</div>
+						</div>
+						<div class="image-scroll-box qhthyderabad-medicines"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & PHARMACY</span>
+						<h4 class="kdm-portfolio-title">QHT Hyderabad Medicines — Clinic E-Pharmacy</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- fusehair-hairtransplant -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Fuse Hair Transplant — World-Renowned FUE">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.fusehair.com</div>
+						</div>
+						<div class="image-scroll-box fusehair-hairtransplant"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Fuse Hair Transplant — World-Renowned FUE</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- thesourcewire -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="The Source Wire — Global News & PR Portal">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.thesourcewire.com</div>
+						</div>
+						<div class="image-scroll-box thesourcewire"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">MEDIA & PUBLISHING</span>
+						<h4 class="kdm-portfolio-title">The Source Wire — Global News & PR Portal</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- aksiraeducation -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="Aksira Education — Study Abroad Mentors">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.aksiraeducation.com</div>
+						</div>
+						<div class="image-scroll-box aksiraeducation"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & STUDY ABROAD</span>
+						<h4 class="kdm-portfolio-title">Aksira Education — Study Abroad Mentors</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- bulkbuddy -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="BulkBuddy — B2B Wholesale Marketplace">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.bulkbuddy.in</div>
+						</div>
+						<div class="image-scroll-box bulkbuddy"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">E-COMMERCE & B2B</span>
+						<h4 class="kdm-portfolio-title">BulkBuddy — B2B Wholesale Marketplace</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- drgirishsharma -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Dr. Girish Sharma — Nephrologist & Physician">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.drgirishsharma.com</div>
+						</div>
+						<div class="image-scroll-box drgirishsharma"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & SPECIALIST</span>
+						<h4 class="kdm-portfolio-title">Dr. Girish Sharma — Nephrologist & Physician</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- reliableimmigration -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Reliable Immigration — Canada PR Visa">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.reliableimmigration.com</div>
+						</div>
+						<div class="image-scroll-box reliableimmigration"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Reliable Immigration — Canada PR Visa</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- ranglalshastri -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Pt. Ranglal Shastri — Celebrity Vedic Jyotish">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.ranglalshastri.com</div>
+						</div>
+						<div class="image-scroll-box ranglalshastri"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & JYOTISH</span>
+						<h4 class="kdm-portfolio-title">Pt. Ranglal Shastri — Celebrity Vedic Jyotish</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- precisionlegal -->
+				<div class="kdm-portfolio-card" data-category="legal" data-title="Precision Legal — Corporate Law & IPR Firm">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.precisionlegal.in</div>
+						</div>
+						<div class="image-scroll-box precisionlegal"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">LEGAL & CORPORATE LAW</span>
+						<h4 class="kdm-portfolio-title">Precision Legal — Corporate Law & IPR Firm</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- falcondistributo -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Falcon Distributors — Commercial Wholesale Supply">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.falcondistributor.com</div>
+						</div>
+						<div class="image-scroll-box falcondistributo"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">DISTRIBUTION & SUPPLY</span>
+						<h4 class="kdm-portfolio-title">Falcon Distributors — Commercial Wholesale Supply</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- cocoona -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Cocoona Clinic Dubai — Plastic Surgery & Aesthetics">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.cocoona.ae</div>
+						</div>
+						<div class="image-scroll-box cocoona"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">COSMETIC & PLASTIC SURGERY</span>
+						<h4 class="kdm-portfolio-title">Cocoona Clinic Dubai — Plastic Surgery & Aesthetics</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- propertylekha -->
+				<div class="kdm-portfolio-card" data-category="realestate" data-title="Property Lekha — Real Estate Investment Advisory">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.propertylekha.com</div>
+						</div>
+						<div class="image-scroll-box propertylekha"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">REAL ESTATE & PROPERTY</span>
+						<h4 class="kdm-portfolio-title">Property Lekha — Real Estate Investment Advisory</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrogagan -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astro Gagan Sharma — Vedic Astrology & Kundali">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrogagan.com</div>
+						</div>
+						<div class="image-scroll-box astrogagan"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & VEDIC</span>
+						<h4 class="kdm-portfolio-title">Astro Gagan Sharma — Vedic Astrology & Kundali</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- thegrowinfy -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="The Growinfy — Digital Growth & Marketing Agency">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.thegrowinfy.com</div>
+						</div>
+						<div class="image-scroll-box thegrowinfy"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">DIGITAL AGENCY</span>
+						<h4 class="kdm-portfolio-title">The Growinfy — Digital Growth & Marketing Agency</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- artofmakingmoney -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Art of Making Money — Financial Literacy & Wealth">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.artofmakingmoney.in</div>
+						</div>
+						<div class="image-scroll-box artofmakingmoney"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">FINANCE & WEALTH</span>
+						<h4 class="kdm-portfolio-title">Art of Making Money — Financial Literacy & Wealth</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- exportshippingfromindia -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Export Shipping From India — International Freight">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.exportshippingindia.com</div>
+						</div>
+						<div class="image-scroll-box exportshippingfromindia"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">LOGISTICS & SHIPPING</span>
+						<h4 class="kdm-portfolio-title">Export Shipping From India — International Freight</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- askerpexperts -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="Ask ERP Experts — Enterprise SAP & Cloud ERP">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.askerpexperts.com</div>
+						</div>
+						<div class="image-scroll-box askerpexperts"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TECH & ENTERPRISE ERP</span>
+						<h4 class="kdm-portfolio-title">Ask ERP Experts — Enterprise SAP & Cloud ERP</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vivaaaesthetic -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Vivaa Aesthetics — Skin Rejuvenation & Laser">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vivaaaesthetic.com</div>
+						</div>
+						<div class="image-scroll-box vivaaaesthetic"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">COSMETIC & DERMATOLOGY</span>
+						<h4 class="kdm-portfolio-title">Vivaa Aesthetics — Skin Rejuvenation & Laser</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- mahitechnicalservices -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Mahi Technical Services — Dubai Engineering & MEP">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.mahitechnical.ae</div>
+						</div>
+						<div class="image-scroll-box mahitechnicalservices"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TECHNICAL SERVICES</span>
+						<h4 class="kdm-portfolio-title">Mahi Technical Services — Dubai Engineering & MEP</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- saabinternationalrealty -->
+				<div class="kdm-portfolio-card" data-category="realestate" data-title="Saab International Realty — Luxury Real Estate">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.saabinternationalrealty.com</div>
+						</div>
+						<div class="image-scroll-box saabinternationalrealty"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">LUXURY REAL ESTATE</span>
+						<h4 class="kdm-portfolio-title">Saab International Realty — Luxury Real Estate</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astroricha-ca -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astro Richa (Canada) — Global Vedic Guidance">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astroricha.com</div>
+						</div>
+						<div class="image-scroll-box astroricha-ca"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & SPIRITUAL</span>
+						<h4 class="kdm-portfolio-title">Astro Richa (Canada) — Global Vedic Guidance</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- clinicounselor -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="CliniCounselor — Clinical Psychology & Mental Health">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.clinicounselor.com</div>
+						</div>
+						<div class="image-scroll-box clinicounselor"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">MENTAL HEALTH & THERAPY</span>
+						<h4 class="kdm-portfolio-title">CliniCounselor — Clinical Psychology & Mental Health</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- salientshoes -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Salient Shoes — Handcrafted Leather Footwear">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.salientshoes.com</div>
+						</div>
+						<div class="image-scroll-box salientshoes"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">E-COMMERCE & FASHION</span>
+						<h4 class="kdm-portfolio-title">Salient Shoes — Handcrafted Leather Footwear</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- peaktrustconsultants -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Peak Trust Consultants — Financial & Corporate Advisory">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.peaktrustconsultants.com</div>
+						</div>
+						<div class="image-scroll-box peaktrustconsultants"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">CORPORATE ADVISORY</span>
+						<h4 class="kdm-portfolio-title">Peak Trust Consultants — Financial & Corporate Advisory</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- jashviconsultant -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Jashvi Consultants — Overseas Education Mentors">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.jashviconsultant.com</div>
+						</div>
+						<div class="image-scroll-box jashviconsultant"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">STUDY ABROAD & VISA</span>
+						<h4 class="kdm-portfolio-title">Jashvi Consultants — Overseas Education Mentors</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- mohamedelkhalouki -->
+				<div class="kdm-portfolio-card" data-category="travel" data-title="Mohamed Elkhalouki — Global Tourism & Travel Expert">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.mohamedelkhalouki.com</div>
+						</div>
+						<div class="image-scroll-box mohamedelkhalouki"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TRAVEL & TOURISM</span>
+						<h4 class="kdm-portfolio-title">Mohamed Elkhalouki — Global Tourism & Travel Expert</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- herahairsolutions -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Hera Hair Solutions (Turkey) — Hair Replacement">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.herahairsolutions.com</div>
+						</div>
+						<div class="image-scroll-box herahairsolutions"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Hera Hair Solutions (Turkey) — Hair Replacement</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- drroshans -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Dr. Roshan’s Neuro & Spine Care Clinic">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.drroshans.com</div>
+						</div>
+						<div class="image-scroll-box drroshans"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & NEUROLOGY</span>
+						<h4 class="kdm-portfolio-title">Dr. Roshan’s Neuro & Spine Care Clinic</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- skinlabclinics-in-lp -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="SkinLab Clinics — Advanced Aesthetic Dermatology">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.skinlabclinics.in</div>
+						</div>
+						<div class="image-scroll-box skinlabclinics-in-lp"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">DERMATOLOGY & LASER</span>
+						<h4 class="kdm-portfolio-title">SkinLab Clinics — Advanced Aesthetic Dermatology</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- qht -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="QHT Clinic — Advanced Hairline Design">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.qhtclinic.com</div>
+						</div>
+						<div class="image-scroll-box qht"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">QHT Clinic — Advanced Hairline Design</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- nebulacrafttech -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="Nebula Craft Tech — Cloud Solutions & DevOps">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.nebulacrafttech.com</div>
+						</div>
+						<div class="image-scroll-box nebulacrafttech"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TECH & CLOUD SOLUTIONS</span>
+						<h4 class="kdm-portfolio-title">Nebula Craft Tech — Cloud Solutions & DevOps</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vistarworldwide -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Vistar Worldwide — Global Sourcing & Supply Chain">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vistarworldwide.com</div>
+						</div>
+						<div class="image-scroll-box vistarworldwide"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">SUPPLY CHAIN & TRADE</span>
+						<h4 class="kdm-portfolio-title">Vistar Worldwide — Global Sourcing & Supply Chain</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- visagurujiglobal -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Visa Guruji Global — Overseas Education & PR">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.visagurujiglobal.com</div>
+						</div>
+						<div class="image-scroll-box visagurujiglobal"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Visa Guruji Global — Overseas Education & PR</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- stellarmatrimony -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Stellar Matrimony — Elite Matchmaking Platform">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.stellarmatrimony.com</div>
+						</div>
+						<div class="image-scroll-box stellarmatrimony"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">MATRIMONY & MATCHMAKING</span>
+						<h4 class="kdm-portfolio-title">Stellar Matrimony — Elite Matchmaking Platform</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- agehairtransplant -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Age Hair Clinic — Hair Restoration & PRP">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.agehairtransplant.com</div>
+						</div>
+						<div class="image-scroll-box agehairtransplant"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Age Hair Clinic — Hair Restoration & PRP</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- bestvisaexpert -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Best Visa Expert — Express Entry & Work Permits">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.bestvisaexpert.com</div>
+						</div>
+						<div class="image-scroll-box bestvisaexpert"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Best Visa Expert — Express Entry & Work Permits</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- drcompass -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Dr. Compass — Healthcare Navigations & Second Opinions">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.drcompass.in</div>
+						</div>
+						<div class="image-scroll-box drcompass"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE CONSULTANCY</span>
+						<h4 class="kdm-portfolio-title">Dr. Compass — Healthcare Navigations & Second Opinions</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- olympushairclini -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Olympus Hair Clinic — Micro FUE Hair Restoration">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.olympushairclinic.com</div>
+						</div>
+						<div class="image-scroll-box olympushairclini"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Olympus Hair Clinic — Micro FUE Hair Restoration</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astromother -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astro Mother — Spiritual Motherhood & Horoscopes">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astromother.com</div>
+						</div>
+						<div class="image-scroll-box astromother"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & SPIRITUAL</span>
+						<h4 class="kdm-portfolio-title">Astro Mother — Spiritual Motherhood & Horoscopes</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- qhthyderabad -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="QHT Hyderabad — Precision FUE Hair Restoration">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.qhthyderabad.com</div>
+						</div>
+						<div class="image-scroll-box qhthyderabad"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">QHT Hyderabad — Precision FUE Hair Restoration</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- ihoroscopegpt -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="iHoroscopeGPT — AI Astrology & Daily Transits">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.ihoroscopegpt.com</div>
+						</div>
+						<div class="image-scroll-box ihoroscopegpt"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">AI ASTROLOGY & TECH</span>
+						<h4 class="kdm-portfolio-title">iHoroscopeGPT — AI Astrology & Daily Transits</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- unipathinternational -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Unipath International — Global Education Partners">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.unipathinternational.com</div>
+						</div>
+						<div class="image-scroll-box unipathinternational"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">STUDY ABROAD & VISA</span>
+						<h4 class="kdm-portfolio-title">Unipath International — Global Education Partners</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- thealchamii -->
+				<div class="kdm-portfolio-card" data-category="wellness" data-title="The Alchamii — Holistic Healing & Energy Balancing">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.thealchamii.com</div>
+						</div>
+						<div class="image-scroll-box thealchamii"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">WELLNESS & HEALING</span>
+						<h4 class="kdm-portfolio-title">The Alchamii — Holistic Healing & Energy Balancing</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrorightsolution -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astro Right Solution — Vedic Remedies & Guidance">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrorightsolution.com</div>
+						</div>
+						<div class="image-scroll-box astrorightsolution"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & REMEDIES</span>
+						<h4 class="kdm-portfolio-title">Astro Right Solution — Vedic Remedies & Guidance</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- drhiranmayijhaplasticsurgeon -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Dr. Hiranmayi Jha — Plastic & Cosmetic Surgeon">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.drhiranmayijha.com</div>
+						</div>
+						<div class="image-scroll-box drhiranmayijhaplasticsurgeon"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">PLASTIC & COSMETIC SURGERY</span>
+						<h4 class="kdm-portfolio-title">Dr. Hiranmayi Jha — Plastic & Cosmetic Surgeon</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- dncc -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="DNCC Clinic — Dermatology & Non-Surgical Care">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.dnccclinics.com</div>
+						</div>
+						<div class="image-scroll-box dncc"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">DERMATOLOGY & SKIN</span>
+						<h4 class="kdm-portfolio-title">DNCC Clinic — Dermatology & Non-Surgical Care</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- eventsolutionservice -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Event Solution Service — Luxury Weddings & Corporate Events">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.eventsolutionservice.com</div>
+						</div>
+						<div class="image-scroll-box eventsolutionservice"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EVENTS & HOSPITALITY</span>
+						<h4 class="kdm-portfolio-title">Event Solution Service — Luxury Weddings & Corporate Events</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- myastrologeryogesh -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astrologer Yogesh — Predictive Vedic Astrology">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.myastrologeryogesh.com</div>
+						</div>
+						<div class="image-scroll-box myastrologeryogesh"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & VEDIC</span>
+						<h4 class="kdm-portfolio-title">Astrologer Yogesh — Predictive Vedic Astrology</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- click2astrology -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Click2Astrology — Online Consultation Portal">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.click2astrology.com</div>
+						</div>
+						<div class="image-scroll-box click2astrology"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & CONSULTATION</span>
+						<h4 class="kdm-portfolio-title">Click2Astrology — Online Consultation Portal</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- enrolbuddy -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="EnrolBuddy — Global University Admissions">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.enrolbuddy.com</div>
+						</div>
+						<div class="image-scroll-box enrolbuddy"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & ADMISSIONS</span>
+						<h4 class="kdm-portfolio-title">EnrolBuddy — Global University Admissions</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- envisionoverseas -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Envision Overseas — Study Abroad Mentorship">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.envisionoverseas.com</div>
+						</div>
+						<div class="image-scroll-box envisionoverseas"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & STUDY ABROAD</span>
+						<h4 class="kdm-portfolio-title">Envision Overseas — Study Abroad Mentorship</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- iresshh -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Iresshh — Designer Haute Couture & Pret Studio">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.iresshh.com</div>
+						</div>
+						<div class="image-scroll-box iresshh"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">E-COMMERCE & FASHION</span>
+						<h4 class="kdm-portfolio-title">Iresshh — Designer Haute Couture & Pret Studio</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vijayjoshiastro -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Vijay Joshi Astro — Kundali & Remedial Jyotish">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vijayjoshiastro.com</div>
+						</div>
+						<div class="image-scroll-box vijayjoshiastro"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & JYOTISH</span>
+						<h4 class="kdm-portfolio-title">Vijay Joshi Astro — Kundali & Remedial Jyotish</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- meoimmigration -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Meo Immigration — Canada & Australia Visa">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.meoimmigration.com</div>
+						</div>
+						<div class="image-scroll-box meoimmigration"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Meo Immigration — Canada & Australia Visa</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- eianholidays -->
+				<div class="kdm-portfolio-card" data-category="travel" data-title="Eian Holidays — Tailored Luxury Vacations">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.eianholidays.com</div>
+						</div>
+						<div class="image-scroll-box eianholidays"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TRAVEL & TOURISM</span>
+						<h4 class="kdm-portfolio-title">Eian Holidays — Tailored Luxury Vacations</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- Enhance-Clinic -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Enhance Clinics — Multi-Specialty Hair & Skin">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.enhanceclinics.com</div>
+						</div>
+						<div class="image-scroll-box Enhance-Clinic"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">COSMETIC & HAIR CLINIC</span>
+						<h4 class="kdm-portfolio-title">Enhance Clinics — Multi-Specialty Hair & Skin</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- afflatusglobalvisa -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Afflatus Global Visa — International Law & Visa">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.afflatusglobalvisa.com</div>
+						</div>
+						<div class="image-scroll-box afflatusglobalvisa"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Afflatus Global Visa — International Law & Visa</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrosatva -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="AstroSatva — Vedic Wisdom & Horoscope Portal">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrosatva.com</div>
+						</div>
+						<div class="image-scroll-box astrosatva"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & HOROSCOPE</span>
+						<h4 class="kdm-portfolio-title">AstroSatva — Vedic Wisdom & Horoscope Portal</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrologerhassija -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astrologer Hassija — KP & Vedic Astrologer">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrologerhassija.com</div>
+						</div>
+						<div class="image-scroll-box astrologerhassija"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & KP SYSTEM</span>
+						<h4 class="kdm-portfolio-title">Astrologer Hassija — KP & Vedic Astrologer</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- Astrobestlandingpage -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="AstroBest — Live Consultation Landing Page">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrobest.in</div>
+						</div>
+						<div class="image-scroll-box Astrobestlandingpage"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & CONSULTATION</span>
+						<h4 class="kdm-portfolio-title">AstroBest — Live Consultation Landing Page</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrobest -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="AstroBest Portal — Daily Horoscopes & Kundali">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrobest.com</div>
+						</div>
+						<div class="image-scroll-box astrobest"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & PORTAL</span>
+						<h4 class="kdm-portfolio-title">AstroBest Portal — Daily Horoscopes & Kundali</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- ankitadhingrapermanentmakeup -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Ankita Dhingra — Permanent Makeup & Microblading">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.ankitadhingra.com</div>
+						</div>
+						<div class="image-scroll-box ankitadhingrapermanentmakeup"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">AESTHETICS & MAKEUP</span>
+						<h4 class="kdm-portfolio-title">Ankita Dhingra — Permanent Makeup & Microblading</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- cliniqhairclinichyderabad -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Cliniq Hair Clinic Hyderabad — Scalp Surgery">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.cliniqhairclinic.com</div>
+						</div>
+						<div class="image-scroll-box cliniqhairclinichyderabad"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Cliniq Hair Clinic Hyderabad — Scalp Surgery</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrovijayujjain -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astro Vijay Ujjain — Vedic Anushthan & Puja">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrovijayujjain.com</div>
+						</div>
+						<div class="image-scroll-box astrovijayujjain"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & PUJA</span>
+						<h4 class="kdm-portfolio-title">Astro Vijay Ujjain — Vedic Anushthan & Puja</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- medhair -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="MedHair Clinic — European Standard Hair Transplant">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.medhairclinic.com</div>
+						</div>
+						<div class="image-scroll-box medhair"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">MedHair Clinic — European Standard Hair Transplant</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- marvelousaesthetics -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Marvelous Aesthetics — Facial Sculpting & Skin">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.marvelousaesthetics.com</div>
+						</div>
+						<div class="image-scroll-box marvelousaesthetics"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">COSMETIC & AESTHETICS</span>
+						<h4 class="kdm-portfolio-title">Marvelous Aesthetics — Facial Sculpting & Skin</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- marble-polishing -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Classic Marble Polishing & Floor Restoration">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.marblepolishing.in</div>
+						</div>
+						<div class="image-scroll-box marble-polishing"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HOME SERVICES & RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Classic Marble Polishing & Floor Restoration</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- lojiqs-services -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="Lojiqs Services — Freight & Logistics Technology">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.lojiqsservices.com</div>
+						</div>
+						<div class="image-scroll-box lojiqs-services"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">LOGISTICS & TECH</span>
+						<h4 class="kdm-portfolio-title">Lojiqs Services — Freight & Logistics Technology</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- epaterdesignstudio -->
+				<div class="kdm-portfolio-card" data-category="realestate" data-title="Épater Design Studio — Architecture & Interiors">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.epaterdesign.com</div>
+						</div>
+						<div class="image-scroll-box epaterdesignstudio"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ARCHITECTURE & INTERIOR</span>
+						<h4 class="kdm-portfolio-title">Épater Design Studio — Architecture & Interiors</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- getstudyvisa -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Get Study Visa — Overseas Education Consultancy">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.getstudyvisa.com</div>
+						</div>
+						<div class="image-scroll-box getstudyvisa"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Get Study Visa — Overseas Education Consultancy</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- heal24clinicpune -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Heal24 Clinic Pune — PRP, GFC & Laser Skin">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.heal24.in</div>
+						</div>
+						<div class="image-scroll-box heal24clinicpune"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & DERMATOLOGY</span>
+						<h4 class="kdm-portfolio-title">Heal24 Clinic Pune — PRP, GFC & Laser Skin</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- hair-transplant-in-varanasi -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Hair Transplant Varanasi — Follicular Unit Clinic">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.hairtransplantvaranasi.com</div>
+						</div>
+						<div class="image-scroll-box hair-transplant-in-varanasi"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Hair Transplant Varanasi — Follicular Unit Clinic</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- panditjimahakalpuja -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Pandit Ji Mahakal Puja — Ujjain Anushthan Kendra">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.panditjimahakalpuja.com</div>
+						</div>
+						<div class="image-scroll-box panditjimahakalpuja"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & ANUSHTHAN</span>
+						<h4 class="kdm-portfolio-title">Pandit Ji Mahakal Puja — Ujjain Anushthan Kendra</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- nurturers -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="Nurturers — Child Development & Behavioral Therapy">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.nurturers.in</div>
+						</div>
+						<div class="image-scroll-box nurturers"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">CHILD DEVELOPMENT & THERAPY</span>
+						<h4 class="kdm-portfolio-title">Nurturers — Child Development & Behavioral Therapy</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- sareenhairclinic -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Sareen Hair Clinic — High-Density Grafting">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.sareenhairclinic.com</div>
+						</div>
+						<div class="image-scroll-box sareenhairclinic"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Sareen Hair Clinic — High-Density Grafting</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- planeteducationnoida -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Planet Education Noida — Study in Australia & UK">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.planeteducationnoida.com</div>
+						</div>
+						<div class="image-scroll-box planeteducationnoida"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">STUDY ABROAD & VISA</span>
+						<h4 class="kdm-portfolio-title">Planet Education Noida — Study in Australia & UK</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- theacharyamuktiastrologer -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Acharya Mukti — Celebrity Vedic Astrologer">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.theacharyamukti.com</div>
+						</div>
+						<div class="image-scroll-box theacharyamuktiastrologer"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & JYOTISH</span>
+						<h4 class="kdm-portfolio-title">Acharya Mukti — Celebrity Vedic Astrologer</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- monickaaguptanumerologist -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Monickaa Gupta — Celebrity Numerologist & Vastu">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.monickaagupta.com</div>
+						</div>
+						<div class="image-scroll-box monickaaguptanumerologist"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & NUMEROLOGY</span>
+						<h4 class="kdm-portfolio-title">Monickaa Gupta — Celebrity Numerologist & Vastu</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- rnpskincarehairtransplant -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="RNP Skin Care & Hair Transplant Clinic">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.rnpskincare.com</div>
+						</div>
+						<div class="image-scroll-box rnpskincarehairtransplant"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & DERMATOLOGY</span>
+						<h4 class="kdm-portfolio-title">RNP Skin Care & Hair Transplant Clinic</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- visakingsindia -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Visa Kings India — Global Immigration Advisory">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.visakingsindia.com</div>
+						</div>
+						<div class="image-scroll-box visakingsindia"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Visa Kings India — Global Immigration Advisory</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- renderbrix -->
+				<div class="kdm-portfolio-card" data-category="realestate" data-title="RenderBrix — 3D Architectural Visualizations">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.renderbrix.com</div>
+						</div>
+						<div class="image-scroll-box renderbrix"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">3D VISUALIZATION & ARCHITECTURE</span>
+						<h4 class="kdm-portfolio-title">RenderBrix — 3D Architectural Visualizations</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- dietwithroshni -->
+				<div class="kdm-portfolio-card" data-category="wellness" data-title="Diet With Roshni — Clinical Nutrition & Weight Loss">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.dietwithroshni.com</div>
+						</div>
+						<div class="image-scroll-box dietwithroshni"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">NUTRITION & WELLNESS</span>
+						<h4 class="kdm-portfolio-title">Diet With Roshni — Clinical Nutrition & Weight Loss</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- retouchingglobal -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="Retouching Global — High-End Photo Post-Production">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.retouchingglobal.com</div>
+						</div>
+						<div class="image-scroll-box retouchingglobal"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TECH & CREATIVE STUDIO</span>
+						<h4 class="kdm-portfolio-title">Retouching Global — High-End Photo Post-Production</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- sanjaytondon -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="Sanjay Tondon — Financial & Tax Law Consultancy">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.sanjaytondon.com</div>
+						</div>
+						<div class="image-scroll-box sanjaytondon"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">FINANCE & TAX LAW</span>
+						<h4 class="kdm-portfolio-title">Sanjay Tondon — Financial & Tax Law Consultancy</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrologycourses -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="Astrology Courses Online — Certified Jyotish Sansthan">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrologycourses.in</div>
+						</div>
+						<div class="image-scroll-box astrologycourses"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & ASTROLOGY</span>
+						<h4 class="kdm-portfolio-title">Astrology Courses Online — Certified Jyotish Sansthan</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- chavan -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Chavan Cosmetic Clinic — Advanced Hair & Skin Care">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.chavanclinic.com</div>
+						</div>
+						<div class="image-scroll-box chavan"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">COSMETIC & DERMATOLOGY</span>
+						<h4 class="kdm-portfolio-title">Chavan Cosmetic Clinic — Advanced Hair & Skin Care</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- zotails -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Zotails — Premium Pet Care & Veterinary Services">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.zotails.com</div>
+						</div>
+						<div class="image-scroll-box zotails"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">PET CARE & E-COMMERCE</span>
+						<h4 class="kdm-portfolio-title">Zotails — Premium Pet Care & Veterinary Services</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- kundali-expert -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Kundali Expert — Online Janam Kundali & Remedies">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.kundaliexpert.com</div>
+						</div>
+						<div class="image-scroll-box kundali-expert"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & KUNDALI</span>
+						<h4 class="kdm-portfolio-title">Kundali Expert — Online Janam Kundali & Remedies</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- astrologysangam -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Astrology Sangam — Vedic Matchmaking & Horoscope">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.astrologysangam.com</div>
+						</div>
+						<div class="image-scroll-box astrologysangam"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & HOROSCOPE</span>
+						<h4 class="kdm-portfolio-title">Astrology Sangam — Vedic Matchmaking & Horoscope</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- ruketu -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Ruketu Astrology — Vedic Consultations & Gems">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.ruketu.com</div>
+						</div>
+						<div class="image-scroll-box ruketu"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & REMEDIES</span>
+						<h4 class="kdm-portfolio-title">Ruketu Astrology — Vedic Consultations & Gems</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- dr-pk-talwar -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Dr. P.K. Talwar — Senior Cosmetic Surgeon (Delhi)">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.drpktalwar.com</div>
+						</div>
+						<div class="image-scroll-box dr-pk-talwar"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">PLASTIC & COSMETIC SURGERY</span>
+						<h4 class="kdm-portfolio-title">Dr. P.K. Talwar — Senior Cosmetic Surgeon (Delhi)</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- medispa-hair-transplant -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Medispa Hair Transplant — World-Class FUE/FUT">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.medispaclinic.com</div>
+						</div>
+						<div class="image-scroll-box medispa-hair-transplant"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Medispa Hair Transplant — World-Class FUE/FUT</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- auqual-hair-services -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Auqual Hair Services — Advanced Non-Surgical Systems">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.auqualhair.com</div>
+						</div>
+						<div class="image-scroll-box auqual-hair-services"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">Auqual Hair Services — Advanced Non-Surgical Systems</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vlcc-hair -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="VLCC Hair Restoration — Clinical Scalp Therapies">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vlccwellness.com</div>
+						</div>
+						<div class="image-scroll-box vlcc-hair"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HAIR RESTORATION</span>
+						<h4 class="kdm-portfolio-title">VLCC Hair Restoration — Clinical Scalp Therapies</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- meena-bazaar -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Meena Bazaar — Designer Ethnic Wear & Sarees">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.meenabazaar.com</div>
+						</div>
+						<div class="image-scroll-box meena-bazaar"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">E-COMMERCE & FASHION</span>
+						<h4 class="kdm-portfolio-title">Meena Bazaar — Designer Ethnic Wear & Sarees</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- kundali-shop -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Kundali Shop — Authentic Gemstones & Yantras">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.kundalishop.com</div>
+						</div>
+						<div class="image-scroll-box kundali-shop"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">E-COMMERCE & SPIRITUAL</span>
+						<h4 class="kdm-portfolio-title">Kundali Shop — Authentic Gemstones & Yantras</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- tanuj-astroseer -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="Tanuj Astro Seer — Predictive Astrology & Vastu">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.tanujastroseer.com</div>
+						</div>
+						<div class="image-scroll-box tanuj-astroseer"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & VASTU</span>
+						<h4 class="kdm-portfolio-title">Tanuj Astro Seer — Predictive Astrology & Vastu</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- afodd -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="AFODD — Academy of Fashion Design & Arts">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.afodd.edu.in</div>
+						</div>
+						<div class="image-scroll-box afodd"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & FASHION</span>
+						<h4 class="kdm-portfolio-title">AFODD — Academy of Fashion Design & Arts</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- topfillings -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="TopFillings — Dental Aesthetics & Implant Center">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.topfillings.com</div>
+						</div>
+						<div class="image-scroll-box topfillings"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & DENTAL</span>
+						<h4 class="kdm-portfolio-title">TopFillings — Dental Aesthetics & Implant Center</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- gm-corporate-solution -->
+				<div class="kdm-portfolio-card" data-category="corporate" data-title="GM Corporate Solutions — Legal & Tax Compliance">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.gmcorporatesolution.com</div>
+						</div>
+						<div class="image-scroll-box gm-corporate-solution"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">CORPORATE & COMPLIANCE</span>
+						<h4 class="kdm-portfolio-title">GM Corporate Solutions — Legal & Tax Compliance</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- kan-visa-direction -->
+				<div class="kdm-portfolio-card" data-category="immigration" data-title="Kan Visa Direction — Canada Immigration Consultants">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.kanvisadirection.com</div>
+						</div>
+						<div class="image-scroll-box kan-visa-direction"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">VISA & IMMIGRATION</span>
+						<h4 class="kdm-portfolio-title">Kan Visa Direction — Canada Immigration Consultants</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- vijeta-travels -->
+				<div class="kdm-portfolio-card" data-category="travel" data-title="Vijeta Travels — Luxury Car Rental & Outstation Tours">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.vijetatravels.com</div>
+						</div>
+						<div class="image-scroll-box vijeta-travels"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TRAVEL & TOURISM</span>
+						<h4 class="kdm-portfolio-title">Vijeta Travels — Luxury Car Rental & Outstation Tours</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- difa -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="DIFA — Delhi Institute of Film & Acting Academy">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.difa.in</div>
+						</div>
+						<div class="image-scroll-box difa"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & CREATIVE ARTS</span>
+						<h4 class="kdm-portfolio-title">DIFA — Delhi Institute of Film & Acting Academy</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- koncept-academy -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="Koncept Academy — Competitive Exam Coaching">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.konceptacademy.com</div>
+						</div>
+						<div class="image-scroll-box koncept-academy"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & COACHING</span>
+						<h4 class="kdm-portfolio-title">Koncept Academy — Competitive Exam Coaching</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- dreamzone -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="DreamZone School of Creative Studies">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.dreamzone.co.in</div>
+						</div>
+						<div class="image-scroll-box dreamzone"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & DESIGN</span>
+						<h4 class="kdm-portfolio-title">DreamZone School of Creative Studies</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- asedutech -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="AS Edutech — Skill Development & Professional Certifications">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.asedutech.com</div>
+						</div>
+						<div class="image-scroll-box asedutech"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & TECH</span>
+						<h4 class="kdm-portfolio-title">AS Edutech — Skill Development & Professional Certifications</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- happy-pet-solution -->
+				<div class="kdm-portfolio-card" data-category="ecommerce" data-title="Happy Pet Solutions — Veterinary Care & Grooming">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.happypetsolutions.com</div>
+						</div>
+						<div class="image-scroll-box happy-pet-solution"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">PET SERVICES & STORE</span>
+						<h4 class="kdm-portfolio-title">Happy Pet Solutions — Veterinary Care & Grooming</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- the-global-hues -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="The Global Hues — Business Magazine & News Portal">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.theglobalhues.com</div>
+						</div>
+						<div class="image-scroll-box the-global-hues"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">MEDIA & MAGAZINE</span>
+						<h4 class="kdm-portfolio-title">The Global Hues — Business Magazine & News Portal</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- healthsolutiongym -->
+				<div class="kdm-portfolio-card" data-category="wellness" data-title="Health Solution Gym — Fitness & Crossfit Studio">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.healthsolutiongym.com</div>
+						</div>
+						<div class="image-scroll-box healthsolutiongym"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">FITNESS & GYM</span>
+						<h4 class="kdm-portfolio-title">Health Solution Gym — Fitness & Crossfit Studio</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- kljplatinumheight -->
+				<div class="kdm-portfolio-card" data-category="realestate" data-title="KLJ Platinum Heights — Luxury Residential Township">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.kljplatinumheights.com</div>
+						</div>
+						<div class="image-scroll-box kljplatinumheight"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">REAL ESTATE & TOWNSHIP</span>
+						<h4 class="kdm-portfolio-title">KLJ Platinum Heights — Luxury Residential Township</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- swarvandana -->
+				<div class="kdm-portfolio-card" data-category="education" data-title="Swar Vandana — Hindustani Classical Music & Dance Academy">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.swarvandana.in</div>
+						</div>
+						<div class="image-scroll-box swarvandana"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">EDUCATION & MUSIC</span>
+						<h4 class="kdm-portfolio-title">Swar Vandana — Hindustani Classical Music & Dance Academy</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- wolk-coworking -->
+				<div class="kdm-portfolio-card" data-category="realestate" data-title="Wolk Co-Working — Premium Shared Workspaces">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.wolkcoworking.com</div>
+						</div>
+						<div class="image-scroll-box wolk-coworking"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">CO-WORKING & OFFICE</span>
+						<h4 class="kdm-portfolio-title">Wolk Co-Working — Premium Shared Workspaces</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- kodesware -->
+				<div class="kdm-portfolio-card" data-category="tech" data-title="Kodesware Technologies — Enterprise Cloud Software">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.kodesware.com</div>
+						</div>
+						<div class="image-scroll-box kodesware"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">TECH & SOFTWARE</span>
+						<h4 class="kdm-portfolio-title">Kodesware Technologies — Enterprise Cloud Software</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- health-first-wellness-center -->
+				<div class="kdm-portfolio-card" data-category="healthcare" data-title="Health First Wellness Centre — Integrative Medicine">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.healthfirstwellness.com</div>
+						</div>
+						<div class="image-scroll-box health-first-wellness-center"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">HEALTHCARE & WELLNESS</span>
+						<h4 class="kdm-portfolio-title">Health First Wellness Centre — Integrative Medicine</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+				<!-- dkcastrology -->
+				<div class="kdm-portfolio-card" data-category="astrology" data-title="DKC Astrology — Predictive Horoscope Analysis">
+					<div class="kdm-browser-frame">
+						<div class="kdm-browser-bar">
+							<div class="kdm-browser-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="kdm-browser-url"><i class="fa fa-lock"></i> https://www.dkcastrology.com</div>
+						</div>
+						<div class="image-scroll-box dkcastrology"></div>
+						<div class="kdm-scroll-hint"><i class="fa fa-mouse-pointer"></i> Hover to scroll full page</div>
+					</div>
+					<div class="kdm-portfolio-card-info">
+						<span class="kdm-portfolio-badge">ASTROLOGY & HOROSCOPE</span>
+						<h4 class="kdm-portfolio-title">DKC Astrology — Predictive Horoscope Analysis</h4>
+						<div class="kdm-portfolio-meta">
+							<span><i class="fa fa-check-circle"></i> Responsive UI</span>
+							<span><i class="fa fa-bolt"></i> Fast Speed</span>
+							<span><i class="fa fa-search"></i> SEO Ready</span>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- No Search Result Found Fallback -->
+			<div id="kdmNoPortfolioFound" style="display: none; text-align: center; padding: 60px 20px;">
+				<div style="font-size: 45px; color: #94a3b8; margin-bottom: 12px;"><i class="fa fa-search"></i></div>
+				<h4 style="font-size: 20px; font-weight: 700; color: #1e293b; margin-bottom: 6px;">No Website Project Found</h4>
+				<p style="color: #64748b; font-size: 14.5px;">Try searching with different keywords like 'Astrology', 'Clinic', 'Visa', or 'Law'.</p>
 			</div>
 		</div>
-	</div>
+	</section>
 
-	<!-- Design Principles Grid Section Starts -->
+<!-- Design Principles Grid Section Starts -->
 	<div class="kdm-ppc-services-wrapper">
 		<div class="container">
 			<div class="row">
@@ -1748,4 +4116,57 @@
 	</section>
 </div>
 <script src="js/kdm-faq.js"></script>
+
+<script>
+(function() {
+	'use strict';
+
+	window.currentPortfolioTab = 'all';
+
+	window.setPortfolioTab = function(category, btn) {
+		window.currentPortfolioTab = category;
+		var tabs = document.querySelectorAll('.kdm-portfolio-tab-btn');
+		tabs.forEach(function(t) { t.classList.remove('active'); });
+		if (btn) btn.classList.add('active');
+		window.filterWebPortfolio();
+	};
+
+	window.filterWebPortfolio = function() {
+		var input = document.getElementById('kdmPortfolioSearch');
+		var filter = input ? input.value.toLowerCase().trim() : '';
+		var activeCategory = window.currentPortfolioTab || 'all';
+		var cards = document.querySelectorAll('#kdmPortfolioGrid .kdm-portfolio-card');
+		var visibleCount = 0;
+
+		cards.forEach(function(card) {
+			var title = (card.getAttribute('data-title') || '').toLowerCase();
+			var category = (card.getAttribute('data-category') || '').toLowerCase();
+			var textContent = card.textContent.toLowerCase();
+
+			var matchesCategory = (activeCategory === 'all') || 
+				(activeCategory === category) || 
+				(activeCategory === 'realestate' && (category === 'realestate' || category === 'travel')) ||
+				(activeCategory === 'legal' && (category === 'legal' || category === 'corporate')) ||
+				(activeCategory === 'education' && (category === 'education' || category === 'tech'));
+
+			var matchesSearch = (filter === '') || 
+				title.indexOf(filter) > -1 || 
+				category.indexOf(filter) > -1 || 
+				textContent.indexOf(filter) > -1;
+
+			if (matchesCategory && matchesSearch) {
+				card.style.display = 'flex';
+				visibleCount++;
+			} else {
+				card.style.display = 'none';
+			}
+		});
+
+		var emptyState = document.getElementById('kdmNoPortfolioFound');
+		if (emptyState) {
+			emptyState.style.display = (visibleCount === 0) ? 'block' : 'none';
+		}
+	};
+})();
+</script>
 </asp:Content>
