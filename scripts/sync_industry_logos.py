@@ -18,6 +18,20 @@ INDUSTRY_MAPPINGS = {
         'cta_title': 'Want Similar 380%+ Consultation Growth For Your Astrology Practice or App?',
         'cta_desc': "Join India's most trusted digital marketing agency for astrologers. Get custom SEO strategies, Google PPC, and verified high-intent consultation lead funnels."
     },
+    'astrology-mobile-app': {
+        'page': 'astrology-app-development.aspx',
+        'dir': 'astrology-mobile-app',
+        'industry_label': 'Astrology Mobile App',
+        'badge': 'Astrology App',
+        'desc': 'Verified Astrology Mobile Application',
+        'pill_text': 'TRUSTED BY LEADING ASTROLOGY MOBILE APPS & PLATFORMS',
+        'heading': 'Astrology Mobile Apps &amp; Clients <span class="kdm-blue-gradient">We Have Worked With</span>',
+        'subtitle': 'From live video/audio consultation apps and automated Kundli platforms to AI-driven horoscope solutions — explore the astrology mobile apps built, scaled, and empowered by <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.',
+        'search_placeholder': 'Search astrology app clients by brand name (e.g., AstroChats, AstroCaller, Prarthana, YuvaAstro)...',
+        'empty_title': 'No Astrology App Client Found',
+        'cta_title': 'Want to Build &amp; Scale Your Own Astrology Mobile App?',
+        'cta_desc': "Partner with India's leading astrology app development agency. Get custom iOS &amp; Android apps, WebRTC consultation engines, and high-ROI user acquisition campaigns."
+    },
     'real-estate': {
         'page': 'real-estate-digital-marketing.aspx',
         'industry_label': 'Real Estate',
@@ -517,6 +531,51 @@ ASTROLOGY_DESCRIPTIONS = {
     'yuvaastroastrologyapp.webp': 'Gen-Z & Millennial Focused Astrology App for Career & Matchmaking'
 }
 
+ASTRO_APP_BRAND_OVERRIDES = {
+    'Prarthana Mobile App.webp': 'Prarthana App',
+    'SugandhimAstro mobile app.webp': 'Sugandhim Astro App',
+    'astrocaller mobile app.webp': 'AstroCaller App',
+    'astrochats Mobile App.webp': 'AstroChats App',
+    'astroficial AI mobile  App.webp': 'Astroficial AI App',
+    'astropush mobile app.webp': 'AstroPush App',
+    'astrovedayani mobile app.webp': 'Astrovedayani App',
+    'jyotishcall mobile app.webp': 'JyotishCall App',
+    'kundaliexpert mobile app.webp': 'Kundali Expert App',
+    'life-chakra mobile app.webp': 'Life Chakra App',
+    'mymysticmaster mobile app.webp': 'My Mystic Master App',
+    'yuvaastro mobile app.webp': 'YuvaAstro App',
+}
+
+ASTRO_APP_BADGES = {
+    'Prarthana Mobile App.webp': 'Puja & Astro App',
+    'SugandhimAstro mobile app.webp': 'Spiritual & Astro App',
+    'astrocaller mobile app.webp': 'Live Calling App',
+    'astrochats Mobile App.webp': 'Astrology Chat App',
+    'astroficial AI mobile  App.webp': 'AI Astrology App',
+    'astropush mobile app.webp': 'Kundli & Transit App',
+    'astrovedayani mobile app.webp': 'Vedic Jyotish App',
+    'jyotishcall mobile app.webp': 'Consultation App',
+    'kundaliexpert mobile app.webp': 'Vedic Kundli App',
+    'life-chakra mobile app.webp': 'Chakra & Astro App',
+    'mymysticmaster mobile app.webp': 'Mystic Astro App',
+    'yuvaastro mobile app.webp': 'Youth Astro App',
+}
+
+ASTRO_APP_DESCRIPTIONS = {
+    'Prarthana Mobile App.webp': 'Daily Prayers, Live Temple Darshan, Vedic Rituals & Astrology Consultations',
+    'SugandhimAstro mobile app.webp': 'Personalized Horoscopes, Vastu Guidance, Gemology & Jyotish Consultations',
+    'astrocaller mobile app.webp': 'Real-Time Voice & Video Consultations with Verified Astrologers Worldwide',
+    'astrochats Mobile App.webp': 'Instant 24/7 Astrologer Chat, Kundli Matching & Daily Horoscope Predictions',
+    'astroficial AI mobile  App.webp': 'Next-Gen AI Astrological Intelligence, Instant Chart Analysis & Predictions',
+    'astropush mobile app.webp': 'Automated Kundli Generation, Daily Panchang & Planetary Transit Alerts',
+    'astrovedayani mobile app.webp': 'Authentic Vedic Horoscopes, Kundli Milan, Remedial Gemstones & Puja Booking',
+    'jyotishcall mobile app.webp': 'Low-Latency Live Astrologer Audio/Video Calls with Automated Wallet Billing',
+    'kundaliexpert mobile app.webp': 'Precision Swiss Ephemeris Kundli Charts, Dasha Calculation & Gun Milan Matching',
+    'life-chakra mobile app.webp': 'Chakra Healing, Astrological Meditation, Tarot Card Readings & Aura Balancing',
+    'mymysticmaster mobile app.webp': 'Multi-Disciplinary Astrology, Tarot Reading, Palmistry & Spiritual Mentorship',
+    'yuvaastro mobile app.webp': 'Youth-Centric Modern Astrology, Career Guidance, Love Synastry & Compatibility',
+}
+
 STOCK_MARKET_BRAND_OVERRIDES = {
     'ART of Making Money.webp': 'Art of Making Money',
     'Allaboutfinances.webp': 'All About Finances',
@@ -827,6 +886,8 @@ def clean_brand_name(filename, industry_key=None):
         return NEPHROLOGIST_BRAND_OVERRIDES[filename]
     if filename in NEPHROLOGIST_BRAND_OVERRIDES:
         return NEPHROLOGIST_BRAND_OVERRIDES[filename]
+    if industry_key in ('astrology-mobile-app', 'astrology-app') and filename in ASTRO_APP_BRAND_OVERRIDES:
+        return ASTRO_APP_BRAND_OVERRIDES[filename]
     if industry_key in ('astrologer', 'astrology') and filename in ASTROLOGY_BRAND_OVERRIDES:
         return ASTROLOGY_BRAND_OVERRIDES[filename]
     if industry_key in ('stock-market', 'stock-market-institute') and filename in STOCK_MARKET_BRAND_OVERRIDES:
@@ -930,6 +991,9 @@ def sync_industry(industry_key, custom_dir=None, custom_page=None):
         if industry_key == 'cosmetic-surgeon':
             client_badge = COSMETIC_SURGEON_BADGES.get(f, badge_text)
             client_desc = COSMETIC_SURGEON_DESCRIPTIONS.get(f, desc_text)
+        elif industry_key in ('astrology-mobile-app', 'astrology-app'):
+            client_badge = ASTRO_APP_BADGES.get(f, badge_text)
+            client_desc = ASTRO_APP_DESCRIPTIONS.get(f, desc_text)
         elif industry_key in ('astrologer', 'astrology'):
             client_badge = ASTROLOGY_BADGES.get(f, badge_text)
             client_desc = ASTROLOGY_DESCRIPTIONS.get(f, desc_text)
@@ -1104,9 +1168,9 @@ def sync_industry(industry_key, custom_dir=None, custom_page=None):
     else:
         print(f"Section 1B placeholder not found in {page_name}. Adding after Section 1...")
         # If Section 1B not yet present, insert right after hero section (Section 1) or before Section 2
-        hero_pattern = re.compile(r'(<!-- ===== 1\..*?(?:</section>|</div>\s*</div>\s*</div>))(\s*)(?=<!-- ===== 2\.)', re.DOTALL)
+        hero_pattern = re.compile(r'(<!-- ===== 1\..*?(?:<!-- ===== END HERO SECTION ===== -->|</section>|</div>\s*</div>\s*</div>))(\s*)(?=<!-- ===== 2\.)', re.DOTALL)
         if not hero_pattern.search(content):
-            hero_pattern = re.compile(r'(<!-- ===== 1\..*?(?:</section>|</div>\s*</div>\s*</div>))', re.DOTALL)
+            hero_pattern = re.compile(r'(<!-- ===== 1\..*?(?:<!-- ===== END HERO SECTION ===== -->|</section>|</div>\s*</div>\s*</div>))', re.DOTALL)
         if hero_pattern.search(content):
             content = hero_pattern.sub(r'\1\n\n' + new_section_html, content, count=1)
             with open(page_path, 'w', encoding='utf-8') as fp:
