@@ -308,7 +308,7 @@
 		</div>
 		<!-- ===== END HERO SECTION ===== -->
 
-      <!-- ===== 1B. KDM-IND-CLIENTS-SHOWCASE: INDUSTRY CLIENTS SHOWCASE SECTION ===== -->
+            <!-- ===== 1B. KDM-IND-CLIENTS-SHOWCASE: INDUSTRY CLIENTS SHOWCASE SECTION ===== -->
       <section class="kdm-industry-clients-section">
         <div class="container">
           <div class="text-center" style="max-width: 900px; margin: 0 auto 35px auto;">
@@ -327,7 +327,7 @@
           <div class="kdm-client-marquee-wrapper">
             <!-- Row 1: Left Scroll -->
             <div class="kdm-client-marquee-track kdm-marquee-left">
-              <div class="kdm-client-marquee-group">
+              <div class="kdm-client-marquee-group" style="animation-duration: 21s;">
                 
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -364,9 +364,45 @@
             <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
           </div>
           <span class="kdm-client-marquee-name">JyotishCall App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Kundali Expert App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Life Chakra App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">My Mystic Master App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Prarthana App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Sugandhim Astro App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">YuvaAstro App</span>
         </div>
               </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true">
+              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 21s;">
                 
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -403,37 +439,55 @@
             <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
           </div>
           <span class="kdm-client-marquee-name">JyotishCall App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Kundali Expert App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Life Chakra App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">My Mystic Master App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Prarthana App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/SugandhimAstro%20mobile%20app.webp" alt="Sugandhim Astro App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Sugandhim Astro App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">YuvaAstro App</span>
         </div>
               </div>
             </div>
 
             <!-- Row 2: Right Scroll -->
             <div class="kdm-client-marquee-track kdm-marquee-right">
-              <div class="kdm-client-marquee-group">
+              <div class="kdm-client-marquee-group" style="animation-duration: 21s;">
                 
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
           </div>
-          <span class="kdm-client-marquee-name">Kundali Expert App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Life Chakra App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">My Mystic Master App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Prarthana App</span>
+          <span class="kdm-client-marquee-name">YuvaAstro App</span>
         </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -443,36 +497,72 @@
         </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
           </div>
-          <span class="kdm-client-marquee-name">YuvaAstro App</span>
+          <span class="kdm-client-marquee-name">Prarthana App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">My Mystic Master App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Life Chakra App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Kundali Expert App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">JyotishCall App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Astrovedayani App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AstroPush App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Astroficial AI App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AstroChats App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AstroCaller App</span>
         </div>
               </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true">
+              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 21s;">
                 
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
           </div>
-          <span class="kdm-client-marquee-name">Kundali Expert App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Life Chakra App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">My Mystic Master App</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Prarthana App</span>
+          <span class="kdm-client-marquee-name">YuvaAstro App</span>
         </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -482,9 +572,63 @@
         </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/astrology-mobile-app/yuvaastro%20mobile%20app.webp" alt="YuvaAstro App Logo" loading="lazy" decoding="async" />
+            <img src="images/client/astrology-mobile-app/Prarthana%20Mobile%20App.webp" alt="Prarthana App Logo" loading="lazy" decoding="async" />
           </div>
-          <span class="kdm-client-marquee-name">YuvaAstro App</span>
+          <span class="kdm-client-marquee-name">Prarthana App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/mymysticmaster%20mobile%20app.webp" alt="My Mystic Master App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">My Mystic Master App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/life-chakra%20mobile%20app.webp" alt="Life Chakra App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Life Chakra App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/kundaliexpert%20mobile%20app.webp" alt="Kundali Expert App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Kundali Expert App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/jyotishcall%20mobile%20app.webp" alt="JyotishCall App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">JyotishCall App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astrovedayani%20mobile%20app.webp" alt="Astrovedayani App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Astrovedayani App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astropush%20mobile%20app.webp" alt="AstroPush App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AstroPush App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astroficial%20AI%20mobile%20%20App.webp" alt="Astroficial AI App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Astroficial AI App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astrochats%20Mobile%20App.webp" alt="AstroChats App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AstroChats App</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/astrology-mobile-app/astrocaller%20mobile%20app.webp" alt="AstroCaller App Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AstroCaller App</span>
         </div>
               </div>
             </div>

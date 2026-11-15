@@ -1028,13 +1028,17 @@ def sync_industry(industry_key, custom_dir=None, custom_page=None):
     # Strict A to Z alphabetical ordering
     clients.sort(key=lambda c: c['name'].lower())
 
-    if len(clients) <= 4:
+    if len(clients) <= 12:
         row1 = clients
         row2 = list(reversed(clients))
     else:
         half = (len(clients) + 1) // 2
         row1 = clients[:half]
         row2 = clients[half:]
+
+    # Dynamic marquee speed calculation (standard ~1.75s per logo matching industry pages)
+    dur1 = max(18, min(45, round(len(row1) * 1.75)))
+    dur2 = max(18, min(45, round(len(row2) * 1.75)))
 
     def build_marquee_items(items):
         html = ''
@@ -1100,20 +1104,20 @@ def sync_industry(industry_key, custom_dir=None, custom_page=None):
           <div class="kdm-client-marquee-wrapper">
             <!-- Row 1: Left Scroll -->
             <div class="kdm-client-marquee-track kdm-marquee-left">
-              <div class="kdm-client-marquee-group">
+              <div class="kdm-client-marquee-group" style="animation-duration: {dur1}s;">
                 {build_marquee_items(row1)}
               </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true">
+              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: {dur1}s;">
                 {build_marquee_items(row1)}
               </div>
             </div>
 
             <!-- Row 2: Right Scroll -->
             <div class="kdm-client-marquee-track kdm-marquee-right">
-              <div class="kdm-client-marquee-group">
+              <div class="kdm-client-marquee-group" style="animation-duration: {dur2}s;">
                 {build_marquee_items(row2)}
               </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true">
+              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: {dur2}s;">
                 {build_marquee_items(row2)}
               </div>
             </div>
