@@ -92,6 +92,28 @@
 				<!-- <div id="1" class="blog-grid"> -->
 				<div id="blog-grid" class="blog-grid">
 					<div class="blog-card">
+						<a href="facebook-ads-for-financial-advisors.aspx">
+							<img src="img/facebook-ads-for-financial-advisors.webp" 
+								onerror="this.onerror=null; this.src='../images/logo.webp';"
+								alt="Facebook Ads for Financial Advisors: The Complete Meta Ads Guide for SEBI Registered Advisors in India"
+								loading="eager" fetchpriority="high">
+						</a>
+						<div class="blog-content">
+							<div class="blog-category">Social Media</div>
+							<a href="facebook-ads-for-financial-advisors.aspx">
+								<div class="blog-title">Facebook Ads for Financial Advisors: The Complete Meta Ads Guide for SEBI Registered Advisors in India</div>
+							</a>
+							<div class="blog-description">The complete Meta Ads guide for SEBI registered financial advisors (RA & IA) and stock market institutes in India. Learn policy compliance, CAPI setup, high-converting...
+								<a href="facebook-ads-for-financial-advisors.aspx" class="read-more-btn">Read More</a>
+							</div>
+							<div class="blog-meta">
+								<span>By<a href="https://www.kingofdigitalmarketing.com/"> King of Digital Marketing</a></span>
+								<span>November 29, 2026</span>
+							</div>
+						</div>
+					</div>
+
+					<div class="blog-card">
 						<a href="meta-live-video-ads-instagram-facebook.aspx">
 							<img src="images/meta-live-video-ads-instagram-facebook.webp" 
 								onerror="this.onerror=null; this.src='../images/logo.webp';"
@@ -140,7 +162,7 @@
 							<img src="images/tarot-card-reader-lead-generation.webp" 
 								onerror="this.onerror=null; this.src='../images/logo.webp';"
 								alt="Lead Generation for Tarot Card Reader: How to Get Quality Paying Clients Online"
-								loading="eager" fetchpriority="high">
+								loading="lazy" decoding="async">
 						</a>
 						<div class="blog-content">
 							<div class="blog-category">Tarot Marketing</div>
@@ -333,7 +355,7 @@
 						</div>
 					</div>
 
-					<div class="blog-card">
+					<div class="blog-card" style="display: none;">
 						<a href="what-to-study-about-podcast-marketing.aspx">
 							<img src="images/Study%20Podcast%20Marketing.webp" 
 								onerror="this.onerror=null; this.src='../images/logo.webp';"

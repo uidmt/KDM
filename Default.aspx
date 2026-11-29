@@ -2427,84 +2427,76 @@
                             </div>
 
                             <div class="kdm-blogs-v2-container">
-                                <a href="https://www.kingofdigitalmarketing.com/blog/meta-live-video-ads-instagram-facebook.aspx"
-                                    target="_blank" class="kdm-blog-card-v2">
-                                    <div class="kdm-blog-icon-hub">
-                                        <i class="fa fa-line-chart"></i>
+                            <a href="https://www.kingofdigitalmarketing.com/blog/facebook-ads-for-financial-advisors.aspx"
+                                target="_blank" class="kdm-blog-card-v2">
+                                <div class="kdm-blog-icon-hub">
+                                    <i class="fa fa-line-chart"></i>
+                                </div>
+                                <div class="kdm-blog-content-body">
+                                    <div class="kdm-blog-meta-bar">
+                                        <span class="kdm-blog-pill">Social Media</span>
+                                        <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> November 29, 2026</span>
                                     </div>
-                                    <div class="kdm-blog-content-body">
-                                        <div class="kdm-blog-meta-bar">
-                                            <span class="kdm-blog-pill">Social Media</span>
-                                            <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02,
-                                                2026</span>
-                                        </div>
-                                        <h4 class="kdm-blog-heading">Meta Live Video Ads 2026: How to Run Ads on
-                                            Instagram and Facebook Live</h4>
-                                    </div>
-                                    <div class="kdm-blog-arrow-hub">
-                                        <i class="fa fa-chevron-right"></i>
-                                    </div>
-                                </a>
+                                    <h4 class="kdm-blog-heading">Facebook Ads for Financial Advisors: The Complete Meta Ads Guide for SEBI Register...</h4>
+                                </div>
+                                <div class="kdm-blog-arrow-hub">
+                                    <i class="fa fa-chevron-right"></i>
+                                </div>
+                            </a>
 
-                                <a href="https://www.kingofdigitalmarketing.com/blog/seo-freelancer-in-dubai-uae.aspx"
-                                    target="_blank" class="kdm-blog-card-v2">
-                                    <div class="kdm-blog-icon-hub">
-                                        <i class="fa fa-search"></i>
+                            <a href="https://www.kingofdigitalmarketing.com/blog/meta-live-video-ads-instagram-facebook.aspx"
+                                target="_blank" class="kdm-blog-card-v2">
+                                <div class="kdm-blog-icon-hub">
+                                    <i class="fa fa-line-chart"></i>
+                                </div>
+                                <div class="kdm-blog-content-body">
+                                    <div class="kdm-blog-meta-bar">
+                                        <span class="kdm-blog-pill">Social Media</span>
+                                        <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02, 2026</span>
                                     </div>
-                                    <div class="kdm-blog-content-body">
-                                        <div class="kdm-blog-meta-bar">
-                                            <span class="kdm-blog-pill">SEO Strategy UAE &amp; Dubai</span>
-                                            <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02,
-                                                2026</span>
-                                        </div>
-                                        <h4 class="kdm-blog-heading">SEO Freelancer in Dubai UAE: Why Business Owners
-                                            Choose Direct 13+ Years Expertise...</h4>
-                                    </div>
-                                    <div class="kdm-blog-arrow-hub">
-                                        <i class="fa fa-chevron-right"></i>
-                                    </div>
-                                </a>
+                                    <h4 class="kdm-blog-heading">Meta Live Video Ads 2026: How to Run Ads on Instagram and Facebook Live</h4>
+                                </div>
+                                <div class="kdm-blog-arrow-hub">
+                                    <i class="fa fa-chevron-right"></i>
+                                </div>
+                            </a>
 
-                                <a href="https://www.kingofdigitalmarketing.com/blog/tarot-card-reader-lead-generation.aspx"
-                                    target="_blank" class="kdm-blog-card-v2">
-                                    <div class="kdm-blog-icon-hub">
-                                        <i class="fa fa-magic"></i>
+                            <a href="https://www.kingofdigitalmarketing.com/blog/seo-freelancer-in-dubai-uae.aspx"
+                                target="_blank" class="kdm-blog-card-v2">
+                                <div class="kdm-blog-icon-hub">
+                                    <i class="fa fa-search"></i>
+                                </div>
+                                <div class="kdm-blog-content-body">
+                                    <div class="kdm-blog-meta-bar">
+                                        <span class="kdm-blog-pill">SEO Strategy  UAE &amp; Dubai</span>
+                                        <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02, 2026</span>
                                     </div>
-                                    <div class="kdm-blog-content-body">
-                                        <div class="kdm-blog-meta-bar">
-                                            <span class="kdm-blog-pill">Tarot Marketing</span>
-                                            <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02,
-                                                2026</span>
-                                        </div>
-                                        <h4 class="kdm-blog-heading">Lead Generation for Tarot Card Reader: How to Get
-                                            Quality Paying Clients Online</h4>
-                                    </div>
-                                    <div class="kdm-blog-arrow-hub">
-                                        <i class="fa fa-chevron-right"></i>
-                                    </div>
-                                </a>
+                                    <h4 class="kdm-blog-heading">SEO Freelancer in Dubai UAE: Why Business Owners Choose Direct 13+ Years Expertise...</h4>
+                                </div>
+                                <div class="kdm-blog-arrow-hub">
+                                    <i class="fa fa-chevron-right"></i>
+                                </div>
+                            </a>
 
-                                <a href="https://www.kingofdigitalmarketing.com/blog/how-to-get-clients-for-astrology-consultation.aspx"
-                                    target="_blank" class="kdm-blog-card-v2">
-                                    <div class="kdm-blog-icon-hub">
-                                        <i class="fa fa-star"></i>
+                            <a href="https://www.kingofdigitalmarketing.com/blog/tarot-card-reader-lead-generation.aspx"
+                                target="_blank" class="kdm-blog-card-v2">
+                                <div class="kdm-blog-icon-hub">
+                                    <i class="fa fa-magic"></i>
+                                </div>
+                                <div class="kdm-blog-content-body">
+                                    <div class="kdm-blog-meta-bar">
+                                        <span class="kdm-blog-pill">Tarot Marketing</span>
+                                        <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02, 2026</span>
                                     </div>
-                                    <div class="kdm-blog-content-body">
-                                        <div class="kdm-blog-meta-bar">
-                                            <span class="kdm-blog-pill">Astrology Marketing</span>
-                                            <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> September
-                                                16, 2026</span>
-                                        </div>
-                                        <h4 class="kdm-blog-heading">How to Get Clients for Astrology Consultation: The
-                                            Complete Step-by-Step Guide</h4>
-                                    </div>
-                                    <div class="kdm-blog-arrow-hub">
-                                        <i class="fa fa-chevron-right"></i>
-                                    </div>
-                                </a>
-                            </div>
+                                    <h4 class="kdm-blog-heading">Lead Generation for Tarot Card Reader: How to Get Quality Paying Clients Online</h4>
+                                </div>
+                                <div class="kdm-blog-arrow-hub">
+                                    <i class="fa fa-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
 
-                            <div class="kdm-more-blogs-btn-wrap">
+                        <div class="kdm-more-blogs-btn-wrap">
                                 <a href="https://www.kingofdigitalmarketing.com/blog/" target="_blank"
                                     class="kdm-more-blogs-btn">
                                     <span>Read More Blogs</span> <i class="fa fa-arrow-right"></i>

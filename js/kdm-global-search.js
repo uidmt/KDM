@@ -227,7 +227,7 @@
     "t": "Astrology App Development Company",
     "u": "https://www.kingofdigitalmarketing.com/astrology-app-development.aspx",
     "c": "Industry",
-    "d": "Build high-engagement iOS and Android astrology apps with King of Digital Marketing. Live astrologer chat/call, automated Kundl...",
+    "d": "Astrology App Development Company in Delhi, India. Build iOS and Android astrology apps with Live astrologer chat/call, automat...",
     "k": "astrology app development astrology app development company, astrology mobile app development, custom astrology app developers, kundli app development, horoscope app developmen"
   },
   {
@@ -2054,7 +2054,7 @@
     "t": "Best Mobile App Development Company in Delhi, India",
     "u": "https://www.kingofdigitalmarketing.com/mobile-app-development-company.aspx",
     "c": "Service",
-    "d": "Scale your business with India&apos;s leading mobile app development company in Delhi. Custom iOS, Android &amp; Flutter mobile...",
+    "d": "leading mobile app development company in Delhi, India. Custom iOS, Android &amp; Flutter mobile apps engineered for speed, hig...",
     "k": "mobile app development company mobile app development company in delhi, best mobile app development company, ios app development, mobile app development services, flutter app develo"
   },
   {
@@ -2516,8 +2516,8 @@
     "t": "Website Design Portfolio",
     "u": "https://www.kingofdigitalmarketing.com/website-design-portfolio.aspx",
     "c": "Resource",
-    "d": "Explore our website design portfolio featuring 100+ live corporate websites, e-commerce stores, custom landing pages, and web a...",
-    "k": "website design portfolio website design portfolio, website development portfolio, responsive web design showcase, e-commerce website portfolio"
+    "d": "Explore our website design portfolio featuring 130+ live corporate websites, e-commerce stores, custom landing pages, and web a...",
+    "k": "website design portfolio website design portfolio, website development portfolio, responsive web design showcase, e-commerce website portfolio, web design company delhi, ui ux"
   },
   {
     "t": "Best Website Design Company in Allahabad (Prayagraj)",
@@ -3113,6 +3113,13 @@
     "c": "Blog",
     "d": "Explore top blog ideas for eye clinics, covering eye health, treatments, trends, and patient care. Get inspired with our Eye Cl...",
     "k": "eye clinic blog topics eye clinic blogs, latest eye clinic topics, blog titles for eye clinic, blog content for eye clinic, eye clinic blog ideas"
+  },
+  {
+    "t": "Facebook Ads for Financial Advisors in India [SEBI Registered]",
+    "u": "https://www.kingofdigitalmarketing.com/blog/facebook-ads-for-financial-advisors.aspx",
+    "c": "Blog",
+    "d": "The complete Meta Ads guide for SEBI registered financial advisors (RA &amp; IA) and stock market institutes in India. Learn po...",
+    "k": "facebook ads for financial advisors facebook ads for financial advisors, meta ads for financial advisors, financial advisor facebook ads, stock market meta ads, sebi registered investmen"
   },
   {
     "t": "Facebook Ads vs. Google Ads: Which One Is Better for Your Business?",

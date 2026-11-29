@@ -1009,3 +1009,114 @@ button.kdm-cta-btn i,
     padding-left: 16px !important;
     text-decoration: none !important;
 }
+
+/* ==========================================================================
+   KDM BLOG - CLIENT RESULTS & CASE STUDIES SHOWCASE
+   ========================================================================== */
+.kdm-client-results-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+    gap: 20px !important;
+    margin: 24px 0 32px 0 !important;
+}
+.kdm-client-result-card {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+.kdm-client-result-card:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 24px rgba(2, 132, 199, 0.12) !important;
+    border-color: #0284c7 !important;
+}
+.kdm-client-card-logo-wrap {
+    height: 60px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #f8fafc !important;
+    border-radius: 8px !important;
+    padding: 8px !important;
+    margin-bottom: 14px !important;
+    border: 1px solid #f1f5f9 !important;
+}
+.kdm-client-card-logo {
+    max-height: 48px !important;
+    max-width: 140px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+.kdm-client-card-title {
+    font-size: 17px !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    margin: 0 0 4px 0 !important;
+}
+.kdm-client-card-subtitle {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    color: #0284c7 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 10px !important;
+}
+.kdm-client-card-desc {
+    font-size: 13.5px !important;
+    color: #475569 !important;
+    line-height: 1.55 !important;
+    margin-bottom: 16px !important;
+}
+.kdm-client-card-metrics {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    padding: 10px 6px !important;
+    text-align: center !important;
+}
+.kdm-client-card-metric-val {
+    display: block !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+}
+.kdm-client-card-metric-lbl {
+    display: block !important;
+    font-size: 10.5px !important;
+    color: #64748b !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.3px !important;
+    margin-top: 2px !important;
+}
+.kdm-diagram-box {
+    margin: 25px 0 !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08) !important;
+    background: #0f172a !important;
+}
+.kdm-diagram-box img {
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+}
+.kdm-diagram-caption {
+    padding: 10px 16px !important;
+    background: #1e293b !important;
+    color: #94a3b8 !important;
+    font-size: 13px !important;
+    border-top: 1px solid #334155 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
