@@ -477,6 +477,18 @@
 					padding: 34px 0 42px;
 					background-position: 75% top;
 				}
+				.sa-hero .container {
+					padding-left: 20px !important;
+					padding-right: 20px !important;
+				}
+				.sa-hero-row {
+					margin-left: 0 !important;
+					margin-right: 0 !important;
+				}
+				.sa-hero-row > [class*="col-"] {
+					padding-left: 4px !important;
+					padding-right: 4px !important;
+				}
 				.sa-hero-badge {
 					font-size: 11.5px;
 					padding: 5px 14px;
