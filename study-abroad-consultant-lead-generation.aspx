@@ -778,16 +778,76 @@
 
 			/* Marquee Logos */
 			.sa-marquee-section {
-				background: #ffffff;
-				padding: 30px 0;
+				background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+				padding: 36px 0 42px;
 				border-bottom: 1px solid #e2e8f0;
 				overflow: hidden;
 			}
 
+			.sa-marquee-header {
+				text-align: center;
+				margin-bottom: 24px;
+			}
+
+			.sa-marquee-badge {
+				display: inline-block;
+				background: #eff6ff;
+				color: #1d4ed8;
+				border: 1px solid #bfdbfe;
+				font-size: 11.5px;
+				font-weight: 800;
+				text-transform: uppercase;
+				letter-spacing: 1px;
+				padding: 5px 14px;
+				border-radius: 30px;
+				margin-bottom: 8px;
+			}
+
+			.sa-marquee-title {
+				font-size: 22px;
+				font-weight: 800;
+				color: #0f172a;
+				margin: 0;
+				line-height: 1.3;
+			}
+
+			.sa-marquee-title span {
+				color: #1d4ed8;
+			}
+
+			.sa-marquee-viewport {
+				position: relative;
+				overflow: hidden;
+				width: 100%;
+				padding: 6px 0;
+			}
+
+			.sa-marquee-viewport::before,
+			.sa-marquee-viewport::after {
+				content: '';
+				position: absolute;
+				top: 0;
+				bottom: 0;
+				width: 85px;
+				z-index: 3;
+				pointer-events: none;
+			}
+
+			.sa-marquee-viewport::before {
+				left: 0;
+				background: linear-gradient(90deg, #f8fafc 0%, rgba(248, 250, 252, 0) 100%);
+			}
+
+			.sa-marquee-viewport::after {
+				right: 0;
+				background: linear-gradient(270deg, #f8fafc 0%, rgba(248, 250, 252, 0) 100%);
+			}
+
 			.sa-marquee-track {
 				display: flex;
-				width: 250%;
-				animation: marqueeScroll 25s linear infinite;
+				width: max-content;
+				gap: 18px;
+				animation: marqueeScroll 32s linear infinite;
 			}
 
 			.sa-marquee-track:hover {
@@ -795,26 +855,51 @@
 			}
 
 			.sa-logo-item {
-				width: 170px;
+				width: 180px;
+				height: 76px;
 				flex-shrink: 0;
+				background: #ffffff;
+				border: 1px solid #e2e8f0;
+				border-radius: 14px;
+				box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
 				display: flex;
 				align-items: center;
 				justify-content: center;
-				padding: 0 15px;
-				filter: grayscale(100%);
-				opacity: 0.75;
-				transition: all 0.3s ease;
+				padding: 12px 18px;
+				transition: all 0.25s ease;
 			}
 
 			.sa-logo-item:hover {
-				filter: grayscale(0%);
-				opacity: 1;
-				transform: scale(1.08);
+				border-color: #3b82f6;
+				box-shadow: 0 10px 24px rgba(37, 99, 235, 0.14);
+				transform: translateY(-3px);
 			}
 
 			.sa-logo-item img {
-				max-height: 48px;
+				max-height: 46px;
+				max-width: 135px;
+				object-fit: contain;
 				width: auto;
+				display: block;
+			}
+
+			@media (max-width: 767px) {
+				.sa-marquee-title {
+					font-size: 18px;
+				}
+				.sa-marquee-viewport::before,
+				.sa-marquee-viewport::after {
+					width: 35px;
+				}
+				.sa-logo-item {
+					width: 150px;
+					height: 66px;
+					padding: 10px 14px;
+				}
+				.sa-logo-item img {
+					max-height: 38px;
+					max-width: 115px;
+				}
 			}
 
 			/* Section Header */
@@ -1382,32 +1467,39 @@
 			<!-- 2. CLIENT LOGOS MARQUEE AT TOP -->
 			<section class="sa-marquee-section">
 				<div class="container">
-					<p
-						style="text-align: center; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #64748b; margin-bottom: 16px;">
-						TRUSTED BY 50+ LEADING STUDY ABROAD &amp; MBBS VISA CONSULTANCIES
-					</p>
-				</div>
-				<div class="sa-marquee-track">
-					<div class="sa-logo-item"><img src="images/GotoUniversity.webp" alt="GotoUniversity"></div>
-					<div class="sa-logo-item"><img src="images/AS Edutech.webp" alt="AS Edutech"></div>
-					<div class="sa-logo-item"><img src="images/foucs.webp" alt="Focus Education"></div>
-					<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy"></div>
-					<div class="sa-logo-item"><img src="images/aicsimmigration.webp" alt="AICS Immigration"></div>
-					<div class="sa-logo-item"><img src="images/afflatusglobalvisa_img.webp" alt="Afflatus Global Visa">
+					<div class="sa-marquee-header">
+						<span class="sa-marquee-badge"><i class="fa fa-check-circle"></i> 100+ Global &amp; Indian Consultancies</span>
+						<h3 class="sa-marquee-title">Trusted by <span>100+ Leading Study Abroad</span> &amp; MBBS Visa Consultancies</h3>
 					</div>
-					<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas"></div>
-					<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC"></div>
-					<div class="sa-logo-item"><img src="images/bnps_img.webp" alt="BNPS"></div>
-					<div class="sa-logo-item"><img src="images/advisely_img.webp" alt="Advisely App"></div>
-					<div class="sa-logo-item"><img src="images/canx.webp" alt="CanX Visa"></div>
-					<div class="sa-logo-item"><img src="images/get.webp" alt="Get Overseas"></div>
-					<!-- Duplicate for infinite smooth loop -->
-					<div class="sa-logo-item"><img src="images/GotoUniversity.webp" alt="GotoUniversity"></div>
-					<div class="sa-logo-item"><img src="images/AS Edutech.webp" alt="AS Edutech"></div>
-					<div class="sa-logo-item"><img src="images/foucs.webp" alt="Focus Education"></div>
-					<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy"></div>
-					<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas"></div>
-					<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC"></div>
+				</div>
+				<div class="sa-marquee-viewport">
+					<div class="sa-marquee-track">
+						<div class="sa-logo-item"><img src="images/GotoUniversity.webp" alt="GotoUniversity" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/AS Edutech.webp" alt="AS Edutech" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/foucs.webp" alt="Focus Education" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/aicsimmigration.webp" alt="AICS Immigration" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/afflatusglobalvisa_img.webp" alt="Afflatus Global Visa" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/bnps_img.webp" alt="BNPS" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/advisely_img.webp" alt="Advisely App" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/canx.webp" alt="CanX Visa" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/get.webp" alt="Get Overseas" loading="lazy" decoding="async" /></div>
+						<!-- Exact duplicate for seamless infinite loop -->
+						<div class="sa-logo-item"><img src="images/GotoUniversity.webp" alt="GotoUniversity" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/AS Edutech.webp" alt="AS Edutech" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/foucs.webp" alt="Focus Education" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/aicsimmigration.webp" alt="AICS Immigration" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/afflatusglobalvisa_img.webp" alt="Afflatus Global Visa" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/bnps_img.webp" alt="BNPS" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/advisely_img.webp" alt="Advisely App" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/canx.webp" alt="CanX Visa" loading="lazy" decoding="async" /></div>
+						<div class="sa-logo-item"><img src="images/get.webp" alt="Get Overseas" loading="lazy" decoding="async" /></div>
+					</div>
 				</div>
 			</section>
 
