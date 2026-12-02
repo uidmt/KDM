@@ -974,6 +974,217 @@
 				display: block;
 			}
 
+			/* Real Campaign Performance Dashboard Section */
+			.sa-dash-section {
+				padding: 62px 0;
+				background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+				border-bottom: 1px solid #e2e8f0;
+			}
+
+			.sa-dash-badge {
+				display: inline-block;
+				background: #e0f2fe;
+				color: #0088cc;
+				border: 1px solid #bae6fd;
+				font-size: 12px;
+				font-weight: 800;
+				padding: 5px 16px;
+				border-radius: 30px;
+				letter-spacing: 0.8px;
+				text-transform: uppercase;
+				margin-bottom: 10px;
+			}
+
+			.sa-dash-stats-row {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 14px;
+				max-width: 920px;
+				margin: 0 auto 28px auto;
+			}
+
+			.sa-dash-stat-pill {
+				background: #ffffff;
+				border: 1px solid #e2e8f0;
+				border-radius: 12px;
+				padding: 12px 14px;
+				text-align: center;
+				box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+			}
+
+			.sa-dash-stat-val {
+				font-size: 20px;
+				font-weight: 800;
+				color: #0088cc;
+				line-height: 1.2;
+			}
+
+			.sa-dash-stat-lbl {
+				font-size: 12px;
+				font-weight: 600;
+				color: #475569;
+				margin-top: 2px;
+			}
+
+			.sa-dash-viewer {
+				background: #0f172a;
+				border-radius: 18px;
+				padding: 18px;
+				box-shadow: 0 20px 50px rgba(15, 23, 42, 0.16);
+				border: 1px solid #1e293b;
+				position: relative;
+			}
+
+			.sa-dash-stage {
+				position: relative;
+				overflow: hidden;
+				border-radius: 12px;
+				background: #ffffff;
+			}
+
+			.sa-dash-slide {
+				display: none;
+			}
+
+			.sa-dash-slide.active {
+				display: block;
+			}
+
+			.sa-dash-slide img {
+				width: 100%;
+				height: auto;
+				display: block;
+				cursor: zoom-in;
+			}
+
+			.sa-dash-bar {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				flex-wrap: wrap;
+				gap: 12px;
+				margin-top: 14px;
+				color: #e2e8f0;
+			}
+
+			.sa-dash-caption {
+				font-size: 13.5px;
+				font-weight: 600;
+				color: #f8fafc;
+			}
+
+			.sa-dash-caption span {
+				color: #38bdf8;
+				font-weight: 800;
+				margin-right: 6px;
+			}
+
+			.sa-dash-nav {
+				display: flex;
+				align-items: center;
+				gap: 8px;
+			}
+
+			.sa-dash-nav-btn {
+				background: rgba(255, 255, 255, 0.12);
+				border: 1px solid rgba(255, 255, 255, 0.25);
+				color: #ffffff;
+				width: 36px;
+				height: 36px;
+				border-radius: 50%;
+				cursor: pointer;
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				transition: all 0.2s ease;
+			}
+
+			.sa-dash-nav-btn:hover {
+				background: #0088cc;
+				border-color: #0088cc;
+			}
+
+			.sa-dash-thumbs {
+				display: grid;
+				grid-template-columns: repeat(7, 1fr);
+				gap: 10px;
+				margin-top: 14px;
+			}
+
+			.sa-dash-thumb {
+				border-radius: 8px;
+				overflow: hidden;
+				border: 2px solid transparent;
+				opacity: 0.6;
+				cursor: pointer;
+				transition: all 0.2s ease;
+				background: #ffffff;
+			}
+
+			.sa-dash-thumb.active,
+			.sa-dash-thumb:hover {
+				border-color: #38bdf8;
+				opacity: 1;
+				transform: translateY(-2px);
+			}
+
+			.sa-dash-thumb img {
+				width: 100%;
+				height: 48px;
+				object-fit: cover;
+				display: block;
+			}
+
+			/* Lightbox */
+			.sa-dash-lightbox {
+				display: none;
+				position: fixed;
+				inset: 0;
+				background: rgba(2, 6, 23, 0.9);
+				z-index: 99999;
+				align-items: center;
+				justify-content: center;
+				padding: 20px;
+			}
+
+			.sa-dash-lightbox.open {
+				display: flex;
+			}
+
+			.sa-dash-lightbox img {
+				max-width: 96%;
+				max-height: 90vh;
+				border-radius: 10px;
+				box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+			}
+
+			.sa-dash-lightbox-close {
+				position: absolute;
+				top: 18px;
+				right: 24px;
+				background: #ffffff;
+				color: #0f172a;
+				border: none;
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				font-size: 20px;
+				font-weight: 800;
+				cursor: pointer;
+			}
+
+			@media (max-width: 767px) {
+				.sa-dash-stats-row {
+					grid-template-columns: repeat(2, 1fr);
+				}
+				.sa-dash-thumbs {
+					grid-template-columns: repeat(4, 1fr);
+				}
+				.sa-dash-viewer {
+					padding: 12px;
+				}
+			}
+
 			.sa-case-badge {
 				display: inline-block;
 				background: #e6f3ff;
@@ -1461,7 +1672,7 @@
 						<div class="sa-stat-strip-item">
 							<div class="sa-stat-strip-icon"><i class="fa fa-bar-chart"></i></div>
 							<div>
-								<div class="sa-stat-strip-num">10,000+</div>
+								<div class="sa-stat-strip-num">50,000+</div>
 								<div class="sa-stat-strip-lbl">Qualified Student Leads Generated</div>
 							</div>
 						</div>
@@ -1933,6 +2144,88 @@
 				</div>
 			</section>
 
+			<!-- 2C. REAL CAMPAIGN PERFORMANCE DASHBOARD -->
+			<section id="real-campaign-dashboard" class="sa-dash-section">
+				<div class="container">
+					<div class="sa-title-center" style="margin-bottom: 26px;">
+						<span class="sa-dash-badge"><i class="fa fa-check-circle"></i> Verified Ad Account Proofs</span>
+						<h2>Real Campaign <span style="color: #0088cc;">Performance Dashboard</span></h2>
+						<p>Live Meta Ads Manager screenshots across Study Abroad, MBBS Abroad, Education Fairs &amp; Student Visa campaigns.</p>
+					</div>
+
+					<div class="sa-dash-stats-row">
+						<div class="sa-dash-stat-pill">
+							<div class="sa-dash-stat-val">₹59L+</div>
+							<div class="sa-dash-stat-lbl">Verified Ad Spend</div>
+						</div>
+						<div class="sa-dash-stat-pill">
+							<div class="sa-dash-stat-val">256+</div>
+							<div class="sa-dash-stat-lbl">Tested Ad Sets</div>
+						</div>
+						<div class="sa-dash-stat-pill">
+							<div class="sa-dash-stat-val">₹15 – ₹183</div>
+							<div class="sa-dash-stat-lbl">Verified Cost / Lead</div>
+						</div>
+						<div class="sa-dash-stat-pill">
+							<div class="sa-dash-stat-val">100%</div>
+							<div class="sa-dash-stat-lbl">Real Client Accounts</div>
+						</div>
+					</div>
+
+					<div class="sa-dash-viewer">
+						<div class="sa-dash-stage">
+							<div class="sa-dash-slide active" data-caption="1 / 7 &bull; 256 Ad Sets | ₹29,44,353 Spent — Study Abroad, Mumbai, Global Edu Fair &amp; EU Business School">
+								<img src="images/study-abroad-dashboards/dashboard-1.webp" alt="Real Campaign Performance Dashboard 1 - Study Abroad &amp; Global Edu Fair" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+							<div class="sa-dash-slide" data-caption="2 / 7 &bull; 65 Ad Sets | ₹4,26,184 Spent — Canada PR, Abroad UK PG, MBBS Narrow &amp; Malawi Student Leads">
+								<img src="images/study-abroad-dashboards/dashboard-2.webp" alt="Real Campaign Performance Dashboard 2 - Canada PR &amp; MBBS Abroad" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+							<div class="sa-dash-slide" data-caption="3 / 7 &bull; 59 Ad Sets | 2,207 Leads @ ₹179.14 Avg CPL — Delhi Italy, Mumbai Study Abroad &amp; Jaipur">
+								<img src="images/study-abroad-dashboards/dashboard-3.webp" alt="Real Campaign Performance Dashboard 3 - 2207 Student Leads" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+							<div class="sa-dash-slide" data-caption="4 / 7 &bull; 217 Campaigns | ₹23,32,154 Spent — SOE UK Event, Kigali Europe, Malawi UK/Canada &amp; Chandigarh">
+								<img src="images/study-abroad-dashboards/dashboard-4.webp" alt="Real Campaign Performance Dashboard 4 - Africa &amp; India Multi-Country Campaigns" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+							<div class="sa-dash-slide" data-caption="5 / 7 &bull; Last 30 Days | ₹14.98–₹40.23 CPL — Ausbildung Webinar Africa, Malawi, Kigali, Harare &amp; Kolkata Germany">
+								<img src="images/study-abroad-dashboards/dashboard-5.webp" alt="Real Campaign Performance Dashboard 5 - High Performing Active Campaigns" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+							<div class="sa-dash-slide" data-caption="6 / 7 &bull; 24 Ad Sets | MBA, Online MBA, Metro Cities &amp; Tier 1/2 City Student Lead Campaigns">
+								<img src="images/study-abroad-dashboards/dashboard-6.webp" alt="Real Campaign Performance Dashboard 6 - Tier 1 &amp; 2 Education Leads" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+							<div class="sa-dash-slide" data-caption="7 / 7 &bull; Direct Messaging Conversations | 47 Study Abroad Inquiries @ ₹72.34 Per Conversation">
+								<img src="images/study-abroad-dashboards/dashboard-7.webp" alt="Real Campaign Performance Dashboard 7 - Study Abroad Messaging Leads" onclick="openDashLightbox(this.src)" loading="lazy" decoding="async" />
+							</div>
+						</div>
+
+						<div class="sa-dash-bar">
+							<div class="sa-dash-caption" id="saDashCaption">
+								<span>Dashboard Proof:</span> 1 / 7 &bull; 256 Ad Sets | ₹29,44,353 Spent &mdash; Study Abroad, Mumbai, Global Edu Fair &amp; EU Business School
+							</div>
+							<div class="sa-dash-nav">
+								<button type="button" class="sa-dash-nav-btn" onclick="changeDashSlide(-1)" aria-label="Previous Dashboard"><i class="fa fa-chevron-left"></i></button>
+								<button type="button" class="sa-dash-nav-btn" onclick="changeDashSlide(1)" aria-label="Next Dashboard"><i class="fa fa-chevron-right"></i></button>
+							</div>
+						</div>
+
+						<div class="sa-dash-thumbs">
+							<div class="sa-dash-thumb active" onclick="goToDashSlide(0)"><img src="images/study-abroad-dashboards/dashboard-1.webp" alt="Dashboard 1" loading="lazy" /></div>
+							<div class="sa-dash-thumb" onclick="goToDashSlide(1)"><img src="images/study-abroad-dashboards/dashboard-2.webp" alt="Dashboard 2" loading="lazy" /></div>
+							<div class="sa-dash-thumb" onclick="goToDashSlide(2)"><img src="images/study-abroad-dashboards/dashboard-3.webp" alt="Dashboard 3" loading="lazy" /></div>
+							<div class="sa-dash-thumb" onclick="goToDashSlide(3)"><img src="images/study-abroad-dashboards/dashboard-4.webp" alt="Dashboard 4" loading="lazy" /></div>
+							<div class="sa-dash-thumb" onclick="goToDashSlide(4)"><img src="images/study-abroad-dashboards/dashboard-5.webp" alt="Dashboard 5" loading="lazy" /></div>
+							<div class="sa-dash-thumb" onclick="goToDashSlide(5)"><img src="images/study-abroad-dashboards/dashboard-6.webp" alt="Dashboard 6" loading="lazy" /></div>
+							<div class="sa-dash-thumb" onclick="goToDashSlide(6)"><img src="images/study-abroad-dashboards/dashboard-7.webp" alt="Dashboard 7" loading="lazy" /></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Dashboard Lightbox Modal -->
+			<div id="saDashLightbox" class="sa-dash-lightbox" onclick="if(event.target===this) closeDashLightbox();">
+				<button type="button" class="sa-dash-lightbox-close" onclick="closeDashLightbox()" aria-label="Close">&times;</button>
+				<img id="saDashLightboxImg" src="" alt="Campaign Dashboard Preview" />
+			</div>
+
 			<!-- 3. SLIDING CASE STUDIES FOR 12+ PROJECTS -->
 			<section id="case-studies-slider" style="padding: 60px 0; background: #f8fafc;">
 				<div class="container">
@@ -1978,15 +2271,15 @@
 								</div>
 							</div>
 
-							<!-- Aliff -->
+							<!-- Aliff Overseas -->
 							<div class="sa-case-card">
 								<div>
 									<div class="sa-case-logo-wrap">
-										<img src="images/client/study-abroad-immigration-consultant/aliff.webp" alt="Aliff Logo" loading="lazy" decoding="async" />
+										<img src="images/client/study-abroad-immigration-consultant/aliff.webp" alt="Aliff Overseas Logo" loading="lazy" decoding="async" />
 									</div>
-									<h3>Aliff</h3>
+									<h3>Aliff Overseas</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Student leads from Metro cities of India for UK, USA, Canada &amp; Australia Admissions
+										<strong>Focus:</strong> Student leads from Metro cities of India &amp; Education Fair registrations for UK, USA, Canada &amp; Australia Admissions
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built full-funnel Google Search, YouTube retargeting &amp; Local SEO dominance generating consistent high-ticket student enrollments.</p>
 								</div>
@@ -2807,36 +3100,24 @@
 			</section>
 
 			<!-- 8. CONSULTATION CTA & FORM SECTION -->
-			<section id="consultation-booking" class="container">
-				<div class="sa-consultation-cta">
+			<!-- 9. BOTTOM CALL TO ACTION STRIP -->
+			<section id="consultation-booking" class="container" style="margin-bottom: 40px;">
+				<div class="sa-consultation-cta" style="padding: 42px 28px; border-radius: 20px;">
 					<h2>Ready to Scale Your Student Intake Enrollments?</h2>
-					<p>Book Your Free Lead Audit &amp; Strategy Session with King of Digital Marketing Today.</p>
+					<p style="margin-bottom: 24px;">Book Your Free Lead Audit &amp; Strategy Session with King of Digital Marketing Today.</p>
 
-					<div
-						style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px;">
+					<div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+						<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow" style="background: #facc15; color: #0f172a !important;">
+							<i class="fa fa-rocket"></i> Get Free Marketing Strategy
+						</a>
 						<a href="https://api.whatsapp.com/send?phone=919821918208&text=Hello!%20I%20want%20study%20abroad%20consultant%20lead%20generation%20strategy"
-							target="_blank" class="sa-btn-glow" style="background: #25d366;"><i
-								class="fa fa-whatsapp"></i> Chat on WhatsApp</a>
-						<a href="tel:+919555696058" class="sa-btn-glow"
-							style="background: #ffffff; color: #0088cc !important;"><i class="fa fa-phone"></i> Call Now
-							(+91 95556 96058)</a>
-					</div>
-
-					<!-- Contact Form Embed Card -->
-					<div
-						style="max-width: 700px; margin: 0 auto; background: #ffffff; padding: 28px 24px; border-radius: 20px; box-shadow: 0 20px 45px rgba(0,0,0,0.22); border: 1px solid rgba(255,255,255,0.4); text-align: left;">
-						<div style="text-align: center; margin-bottom: 20px;">
-							<span
-								style="background: linear-gradient(135deg, #e6f3ff 0%, #cce7ff 100%); color: #0088cc; font-size: 12px; font-weight: 800; padding: 5px 16px; border-radius: 30px; letter-spacing: 1px; text-transform: uppercase; display: inline-block; margin-bottom: 8px;">
-								FAST PRIORITY RESPONSE
-							</span>
-							<h3 style="color: #0f172a; font-size: 24px; font-weight: 800; margin-bottom: 4px;">Get Your
-								Free Student Lead Campaign Audit</h3>
-							<p style="color: #64748b; font-size: 14px; margin: 0;">Fill out the form below to receive
-								customized CPL &amp; intake strategy recommendations.</p>
-						</div>
-						<iframe scrolling="no" src="contact.aspx"
-							style="height: 500px; width:100%; border:none; border-radius:12px; overflow:hidden;"></iframe>
+							target="_blank" class="sa-btn-glow" style="background: #25d366;">
+							<i class="fa fa-whatsapp"></i> Chat on WhatsApp
+						</a>
+						<a href="tel:+919821918208" class="sa-btn-glow"
+							style="background: #ffffff; color: #0088cc !important;">
+							<i class="fa fa-phone"></i> Call Now (+91 98219 18208)
+						</a>
 					</div>
 				</div>
 			</section>
@@ -2867,6 +3148,40 @@
 				if (sliderIndex > maxIndex) sliderIndex = maxIndex;
 
 				track.style.transform = `translateX(-${sliderIndex * cardWidth}px)`;
+			}
+
+			// Real Campaign Performance Dashboard Slider & Lightbox
+			var currentDashIdx = 0;
+			function showDashSlide(idx) {
+				var slides = document.querySelectorAll('.sa-dash-slide');
+				var thumbs = document.querySelectorAll('.sa-dash-thumb');
+				if (!slides.length) return;
+				currentDashIdx = (idx + slides.length) % slides.length;
+				for (var i = 0; i < slides.length; i++) {
+					slides[i].classList.toggle('active', i === currentDashIdx);
+					if (thumbs[i]) thumbs[i].classList.toggle('active', i === currentDashIdx);
+				}
+				var cap = slides[currentDashIdx].getAttribute('data-caption') || '';
+				var capEl = document.getElementById('saDashCaption');
+				if (capEl) capEl.innerHTML = '<span>Dashboard Proof:</span> ' + cap;
+			}
+			function changeDashSlide(dir) {
+				showDashSlide(currentDashIdx + dir);
+			}
+			function goToDashSlide(idx) {
+				showDashSlide(idx);
+			}
+			function openDashLightbox(src) {
+				var lb = document.getElementById('saDashLightbox');
+				var img = document.getElementById('saDashLightboxImg');
+				if (lb && img) {
+					img.src = src;
+					lb.classList.add('open');
+				}
+			}
+			function closeDashLightbox() {
+				var lb = document.getElementById('saDashLightbox');
+				if (lb) lb.classList.remove('open');
 			}
 
 			// Listen for postMessage from contact.aspx to auto-resize iframe height dynamically
