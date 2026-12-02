@@ -1963,18 +1963,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-intent MBBS &amp; study abroad inquiries across Tier 1 &amp; Tier 2 cities with Meta Reels &amp; Google Search funnels.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+410%</div>
-											<div class="sa-metric-lbl">Student Leads</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">5.1x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">₹145</div>
-											<div class="sa-metric-lbl">Avg CPL</div>
+											<div class="sa-metric-val">-38%</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -1997,18 +1993,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built full-funnel Google Search, YouTube retargeting &amp; Local SEO dominance generating consistent high-ticket student enrollments.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+360%</div>
 											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.6x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">#1</div>
-											<div class="sa-metric-lbl">Local SEO</div>
+											<div class="sa-metric-val">+48%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2031,18 +2023,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Executed targeted Meta lead generation &amp; Google Ads campaigns driving verified PR &amp; overseas study consultations daily.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+330%</div>
-											<div class="sa-metric-lbl">Visa Inquiries</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.4x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">-38%</div>
-											<div class="sa-metric-lbl">CPL Drop</div>
+											<div class="sa-metric-val">-36%</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2065,18 +2053,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Meta lead funnels + IELTS audience targeting &amp; instant WhatsApp connect driving high counselor-to-student conversions.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+280%</div>
-											<div class="sa-metric-lbl">Enrollments</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">3.8x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">88%</div>
-											<div class="sa-metric-lbl">Connect Rate</div>
+											<div class="sa-metric-val">+42%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2099,18 +2083,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted Google Search &amp; Performance Max campaigns scaling verified student inquiries across India &amp; UAE.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+420%</div>
-											<div class="sa-metric-lbl">Inquiries</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">-35%</div>
-											<div class="sa-metric-lbl">CPL Red.</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">15+</div>
-											<div class="sa-metric-lbl">Countries</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2133,18 +2113,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Multi-channel paid acquisition &amp; CRM-integrated lead qualification boosting monthly university offer letters.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+295%</div>
-											<div class="sa-metric-lbl">Intake Leads</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.1x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">650+</div>
-											<div class="sa-metric-lbl">Monthly Leads</div>
+											<div class="sa-metric-val">+39%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2167,18 +2143,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-intent Google Search campaigns capturing ready-to-apply study visa and PR prospects.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+310%</div>
-											<div class="sa-metric-lbl">Leads</div>
+											<div class="sa-metric-val">-34%</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.2x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">22 Days</div>
-											<div class="sa-metric-lbl">Close Time</div>
+											<div class="sa-metric-val">+45%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2201,18 +2173,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">NEET-qualified student filtering funnels via YouTube, Google Search &amp; WhatsApp automation.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+520%</div>
-											<div class="sa-metric-lbl">Admissions</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">₹140</div>
-											<div class="sa-metric-lbl">Avg CPL</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.9x</div>
-											<div class="sa-metric-lbl">ROAS</div>
+											<div class="sa-metric-val">-41%</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2235,18 +2203,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Precision keyword targeting &amp; high-converting landing pages for tuition-free European university admissions.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+340%</div>
-											<div class="sa-metric-lbl">Applications</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.5x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">#1</div>
-											<div class="sa-metric-lbl">Search Rank</div>
+											<div class="sa-metric-val">+52%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2269,18 +2233,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Omni-channel Google PPC &amp; Instagram video ads scaling qualified consultation bookings.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+290%</div>
-											<div class="sa-metric-lbl">Bookings</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">5.1x</div>
-											<div class="sa-metric-lbl">ROI</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">90%</div>
-											<div class="sa-metric-lbl">Lead Quality</div>
+											<div class="sa-metric-val">-32%</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2303,18 +2263,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Full-funnel Meta &amp; Google Search optimization reducing cost per qualified inquiry while scaling intake volume.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+265%</div>
-											<div class="sa-metric-lbl">Consultations</div>
+											<div class="sa-metric-val">-33%</div>
+											<div class="sa-metric-lbl">CPL Reduction</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">3.9x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">-32%</div>
-											<div class="sa-metric-lbl">Cost/Lead</div>
+											<div class="sa-metric-val">+38%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
@@ -2337,18 +2293,14 @@
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-conversion Search &amp; Remarketing campaigns driving consistent visa filing clients every quarter.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+									<div class="sa-case-metrics">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+315%</div>
-											<div class="sa-metric-lbl">Leads</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">4.3x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">180+</div>
-											<div class="sa-metric-lbl">Visas/Qtr</div>
+											<div class="sa-metric-val">+44%</div>
+											<div class="sa-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
