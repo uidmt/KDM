@@ -955,6 +955,25 @@
 				border-color: #0088cc;
 			}
 
+			.sa-case-logo-wrap {
+				height: 64px;
+				background: #f8fafc;
+				border: 1px solid #e2e8f0;
+				border-radius: 10px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				padding: 8px 14px;
+				margin-bottom: 14px;
+			}
+
+			.sa-case-logo-wrap img {
+				max-height: 46px;
+				max-width: 150px;
+				object-fit: contain;
+				display: block;
+			}
+
 			.sa-case-badge {
 				display: inline-block;
 				background: #e6f3ff;
@@ -1930,19 +1949,157 @@
 								class="fa fa-chevron-right"></i></button>
 
 						<div class="sa-slider-track" id="sliderTrack">
-							<!-- Project 1 -->
+							<!-- Satguru Overseas Education -->
 							<div class="sa-case-card">
 								<div>
-									<span class="sa-case-badge">Overseas Education &amp; Visa</span>
-									<h3>GoToUniversity</h3>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/Satguru%20Overseas.webp" alt="Satguru Overseas Education Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">MBBS Abroad &amp; Study Visa</span>
+									<h3>Satguru Overseas Education</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Global University Admissions &amp; Scholarships
+										<strong>Focus:</strong> MBBS in Russia, Georgia &amp; Global Admissions
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted Search &amp;
-										PMax ads to scale qualified inquiries across India &amp; UAE.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-intent MBBS &amp; study abroad inquiries across Tier 1 &amp; Tier 2 cities with Meta Reels &amp; Google Search funnels.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics">
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">+410%</div>
+											<div class="sa-metric-lbl">Student Leads</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">5.1x</div>
+											<div class="sa-metric-lbl">ROAS</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">₹145</div>
+											<div class="sa-metric-lbl">Avg CPL</div>
+										</div>
+									</div>
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
+										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
+											class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<!-- Aliff -->
+							<div class="sa-case-card">
+								<div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/aliff.webp" alt="Aliff Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">UK, USA &amp; Australia Admissions</span>
+									<h3>Aliff</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Premium Overseas University Placements
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built full-funnel Google Search, YouTube retargeting &amp; Local SEO dominance generating consistent high-ticket student enrollments.</p>
+								</div>
+								<div>
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">+360%</div>
+											<div class="sa-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">4.6x</div>
+											<div class="sa-metric-lbl">ROAS</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">#1</div>
+											<div class="sa-metric-lbl">Local SEO</div>
+										</div>
+									</div>
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
+										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
+											class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<!-- Migrant Master -->
+							<div class="sa-case-card">
+								<div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/migrant-master.webp" alt="Migrant Master Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">PR &amp; Study Visa Consultants</span>
+									<h3>Migrant Master</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Canada, Australia PR &amp; Student Visas
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Executed targeted Meta lead generation &amp; Google Ads campaigns driving verified PR &amp; overseas study consultations daily.</p>
+								</div>
+								<div>
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">+330%</div>
+											<div class="sa-metric-lbl">Visa Inquiries</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">4.4x</div>
+											<div class="sa-metric-lbl">ROAS</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">-38%</div>
+											<div class="sa-metric-lbl">CPL Drop</div>
+										</div>
+									</div>
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
+										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
+											class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<!-- Envision Overseas -->
+							<div class="sa-case-card">
+								<div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/envisionoverseas.webp" alt="Envision Overseas Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">UK &amp; Canada Study Visa</span>
+									<h3>Envision Overseas</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> September &amp; January Intake Scaling
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Meta lead funnels + IELTS audience targeting &amp; instant WhatsApp connect driving high counselor-to-student conversions.</p>
+								</div>
+								<div>
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">+280%</div>
+											<div class="sa-metric-lbl">Enrollments</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">3.8x</div>
+											<div class="sa-metric-lbl">ROAS</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">88%</div>
+											<div class="sa-metric-lbl">Connect Rate</div>
+										</div>
+									</div>
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
+										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
+											class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<!-- GoToUniversity -->
+							<div class="sa-case-card">
+								<div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/goto-university.webp" alt="GoToUniversity Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">Global University Admissions</span>
+									<h3>GoToUniversity</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Scholarships &amp; Multi-Country Admissions
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted Google Search &amp; Performance Max campaigns scaling verified student inquiries across India &amp; UAE.</p>
+								</div>
+								<div>
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+420%</div>
 											<div class="sa-metric-lbl">Inquiries</div>
@@ -1951,54 +2108,66 @@
 											<div class="sa-metric-val">-35%</div>
 											<div class="sa-metric-lbl">CPL Red.</div>
 										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">15+</div>
+											<div class="sa-metric-lbl">Countries</div>
+										</div>
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
 										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
+											class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
 
-							<!-- Project 2 -->
+							<!-- BNPS International -->
 							<div class="sa-case-card">
 								<div>
-									<span class="sa-case-badge">UK &amp; Canada Study Visa</span>
-									<h3>Envision Overseas</h3>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/BNPS%20International.webp" alt="BNPS International Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">Study Abroad &amp; Immigration</span>
+									<h3>BNPS International</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> September &amp; January Intake Scaling
+										<strong>Focus:</strong> High-Intent Intake Campaigns
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Meta lead funnels +
-										IELTS audience targeting &amp; WhatsApp instant connect.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Multi-channel paid acquisition &amp; CRM-integrated lead qualification boosting monthly university offer letters.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics">
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+280%</div>
-											<div class="sa-metric-lbl">Students</div>
+											<div class="sa-metric-val">+295%</div>
+											<div class="sa-metric-lbl">Intake Leads</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">3.8x</div>
+											<div class="sa-metric-val">4.1x</div>
 											<div class="sa-metric-lbl">ROAS</div>
 										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">650+</div>
+											<div class="sa-metric-lbl">Monthly Leads</div>
+										</div>
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
 										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
+											class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
 
-							<!-- Project 3 -->
+							<!-- KAN Visa Direction -->
 							<div class="sa-case-card">
 								<div>
-									<span class="sa-case-badge">Immigration &amp; Study</span>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/kan-visa-direction.webp" alt="KAN Visa Direction Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">Canada &amp; Australia Student PR</span>
 									<h3>KAN Visa Direction</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Canada &amp; Australia Student PR
+										<strong>Focus:</strong> SDS Visa &amp; Post-Study Work Permits
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-intent Google
-										Search campaigns for SDS Visa &amp; Post-Study Work Permit.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-intent Google Search campaigns capturing ready-to-apply study visa and PR prospects.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics">
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">+310%</div>
 											<div class="sa-metric-lbl">Leads</div>
@@ -2007,206 +2176,184 @@
 											<div class="sa-metric-val">4.2x</div>
 											<div class="sa-metric-lbl">ROAS</div>
 										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">22 Days</div>
+											<div class="sa-metric-lbl">Close Time</div>
+										</div>
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
 										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
+											class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
 
-							<!-- Project 4 -->
+							<!-- AS Edutech -->
 							<div class="sa-case-card">
 								<div>
-									<span class="sa-case-badge">European Admissions</span>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/as-edutech.webp" alt="AS Edutech Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">MBBS Abroad Consultants</span>
 									<h3>AS Edutech</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Germany &amp; Ireland Higher Education
+										<strong>Focus:</strong> MBBS in Russia, Georgia &amp; Kazakhstan
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Public university
-										zero-tuition fee campaign with automated counselor CRM sync.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">NEET-qualified student filtering funnels via YouTube, Google Search &amp; WhatsApp automation.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics">
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+240%</div>
-											<div class="sa-metric-lbl">Walk-ins</div>
+											<div class="sa-metric-val">+520%</div>
+											<div class="sa-metric-lbl">Admissions</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">-40%</div>
-											<div class="sa-metric-lbl">CPL</div>
-										</div>
-									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
-										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
-								</div>
-							</div>
-
-							<!-- Project 5 -->
-							<div class="sa-case-card">
-								<div>
-									<span class="sa-case-badge">Australia &amp; NZ Admissions</span>
-									<h3>Focus Education</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Subclass 500 Visa &amp; Regional Universities
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">YouTube video
-										testimonial ads + Meta retargeting funnels.</p>
-								</div>
-								<div>
-									<div class="sa-case-metrics">
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+195%</div>
-											<div class="sa-metric-lbl">Conversions</div>
+											<div class="sa-metric-val">₹140</div>
+											<div class="sa-metric-lbl">Avg CPL</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">3.5x</div>
+											<div class="sa-metric-val">4.9x</div>
 											<div class="sa-metric-lbl">ROAS</div>
 										</div>
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
 										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
+											class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
 
-							<!-- Project 6 -->
+							<!-- Focus Overseas -->
 							<div class="sa-case-card">
 								<div>
-									<span class="sa-case-badge">MBBS &amp; Medical Abroad</span>
-									<h3>Continental Immigration</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Russia, Uzbekistan &amp; Kazakhstan MBBS
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">NEET qualified student
-										retargeting + Medical admission webinars.</p>
-								</div>
-								<div>
-									<div class="sa-case-metrics">
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+350%</div>
-											<div class="sa-metric-lbl">MBBS Inquiries</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">-30%</div>
-											<div class="sa-metric-lbl">CPL</div>
-										</div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/focus-overseas.webp" alt="Focus Overseas Logo" loading="lazy" decoding="async" />
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
-										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
-								</div>
-							</div>
-
-							<!-- Project 7 -->
-							<div class="sa-case-card">
-								<div>
-									<span class="sa-case-badge">Canada &amp; USA Study Visa</span>
-									<h3>AICS Immigration</h3>
+									<span class="sa-case-badge">Germany &amp; Europe Education</span>
+									<h3>Focus Overseas</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> F-1 &amp; SDS Student Visa Consultations
+										<strong>Focus:</strong> Public Universities &amp; Scholarship Funnels
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Intent-based landing
-										pages + real-time CRM lead routing.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Precision keyword targeting &amp; high-converting landing pages for tuition-free European university admissions.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics">
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+220%</div>
-											<div class="sa-metric-lbl">Registrations</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">3.9x</div>
-											<div class="sa-metric-lbl">ROAS</div>
-										</div>
-									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
-										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
-								</div>
-							</div>
-
-							<!-- Project 8 -->
-							<div class="sa-case-card">
-								<div>
-									<span class="sa-case-badge">UK &amp; Ireland Intake</span>
-									<h3>Afflatus Global Visa</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Master's &amp; PG Diploma Enrollments
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Omnichannel Google
-										&amp; Instagram ad funnels for quick intake scaling.</p>
-								</div>
-								<div>
-									<div class="sa-case-metrics">
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+260%</div>
-											<div class="sa-metric-lbl">Inquiries</div>
-										</div>
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">-38%</div>
-											<div class="sa-metric-lbl">CPL</div>
-										</div>
-									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
-										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
-								</div>
-							</div>
-
-							<!-- Project 9 -->
-							<div class="sa-case-card">
-								<div>
-									<span class="sa-case-badge">German Public Unis</span>
-									<h3>Get Overseas Consultancy</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> English Taught MS &amp; Blocked Account Leads
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Hyper-targeted Google
-										Search &amp; LinkedIn Ads for engineering students.</p>
-								</div>
-								<div>
-									<div class="sa-case-metrics">
-										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+300%</div>
-											<div class="sa-metric-lbl">Qualified Leads</div>
+											<div class="sa-metric-val">+340%</div>
+											<div class="sa-metric-lbl">Applications</div>
 										</div>
 										<div class="sa-metric-pill">
 											<div class="sa-metric-val">4.5x</div>
 											<div class="sa-metric-lbl">ROAS</div>
 										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">#1</div>
+											<div class="sa-metric-lbl">Search Rank</div>
+										</div>
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
 										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
+											class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
 
-							<!-- Project 10 -->
+							<!-- Continental Immigration -->
 							<div class="sa-case-card">
 								<div>
-									<span class="sa-case-badge">EdTech Admission Funnels</span>
-									<h3>Enrolbuddy</h3>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/continentalimmigration.webp" alt="Continental Immigration Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">Student &amp; Skilled PR Visas</span>
+									<h3>Continental Immigration</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Automated Student Consultation Booking
+										<strong>Focus:</strong> Global Education &amp; Immigration Services
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Interactive university
-										eligibility checker &amp; instant lead qualification.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Omni-channel Google PPC &amp; Instagram video ads scaling qualified consultation bookings.</p>
 								</div>
 								<div>
-									<div class="sa-case-metrics">
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">+400%</div>
+											<div class="sa-metric-val">+290%</div>
 											<div class="sa-metric-lbl">Bookings</div>
 										</div>
 										<div class="sa-metric-pill">
-											<div class="sa-metric-val">-42%</div>
-											<div class="sa-metric-lbl">CPL</div>
+											<div class="sa-metric-val">5.1x</div>
+											<div class="sa-metric-lbl">ROI</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">90%</div>
+											<div class="sa-metric-lbl">Lead Quality</div>
 										</div>
 									</div>
-									<a href="#consultation-booking" class="sa-btn-glow"
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
 										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
-											class="fa fa-bolt"></i> Get Similar Leads</a>
+											class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<!-- AICS Immigration -->
+							<div class="sa-case-card">
+								<div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/aics-immigration.webp" alt="AICS Immigration Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">Global Student &amp; PR Advisory</span>
+									<h3>AICS Immigration</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Canada, UK &amp; Europe Pathways
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Full-funnel Meta &amp; Google Search optimization reducing cost per qualified inquiry while scaling intake volume.</p>
+								</div>
+								<div>
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">+265%</div>
+											<div class="sa-metric-lbl">Consultations</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">3.9x</div>
+											<div class="sa-metric-lbl">ROAS</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">-32%</div>
+											<div class="sa-metric-lbl">Cost/Lead</div>
+										</div>
+									</div>
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
+										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
+											class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<!-- Afflatus Global Visa -->
+							<div class="sa-case-card">
+								<div>
+									<div class="sa-case-logo-wrap">
+										<img src="images/client/study-abroad-immigration-consultant/Afflatus%20Global%20Visa.webp" alt="Afflatus Global Visa Logo" loading="lazy" decoding="async" />
+									</div>
+									<span class="sa-case-badge">USA, UK &amp; Schengen Visas</span>
+									<h3>Afflatus Global Visa</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> F1 Student Visa &amp; Interview Prep
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-conversion Search &amp; Remarketing campaigns driving consistent visa filing clients every quarter.</p>
+								</div>
+								<div>
+									<div class="sa-case-metrics" style="grid-template-columns: repeat(3, 1fr);">
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">+315%</div>
+											<div class="sa-metric-lbl">Leads</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">4.3x</div>
+											<div class="sa-metric-lbl">ROAS</div>
+										</div>
+										<div class="sa-metric-pill">
+											<div class="sa-metric-val">180+</div>
+											<div class="sa-metric-lbl">Visas/Qtr</div>
+										</div>
+									</div>
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow"
+										style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i
+											class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
 						</div>
