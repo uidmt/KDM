@@ -1957,7 +1957,7 @@
 									</div>
 									<h3>Satguru Overseas Education</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> MBBS in Russia, Georgia &amp; Global Admissions
+										<strong>Focus:</strong> Student leads from Tier 1 &amp; 2 cities of India &amp; African countries for MBBS in Russia, Georgia &amp; Global Universities
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-intent MBBS &amp; study abroad inquiries across Tier 1 &amp; Tier 2 cities with Meta Reels &amp; Google Search funnels.</p>
 								</div>
@@ -1986,7 +1986,7 @@
 									</div>
 									<h3>Aliff</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Premium Overseas University Placements
+										<strong>Focus:</strong> Student leads from Metro cities of India for UK, USA, Canada &amp; Australia Admissions
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built full-funnel Google Search, YouTube retargeting &amp; Local SEO dominance generating consistent high-ticket student enrollments.</p>
 								</div>
@@ -2015,7 +2015,7 @@
 									</div>
 									<h3>Migrant Master</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Canada, Australia PR &amp; Student Visas
+										<strong>Focus:</strong> Student &amp; PR leads from India (Tier 1 &amp; 2 cities) &amp; Canada for Canada, Australia &amp; UK Visas
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Executed targeted Meta lead generation &amp; Google Ads campaigns driving verified PR &amp; overseas study consultations daily.</p>
 								</div>
@@ -2044,7 +2044,7 @@
 									</div>
 									<h3>Envision Overseas</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> September &amp; January Intake Scaling
+										<strong>Focus:</strong> Student leads from Tier 1 &amp; 2 cities of India for UK, Canada &amp; Australia Study Visas
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Meta lead funnels + IELTS audience targeting &amp; instant WhatsApp connect driving high counselor-to-student conversions.</p>
 								</div>
@@ -2073,7 +2073,7 @@
 									</div>
 									<h3>GoToUniversity</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Scholarships &amp; Multi-Country Admissions
+										<strong>Focus:</strong> Student leads from PAN India &amp; UAE for UK, USA, Canada &amp; Australia University Admissions
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted Google Search &amp; Performance Max campaigns scaling verified student inquiries across India &amp; UAE.</p>
 								</div>
@@ -2102,7 +2102,7 @@
 									</div>
 									<h3>BNPS International</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> High-Intent Intake Campaigns
+										<strong>Focus:</strong> Student leads across PAN India for UK, Canada, USA &amp; Europe Admissions
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Multi-channel paid acquisition &amp; CRM-integrated lead qualification boosting monthly university offer letters.</p>
 								</div>
@@ -2131,7 +2131,7 @@
 									</div>
 									<h3>KAN Visa Direction</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> SDS Visa &amp; Post-Study Work Permits
+										<strong>Focus:</strong> Student leads from Metro &amp; Tier 2 cities of India for Canada &amp; Australia Study Visas
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-intent Google Search campaigns capturing ready-to-apply study visa and PR prospects.</p>
 								</div>
@@ -2160,7 +2160,7 @@
 									</div>
 									<h3>AS Edutech</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> MBBS in Russia, Georgia &amp; Kazakhstan
+										<strong>Focus:</strong> Student leads from Tier 1 &amp; 2 cities of India for MBBS in Russia, Georgia &amp; Kazakhstan
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">NEET-qualified student filtering funnels via YouTube, Google Search &amp; WhatsApp automation.</p>
 								</div>
@@ -2189,7 +2189,7 @@
 									</div>
 									<h3>Focus Overseas</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Public Universities &amp; Scholarship Funnels
+										<strong>Focus:</strong> Student leads from Metro cities &amp; PAN India for Germany, UK &amp; Europe Public Universities
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Precision keyword targeting &amp; high-converting landing pages for tuition-free European university admissions.</p>
 								</div>
@@ -2218,7 +2218,7 @@
 									</div>
 									<h3>Continental Immigration</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Global Education &amp; Immigration Services
+										<strong>Focus:</strong> Student leads across PAN India for Canada, Australia, UK &amp; Europe Admissions
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Omni-channel Google PPC &amp; Instagram video ads scaling qualified consultation bookings.</p>
 								</div>
@@ -2247,7 +2247,7 @@
 									</div>
 									<h3>AICS Immigration</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Canada, UK &amp; Europe Pathways
+										<strong>Focus:</strong> Student leads from Tier 1 &amp; 2 cities of India for Canada, UK &amp; USA Study Visas
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Full-funnel Meta &amp; Google Search optimization reducing cost per qualified inquiry while scaling intake volume.</p>
 								</div>
@@ -2276,7 +2276,7 @@
 									</div>
 									<h3>Afflatus Global Visa</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> F1 Student Visa &amp; Interview Prep
+										<strong>Focus:</strong> Student leads from Metro cities of India for USA, UK &amp; Schengen Student Visas
 									</p>
 									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-conversion Search &amp; Remarketing campaigns driving consistent visa filing clients every quarter.</p>
 								</div>
