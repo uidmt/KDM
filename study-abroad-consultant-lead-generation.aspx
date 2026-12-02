@@ -1,4 +1,4 @@
-<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="PPC-Services.aspx.cs" Inherits="PPC_Services" %>
+<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="study-abroad-consultant-lead-generation.aspx.cs" Inherits="StudyAbroadLeadGen" %>
 
 	<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
 <!-- SEO Meta Tags -->
@@ -114,68 +114,339 @@
 
 			/* Hero Section */
 			.sa-hero {
-				background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%);
+				background: #03153f url('images/study-abroad-hero-bg.webp') no-repeat center center;
+				background-size: cover;
 				color: #ffffff;
-				padding: 60px 0 75px;
+				padding: 52px 0 64px;
 				position: relative;
 				overflow: hidden;
-				border-radius: 0 0 24px 24px;
 			}
 
-			.sa-blob {
+			.sa-hero::before {
+				content: '';
 				position: absolute;
-				border-radius: 50%;
-				filter: blur(60px);
-				opacity: 0.25;
-				animation: floatBlob 8s ease-in-out infinite;
+				inset: 0;
+				background: linear-gradient(90deg, rgba(3, 21, 63, 0.92) 0%, rgba(3, 21, 63, 0.72) 42%, rgba(3, 21, 63, 0.14) 68%, rgba(3, 21, 63, 0.25) 100%);
 				pointer-events: none;
+				z-index: 1;
 			}
 
-			.sa-blob-1 {
-				top: -60px;
-				left: -60px;
-				width: 320px;
-				height: 320px;
-				background: #38bdf8;
-			}
-
-			.sa-blob-2 {
-				bottom: -80px;
-				right: -50px;
-				width: 350px;
-				height: 350px;
-				background: #818cf8;
-				animation-delay: -4s;
+			.sa-hero .container {
+				position: relative;
+				z-index: 2;
 			}
 
 			.sa-hero-badge {
 				display: inline-block;
-				background: rgba(255, 255, 255, 0.15);
-				border: 1px solid rgba(255, 255, 255, 0.25);
-				color: #38bdf8;
+				background: rgba(29, 78, 216, 0.45);
+				border: 1px solid rgba(147, 197, 253, 0.35);
+				color: #e0f2fe;
 				font-size: 13px;
 				font-weight: 700;
-				padding: 6px 18px;
+				padding: 7px 18px;
 				border-radius: 30px;
-				letter-spacing: 1px;
-				text-transform: uppercase;
+				letter-spacing: 0.4px;
 				margin-bottom: 18px;
+				backdrop-filter: blur(6px);
 			}
 
 			.sa-hero h1 {
-				font-size: 38px;
+				font-size: 42px;
 				font-weight: 800;
 				color: #ffffff;
-				margin-bottom: 12px;
-				line-height: 1.25;
+				margin-bottom: 14px;
+				line-height: 1.18;
+				text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
 			}
 
-			.sa-hero h2 {
-				font-size: 19px;
-				color: #e0f2fe;
+			.sa-hero-highlight {
+				color: #facc15;
+				display: inline-block;
+			}
+
+			.sa-hero-subtitle {
+				font-size: 16.5px;
+				color: #e2e8f0;
+				font-weight: 400;
+				margin-bottom: 22px;
+				line-height: 1.6;
+				max-width: 540px;
+			}
+
+			.sa-hero-checks {
+				list-style: none;
+				padding: 0;
+				margin: 0 0 28px 0;
+			}
+
+			.sa-hero-checks li {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				font-size: 15.5px;
 				font-weight: 600;
-				margin-bottom: 24px;
-				line-height: 1.5;
+				color: #f8fafc;
+				margin-bottom: 10px;
+			}
+
+			.sa-hero-checks li i {
+				color: #22c55e;
+				font-size: 18px;
+				flex-shrink: 0;
+			}
+
+			.sa-hero-ctas {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 14px;
+				align-items: center;
+			}
+
+			.sa-hero-btn-yellow {
+				background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+				color: #0f172a !important;
+				font-weight: 800;
+				font-size: 15px;
+				padding: 13px 26px;
+				border-radius: 10px;
+				display: inline-flex;
+				align-items: center;
+				gap: 8px;
+				text-decoration: none !important;
+				box-shadow: 0 8px 22px rgba(250, 204, 21, 0.35);
+				transition: all 0.25s ease;
+			}
+
+			.sa-hero-btn-yellow:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 12px 28px rgba(250, 204, 21, 0.5);
+				color: #0f172a !important;
+			}
+
+			.sa-hero-btn-video {
+				background: rgba(15, 23, 42, 0.65);
+				border: 1.5px solid rgba(255, 255, 255, 0.55);
+				color: #ffffff !important;
+				font-weight: 700;
+				font-size: 14.5px;
+				padding: 11px 22px;
+				border-radius: 10px;
+				display: inline-flex;
+				align-items: center;
+				gap: 10px;
+				text-decoration: none !important;
+				backdrop-filter: blur(6px);
+				transition: all 0.25s ease;
+			}
+
+			.sa-hero-btn-video:hover {
+				background: #ffffff;
+				color: #0f172a !important;
+				border-color: #ffffff;
+			}
+
+			/* Hero Form Card */
+			.sa-hero-form-card {
+				background: #ffffff;
+				padding: 26px 24px 22px;
+				border-radius: 16px;
+				box-shadow: 0 24px 55px rgba(2, 12, 42, 0.45);
+				border: 1px solid rgba(255, 255, 255, 0.85);
+			}
+
+			.sa-hero-form-header {
+				text-align: center;
+				margin-bottom: 18px;
+			}
+
+			.sa-hero-form-header h3 {
+				color: #0f172a;
+				font-size: 20px;
+				font-weight: 800;
+				line-height: 1.3;
+				margin: 0 0 6px 0;
+			}
+
+			.sa-hero-form-header p {
+				color: #475569;
+				font-size: 13px;
+				line-height: 1.45;
+				margin: 0;
+			}
+
+			.sa-hero-input-group {
+				position: relative;
+				margin-bottom: 12px;
+			}
+
+			.sa-hero-input-group .sa-input-icon {
+				position: absolute;
+				left: 14px;
+				top: 50%;
+				transform: translateY(-50%);
+				color: #64748b;
+				font-size: 14px;
+				pointer-events: none;
+				z-index: 2;
+			}
+
+			.sa-hero-input-group input {
+				width: 100%;
+				height: 44px;
+				padding: 10px 14px 10px 40px;
+				border: 1px solid #cbd5e1;
+				border-radius: 8px;
+				font-size: 14px;
+				color: #0f172a;
+				background: #ffffff;
+				transition: border-color 0.2s, box-shadow 0.2s;
+				box-sizing: border-box;
+			}
+
+			.sa-hero-input-group input:focus,
+			.sa-hero-phone-group:focus-within {
+				outline: none;
+				border-color: #1d4ed8;
+				box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+			}
+
+			.sa-hero-phone-group {
+				display: flex;
+				align-items: center;
+				border: 1px solid #cbd5e1;
+				border-radius: 8px;
+				background: #ffffff;
+				margin-bottom: 12px;
+				height: 44px;
+				overflow: hidden;
+				transition: border-color 0.2s, box-shadow 0.2s;
+			}
+
+			.sa-country-code-select {
+				border: none;
+				background: #f8fafc;
+				color: #0f172a;
+				font-size: 13.5px;
+				font-weight: 700;
+				padding: 0 8px 0 10px;
+				height: 100%;
+				border-right: 1px solid #cbd5e1;
+				cursor: pointer;
+				outline: none;
+				max-width: 108px;
+				flex-shrink: 0;
+			}
+
+			.sa-hero-phone-group input {
+				border: none;
+				height: 100%;
+				width: 100%;
+				padding: 10px 14px;
+				font-size: 14px;
+				color: #0f172a;
+				background: transparent;
+				outline: none;
+			}
+
+			.sa-hero-submit {
+				width: 100%;
+				height: 46px;
+				background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+				color: #ffffff;
+				font-size: 15.5px;
+				font-weight: 800;
+				border: none;
+				border-radius: 8px;
+				cursor: pointer;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 8px;
+				margin-top: 6px;
+				box-shadow: 0 8px 20px rgba(29, 78, 216, 0.35);
+				transition: all 0.25s ease;
+			}
+
+			.sa-hero-submit:hover {
+				background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+				transform: translateY(-1px);
+			}
+
+			.sa-hero-form-note {
+				text-align: center;
+				font-size: 12px;
+				color: #64748b;
+				margin-top: 10px;
+				margin-bottom: 0;
+			}
+
+			/* Bottom Trust Stats Bar */
+			.sa-hero-stats-strip {
+				background: #ffffff;
+				padding: 20px 0;
+				border-bottom: 1px solid #e2e8f0;
+			}
+
+			.sa-stats-box-inner {
+				background: #f1f5f9;
+				border: 1px solid #e2e8f0;
+				border-radius: 14px;
+				padding: 18px 24px;
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 20px;
+			}
+
+			.sa-stat-strip-item {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+			}
+
+			.sa-stat-strip-icon {
+				width: 46px;
+				height: 46px;
+				border-radius: 10px;
+				background: #e0e7ff;
+				color: #1d4ed8;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 20px;
+				flex-shrink: 0;
+			}
+
+			.sa-stat-strip-num {
+				font-size: 22px;
+				font-weight: 800;
+				color: #0f172a;
+				line-height: 1.1;
+				margin-bottom: 2px;
+			}
+
+			.sa-stat-strip-lbl {
+				font-size: 12.5px;
+				color: #475569;
+				font-weight: 500;
+				line-height: 1.35;
+			}
+
+			@media (max-width: 991px) {
+				.sa-hero::before {
+					background: linear-gradient(180deg, rgba(3, 21, 63, 0.90) 0%, rgba(3, 21, 63, 0.85) 100%);
+				}
+				.sa-hero h1 {
+					font-size: 32px;
+				}
+				.sa-stats-box-inner {
+					grid-template-columns: repeat(2, 1fr);
+				}
+			}
+
+			@media (max-width: 575px) {
+				.sa-stats-box-inner {
+					grid-template-columns: 1fr;
+				}
 			}
 
 			.sa-trust-pills {
@@ -739,52 +1010,126 @@
 
 			<!-- 1. HERO BANNER -->
 			<section class="sa-hero">
-				<div class="sa-blob sa-blob-1"></div>
-				<div class="sa-blob sa-blob-2"></div>
-
 				<div class="container">
 					<div class="row" style="display: flex; flex-wrap: wrap; align-items: center;">
 						<div class="col-md-7 col-sm-12">
-							<span class="sa-hero-badge"><i class="fa fa-star"></i> #1 Lead Gen Agency for Study Abroad
-								&amp; MBBS Consultants</span>
-							<h1>Generate High-Intent Student Leads for Overseas Education &amp; MBBS</h1>
-							<h2>Fill Your Intake Batches for UK, USA, Canada, Australia, Germany, Russia &amp; Europe
-								with Verified Student Inquiries.</h2>
+							<span class="sa-hero-badge">Digital Marketing for Study Abroad Consultants</span>
+							<h1>Get More Student<br />Enquiries for Your<br /><span class="sa-hero-highlight">Study Abroad Consultancy</span></h1>
+							<p class="sa-hero-subtitle">
+								We help Overseas Education Consultants generate quality and high-intent student leads through Meta Ads, Google Ads and Performance Marketing.
+							</p>
 
-							<!-- 4 Trust Pills -->
-							<div class="sa-trust-pills">
-								<div class="sa-pill-item"><i class="fa fa-globe"></i> 15+ Countries Covered</div>
-								<div class="sa-pill-item"><i class="fa fa-users"></i> 25,000+ Student Leads</div>
-								<div class="sa-pill-item"><i class="fa fa-line-chart"></i> 3.8x Average ROAS</div>
-								<div class="sa-pill-item"><i class="fa fa-shield"></i> Zero Spam Guarantee</div>
-							</div>
+							<ul class="sa-hero-checks">
+								<li><i class="fa fa-check-circle"></i> Experience with 100+ Study Abroad Consultants</li>
+								<li><i class="fa fa-check-circle"></i> Country &amp; Course-Specific Campaigns</li>
+								<li><i class="fa fa-check-circle"></i> Lead Tracking &amp; Conversion Optimization</li>
+							</ul>
 
 							<!-- CTAs -->
-							<div>
-								<a href="#consultation-booking" class="sa-btn-glow"><i class="fa fa-calendar"></i> Book
-									Free Growth Strategy Call</a>
-								<a href="#case-studies-slider" class="sa-btn-secondary"><i class="fa fa-line-chart"></i>
-									View 12+ Case Studies</a>
+							<div class="sa-hero-ctas">
+								<a href="#saHeroForm" onclick="document.getElementById('sa_name').focus();" class="sa-hero-btn-yellow">
+									Get Free Marketing Strategy <i class="fa fa-arrow-right"></i>
+								</a>
+								<a href="#case-studies-slider" class="sa-hero-btn-video">
+									<i class="fa fa-play-circle" style="font-size: 18px;"></i> Watch How It Works (2 Min)
+								</a>
 							</div>
 						</div>
 
-						<div class="col-md-5 col-sm-12" style="margin-top: 25px;">
+						<div class="col-md-5 col-sm-12" style="margin-top: 20px;">
 							<!-- Form Container -->
-							<div
-								style="background: #ffffff; padding: 22px 18px; border-radius: 18px; box-shadow: 0 20px 45px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.4);">
-								<div style="text-align: center; margin-bottom: 12px;">
-									<span
-										style="background: #e6f3ff; color: #0088cc; font-size: 11px; font-weight: 800; padding: 4px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 1px;">
-										PRIORITY INTAKE CALL
-									</span>
-									<h3
-										style="color: #0f172a; font-size: 20px; font-weight: 800; margin-top: 6px; margin-bottom: 2px;">
-										Request Free Student Lead Audit</h3>
-									<p style="color: #64748b; font-size: 13px; margin: 0;">Get customized CPL &amp;
-										campaign benchmarks for your consultancy.</p>
+							<div class="sa-hero-form-card">
+								<div class="sa-hero-form-header">
+									<h3>Get Your Free Study Abroad Marketing Strategy</h3>
+									<p>Fill the details and our team will get in touch to discuss a growth plan for your consultancy.</p>
 								</div>
-								<iframe scrolling="no" src="contact.aspx"
-									style="height: 500px; width:100%; border:none; border-radius:10px; overflow:hidden;"></iframe>
+								<form id="saHeroForm" method="post" action="study-abroad-consultant-lead-generation.aspx">
+									<input type="text" name="sa_honey" value="" style="display:none !important;" tabindex="-1" autocomplete="off" />
+
+									<div class="sa-hero-input-group">
+										<i class="fa fa-user sa-input-icon"></i>
+										<input type="text" id="sa_name" name="sa_name" placeholder="Your Name" required="required" />
+									</div>
+
+									<div class="sa-hero-input-group">
+										<i class="fa fa-envelope sa-input-icon"></i>
+										<input type="email" id="sa_email" name="sa_email" placeholder="Your Email Address" required="required" />
+									</div>
+
+									<div class="sa-hero-phone-group">
+										<select name="sa_country_code" class="sa-country-code-select" aria-label="Country Code">
+											<option value="+91" selected="selected">IN +91</option>
+											<option value="+1">US/CA +1</option>
+											<option value="+44">UK +44</option>
+											<option value="+61">AU +61</option>
+											<option value="+971">AE +971</option>
+											<option value="+49">DE +49</option>
+											<option value="+65">SG +65</option>
+											<option value="+64">NZ +64</option>
+											<option value="+353">IE +353</option>
+											<option value="+33">FR +33</option>
+											<option value="+974">QA +974</option>
+											<option value="+966">SA +966</option>
+											<option value="+60">MY +60</option>
+											<option value="+977">NP +977</option>
+											<option value="+880">BD +880</option>
+										</select>
+										<input type="tel" id="sa_phone" name="sa_phone" placeholder="Phone / WhatsApp Number" required="required" />
+									</div>
+
+									<div class="sa-hero-input-group">
+										<i class="fa fa-building sa-input-icon"></i>
+										<input type="text" id="sa_business" name="sa_business" placeholder="Consultancy / Business Name" required="required" />
+									</div>
+
+									<div class="sa-hero-input-group">
+										<i class="fa fa-map-marker-alt sa-input-icon"></i>
+										<input type="text" id="sa_city" name="sa_city" placeholder="Your City" required="required" />
+									</div>
+
+									<button type="submit" class="sa-hero-submit">
+										Get My Free Strategy <i class="fa fa-arrow-right"></i>
+									</button>
+									<p class="sa-hero-form-note">
+										<i class="fa fa-lock"></i> No spam. No obligation. Just a growth discussion.
+									</p>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 1B. HERO TRUST STATS STRIP -->
+			<section class="sa-hero-stats-strip">
+				<div class="container">
+					<div class="sa-stats-box-inner">
+						<div class="sa-stat-strip-item">
+							<div class="sa-stat-strip-icon"><i class="fa fa-handshake-o"></i></div>
+							<div>
+								<div class="sa-stat-strip-num">100+</div>
+								<div class="sa-stat-strip-lbl">Study Abroad Consultants Worked With</div>
+							</div>
+						</div>
+						<div class="sa-stat-strip-item">
+							<div class="sa-stat-strip-icon"><i class="fa fa-bar-chart"></i></div>
+							<div>
+								<div class="sa-stat-strip-num">10,000+</div>
+								<div class="sa-stat-strip-lbl">Qualified Student Leads Generated</div>
+							</div>
+						</div>
+						<div class="sa-stat-strip-item">
+							<div class="sa-stat-strip-icon"><i class="fa fa-globe"></i></div>
+							<div>
+								<div class="sa-stat-strip-num">15+</div>
+								<div class="sa-stat-strip-lbl">Countries Promoted (UK, USA, Canada, Australia &amp; More)</div>
+							</div>
+						</div>
+						<div class="sa-stat-strip-item">
+							<div class="sa-stat-strip-icon"><i class="fa fa-award"></i></div>
+							<div>
+								<div class="sa-stat-strip-num">13+</div>
+								<div class="sa-stat-strip-lbl">Years of Digital Marketing Experience</div>
 							</div>
 						</div>
 					</div>
