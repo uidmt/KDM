@@ -295,12 +295,13 @@
 			#saHeroForm .sa-hero-input-group input {
 				width: 100% !important;
 				height: 44px !important;
-				padding: 10px 14px 10px 40px !important;
+				padding: 10px 14px 10px 38px !important;
 				border: 1px solid #cbd5e1 !important;
 				border-radius: 8px !important;
 				font-size: 14px !important;
 				color: #0f172a !important;
 				background: #ffffff !important;
+				text-align: left !important;
 				box-shadow: none !important;
 				transition: border-color 0.2s, box-shadow 0.2s !important;
 				box-sizing: border-box !important;
@@ -358,6 +359,7 @@
 				font-size: 14px !important;
 				color: #0f172a !important;
 				background: transparent !important;
+				text-align: left !important;
 				outline: none !important;
 				box-shadow: none !important;
 				margin: 0 !important;
@@ -1094,7 +1096,7 @@
 
 									<div class="sa-hero-input-group">
 										<i class="fa fa-building sa-input-icon"></i>
-										<input type="text" id="sa_business" name="sa_business" placeholder="Consultancy / Business Name" required="required" />
+										<input type="text" id="sa_business" name="sa_business" placeholder="Company Name" required="required" />
 									</div>
 
 									<div class="sa-hero-input-group">
