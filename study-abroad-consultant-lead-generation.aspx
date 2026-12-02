@@ -448,7 +448,19 @@
 				line-height: 1.35;
 			}
 
+			.sa-hero-row {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+			}
+
 			@media (max-width: 991px) {
+				.sa-hero-row {
+					display: block;
+				}
+				.sa-hero-form-col {
+					margin-top: 28px !important;
+				}
 				.sa-hero::before {
 					background: linear-gradient(180deg, rgba(3, 21, 63, 0.90) 0%, rgba(3, 21, 63, 0.85) 100%);
 				}
@@ -457,6 +469,72 @@
 				}
 				.sa-stats-box-inner {
 					grid-template-columns: repeat(2, 1fr);
+				}
+			}
+
+			@media (max-width: 767px) {
+				.sa-hero {
+					padding: 34px 0 42px;
+					background-position: 75% top;
+				}
+				.sa-hero-badge {
+					font-size: 11.5px;
+					padding: 5px 14px;
+					margin-bottom: 12px;
+				}
+				.sa-hero h1 {
+					font-size: 27px;
+					line-height: 1.24;
+					margin-bottom: 10px;
+				}
+				.sa-hero-subtitle {
+					font-size: 14.5px;
+					margin-bottom: 16px;
+				}
+				.sa-hero-checks {
+					margin-bottom: 20px;
+				}
+				.sa-hero-checks li {
+					font-size: 14px;
+					margin-bottom: 8px;
+				}
+				.sa-hero-ctas {
+					flex-direction: column;
+					align-items: stretch;
+					gap: 10px;
+				}
+				.sa-hero-btn-yellow,
+				.sa-hero-btn-video {
+					width: 100%;
+					justify-content: center;
+					padding: 12px 18px;
+					font-size: 14.5px;
+					box-sizing: border-box;
+				}
+				.sa-hero-form-col {
+					margin-top: 24px !important;
+				}
+				.sa-hero-form-card {
+					padding: 20px 16px 18px;
+					border-radius: 14px;
+				}
+				.sa-hero-form-header h3 {
+					font-size: 18px;
+				}
+				#saHeroForm select.sa-country-code-select {
+					max-width: 96px !important;
+					font-size: 12.5px !important;
+					padding: 0 4px 0 8px !important;
+				}
+				.sa-hero-stats-strip {
+					padding: 14px 0;
+				}
+				.sa-stats-box-inner {
+					padding: 14px 16px;
+					gap: 14px;
+				}
+				.sa-stat-strip-num {
+					font-size: 19px;
 				}
 			}
 
@@ -1010,10 +1088,6 @@
 					}
 				}
 
-				.sa-hero h1 {
-					font-size: 30px;
-				}
-
 				.sa-case-card {
 					min-width: 290px;
 					max-width: 290px;
@@ -1028,8 +1102,8 @@
 			<!-- 1. HERO BANNER -->
 			<section class="sa-hero">
 				<div class="container">
-					<div class="row" style="display: flex; flex-wrap: wrap; align-items: center;">
-						<div class="col-md-7 col-sm-12">
+					<div class="row sa-hero-row">
+						<div class="col-md-7 col-sm-12 col-xs-12">
 							<span class="sa-hero-badge">Digital Marketing for Study Abroad Consultants</span>
 							<h1>Get More Student<br />Enquiries for Your<br /><span class="sa-hero-highlight">Study Abroad Consultancy</span></h1>
 							<p class="sa-hero-subtitle">
@@ -1053,7 +1127,7 @@
 							</div>
 						</div>
 
-						<div class="col-md-5 col-sm-12" style="margin-top: 20px;">
+						<div class="col-md-5 col-sm-12 col-xs-12 sa-hero-form-col">
 							<!-- Form Container -->
 							<div class="sa-hero-form-card">
 								<div class="sa-hero-form-header">
