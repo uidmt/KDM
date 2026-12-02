@@ -138,9 +138,9 @@
 
 			.sa-hero-badge {
 				display: inline-block;
-				background: rgba(29, 78, 216, 0.45);
-				border: 1px solid rgba(147, 197, 253, 0.35);
-				color: #e0f2fe;
+				background: rgba(2, 132, 199, 0.32);
+				border: 1px solid rgba(56, 189, 248, 0.45);
+				color: #38bdf8;
 				font-size: 13px;
 				font-weight: 700;
 				padding: 7px 18px;
@@ -316,8 +316,8 @@
 			#saHeroForm .sa-hero-input-group input:focus,
 			#saHeroForm .sa-hero-phone-group:focus-within {
 				outline: none !important;
-				border-color: #1d4ed8 !important;
-				box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14) !important;
+				border-color: #0088cc !important;
+				box-shadow: 0 0 0 3px rgba(0, 136, 204, 0.16) !important;
 			}
 
 			#saHeroForm .sa-hero-phone-group {
@@ -368,7 +368,7 @@
 			#saHeroForm button.sa-hero-submit {
 				width: 100% !important;
 				height: 46px !important;
-				background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+				background: linear-gradient(135deg, #0088cc 0%, #0284c7 100%) !important;
 				color: #ffffff !important;
 				font-size: 15.5px !important;
 				font-weight: 800 !important;
@@ -380,12 +380,12 @@
 				justify-content: center !important;
 				gap: 8px !important;
 				margin-top: 6px !important;
-				box-shadow: 0 8px 20px rgba(29, 78, 216, 0.35) !important;
+				box-shadow: 0 8px 20px rgba(0, 136, 204, 0.35) !important;
 				transition: all 0.25s ease !important;
 			}
 
 			#saHeroForm button.sa-hero-submit:hover {
-				background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%) !important;
+				background: linear-gradient(135deg, #006699 0%, #005580 100%) !important;
 				transform: translateY(-1px) !important;
 			}
 
@@ -424,8 +424,8 @@
 				width: 46px;
 				height: 46px;
 				border-radius: 10px;
-				background: #e0e7ff;
-				color: #1d4ed8;
+				background: #e0f2fe;
+				color: #0088cc;
 				display: flex;
 				align-items: center;
 				justify-content: center;
@@ -558,7 +558,7 @@
 
 			/* Dark Vibrant Common Challenges Section */
 			.sa-challenges-dark {
-				background: linear-gradient(135deg, #060b1f 0%, #0f1e54 50%, #091334 100%);
+				background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%);
 				padding: 58px 0 64px;
 				position: relative;
 				overflow: hidden;
@@ -583,7 +583,7 @@
 				right: -80px;
 				width: 360px;
 				height: 360px;
-				background: radial-gradient(circle, rgba(168, 85, 247, 0.2) 0%, transparent 70%);
+				background: radial-gradient(circle, rgba(0, 136, 204, 0.25) 0%, transparent 70%);
 				pointer-events: none;
 			}
 
@@ -656,12 +656,12 @@
 				box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 			}
 
-			.sa-challenge-icon.c-cyan { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; }
-			.sa-challenge-icon.c-purple { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #ffffff; }
-			.sa-challenge-icon.c-amber { background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff; }
-			.sa-challenge-icon.c-rose { background: linear-gradient(135deg, #f43f5e, #e11d48); color: #ffffff; }
-			.sa-challenge-icon.c-emerald { background: linear-gradient(135deg, #10b981, #059669); color: #ffffff; }
-			.sa-challenge-icon.c-indigo { background: linear-gradient(135deg, #3b82f6, #4f46e5); color: #ffffff; }
+			.sa-challenge-icon.c-cyan { background: linear-gradient(135deg, #0088cc, #0284c7); color: #ffffff; }
+			.sa-challenge-icon.c-purple { background: linear-gradient(135deg, #0284c7, #38bdf8); color: #ffffff; }
+			.sa-challenge-icon.c-amber { background: linear-gradient(135deg, #ff6600, #e05500); color: #ffffff; }
+			.sa-challenge-icon.c-rose { background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff; }
+			.sa-challenge-icon.c-emerald { background: linear-gradient(135deg, #16a34a, #15803d); color: #ffffff; }
+			.sa-challenge-icon.c-indigo { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); }
 
 			.sa-challenge-title {
 				font-size: 14px;
@@ -791,9 +791,9 @@
 
 			.sa-marquee-badge {
 				display: inline-block;
-				background: #eff6ff;
-				color: #1d4ed8;
-				border: 1px solid #bfdbfe;
+				background: #e0f2fe;
+				color: #0088cc;
+				border: 1px solid #bae6fd;
 				font-size: 11.5px;
 				font-weight: 800;
 				text-transform: uppercase;
@@ -812,7 +812,7 @@
 			}
 
 			.sa-marquee-title span {
-				color: #1d4ed8;
+				color: #0088cc;
 			}
 
 			.sa-marquee-viewport {
@@ -870,8 +870,8 @@
 			}
 
 			.sa-logo-item:hover {
-				border-color: #3b82f6;
-				box-shadow: 0 10px 24px rgba(37, 99, 235, 0.14);
+				border-color: #0088cc;
+				box-shadow: 0 10px 24px rgba(0, 136, 204, 0.14);
 				transform: translateY(-3px);
 			}
 
