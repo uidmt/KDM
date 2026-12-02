@@ -556,6 +556,146 @@
 				}
 			}
 
+			/* Dark Vibrant Common Challenges Section */
+			.sa-challenges-dark {
+				background: linear-gradient(135deg, #060b1f 0%, #0f1e54 50%, #091334 100%);
+				padding: 58px 0 64px;
+				position: relative;
+				overflow: hidden;
+				color: #ffffff;
+			}
+
+			.sa-challenges-dark::before {
+				content: '';
+				position: absolute;
+				top: -120px;
+				left: -80px;
+				width: 340px;
+				height: 340px;
+				background: radial-gradient(circle, rgba(56, 189, 248, 0.22) 0%, transparent 70%);
+				pointer-events: none;
+			}
+
+			.sa-challenges-dark::after {
+				content: '';
+				position: absolute;
+				bottom: -120px;
+				right: -80px;
+				width: 360px;
+				height: 360px;
+				background: radial-gradient(circle, rgba(168, 85, 247, 0.2) 0%, transparent 70%);
+				pointer-events: none;
+			}
+
+			.sa-challenges-header {
+				text-align: center;
+				margin-bottom: 36px;
+				position: relative;
+				z-index: 2;
+			}
+
+			.sa-challenges-header h2 {
+				font-size: 32px;
+				font-weight: 800;
+				color: #ffffff;
+				margin: 0 0 10px 0;
+				line-height: 1.25;
+			}
+
+			.sa-challenges-header h2 span {
+				background: linear-gradient(90deg, #38bdf8 0%, #facc15 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+
+			.sa-challenges-header p {
+				font-size: 15.5px;
+				color: #cbd5e1;
+				margin: 0 auto;
+				max-width: 620px;
+			}
+
+			.sa-challenges-grid {
+				display: grid;
+				grid-template-columns: repeat(6, 1fr);
+				gap: 16px;
+				position: relative;
+				z-index: 2;
+			}
+
+			.sa-challenge-card {
+				background: rgba(255, 255, 255, 0.06);
+				border: 1px solid rgba(56, 189, 248, 0.22);
+				border-radius: 16px;
+				padding: 24px 14px 20px;
+				text-align: center;
+				backdrop-filter: blur(10px);
+				transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: flex-start;
+			}
+
+			.sa-challenge-card:hover {
+				transform: translateY(-6px);
+				background: rgba(255, 255, 255, 0.11);
+				border-color: #38bdf8;
+				box-shadow: 0 14px 32px rgba(2, 132, 199, 0.28);
+			}
+
+			.sa-challenge-icon {
+				width: 52px;
+				height: 52px;
+				border-radius: 14px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 22px;
+				margin-bottom: 14px;
+				box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+			}
+
+			.sa-challenge-icon.c-cyan { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; }
+			.sa-challenge-icon.c-purple { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #ffffff; }
+			.sa-challenge-icon.c-amber { background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff; }
+			.sa-challenge-icon.c-rose { background: linear-gradient(135deg, #f43f5e, #e11d48); color: #ffffff; }
+			.sa-challenge-icon.c-emerald { background: linear-gradient(135deg, #10b981, #059669); color: #ffffff; }
+			.sa-challenge-icon.c-indigo { background: linear-gradient(135deg, #3b82f6, #4f46e5); color: #ffffff; }
+
+			.sa-challenge-title {
+				font-size: 14px;
+				font-weight: 700;
+				color: #f8fafc;
+				line-height: 1.45;
+				margin: 0;
+			}
+
+			@media (max-width: 1199px) {
+				.sa-challenges-grid {
+					grid-template-columns: repeat(3, 1fr);
+				}
+			}
+
+			@media (max-width: 600px) {
+				.sa-challenges-dark {
+					padding: 42px 0 48px;
+				}
+				.sa-challenges-header h2 {
+					font-size: 25px;
+				}
+				.sa-challenges-grid {
+					grid-template-columns: repeat(2, 1fr);
+					gap: 12px;
+				}
+				.sa-challenge-card {
+					padding: 18px 10px 16px;
+				}
+				.sa-challenge-title {
+					font-size: 13px;
+				}
+			}
+
 			.sa-trust-pills {
 				display: flex;
 				gap: 10px;
@@ -1268,6 +1408,48 @@
 					<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy"></div>
 					<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas"></div>
 					<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC"></div>
+				</div>
+			</section>
+
+			<!-- 2B. COMMON CHALLENGES WE SOLVE (DARK VIBRANT) -->
+			<section class="sa-challenges-dark">
+				<div class="container">
+					<div class="sa-challenges-header">
+						<h2>Common Challenges <span>We Solve</span></h2>
+						<p>Real problems faced by Study Abroad Consultants &ndash; and how we fix them.</p>
+					</div>
+
+					<div class="sa-challenges-grid">
+						<div class="sa-challenge-card">
+							<div class="sa-challenge-icon c-cyan"><i class="fa fa-users"></i></div>
+							<h3 class="sa-challenge-title">Not getting enough student enquiries</h3>
+						</div>
+
+						<div class="sa-challenge-card">
+							<div class="sa-challenge-icon c-purple"><i class="fa fa-filter"></i></div>
+							<h3 class="sa-challenge-title">Leads are irrelevant or low quality</h3>
+						</div>
+
+						<div class="sa-challenge-card">
+							<div class="sa-challenge-icon c-amber"><i class="fa fa-coins"></i></div>
+							<h3 class="sa-challenge-title">High cost per lead (CPL)</h3>
+						</div>
+
+						<div class="sa-challenge-card">
+							<div class="sa-challenge-icon c-rose"><i class="fa fa-phone-slash"></i></div>
+							<h3 class="sa-challenge-title">Students not responding to calls</h3>
+						</div>
+
+						<div class="sa-challenge-card">
+							<div class="sa-challenge-icon c-emerald"><i class="fa fa-map-marker-alt"></i></div>
+							<h3 class="sa-challenge-title">Leads from wrong countries or courses</h3>
+						</div>
+
+						<div class="sa-challenge-card">
+							<div class="sa-challenge-icon c-indigo"><i class="fa fa-chart-line"></i></div>
+							<h3 class="sa-challenge-title">Spending on ads but low conversions</h3>
+						</div>
+					</div>
 				</div>
 			</section>
 
