@@ -290,86 +290,101 @@
 				z-index: 2;
 			}
 
-			.sa-hero-input-group input {
-				width: 100%;
-				height: 44px;
-				padding: 10px 14px 10px 40px;
-				border: 1px solid #cbd5e1;
-				border-radius: 8px;
-				font-size: 14px;
-				color: #0f172a;
-				background: #ffffff;
-				transition: border-color 0.2s, box-shadow 0.2s;
-				box-sizing: border-box;
+			#saHeroForm .sa-hero-input-group input[type="text"],
+			#saHeroForm .sa-hero-input-group input[type="email"],
+			#saHeroForm .sa-hero-input-group input {
+				width: 100% !important;
+				height: 44px !important;
+				padding: 10px 14px 10px 40px !important;
+				border: 1px solid #cbd5e1 !important;
+				border-radius: 8px !important;
+				font-size: 14px !important;
+				color: #0f172a !important;
+				background: #ffffff !important;
+				box-shadow: none !important;
+				transition: border-color 0.2s, box-shadow 0.2s !important;
+				box-sizing: border-box !important;
+				margin: 0 !important;
 			}
 
-			.sa-hero-input-group input:focus,
-			.sa-hero-phone-group:focus-within {
-				outline: none;
-				border-color: #1d4ed8;
-				box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+			#saHeroForm input::placeholder {
+				color: #64748b !important;
+				opacity: 1 !important;
 			}
 
-			.sa-hero-phone-group {
-				display: flex;
-				align-items: center;
-				border: 1px solid #cbd5e1;
-				border-radius: 8px;
-				background: #ffffff;
-				margin-bottom: 12px;
-				height: 44px;
-				overflow: hidden;
-				transition: border-color 0.2s, box-shadow 0.2s;
+			#saHeroForm .sa-hero-input-group input:focus,
+			#saHeroForm .sa-hero-phone-group:focus-within {
+				outline: none !important;
+				border-color: #1d4ed8 !important;
+				box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14) !important;
 			}
 
-			.sa-country-code-select {
-				border: none;
-				background: #f8fafc;
-				color: #0f172a;
-				font-size: 13.5px;
-				font-weight: 700;
-				padding: 0 8px 0 10px;
-				height: 100%;
-				border-right: 1px solid #cbd5e1;
-				cursor: pointer;
-				outline: none;
-				max-width: 108px;
-				flex-shrink: 0;
+			#saHeroForm .sa-hero-phone-group {
+				display: flex !important;
+				align-items: center !important;
+				border: 1px solid #cbd5e1 !important;
+				border-radius: 8px !important;
+				background: #ffffff !important;
+				margin-bottom: 12px !important;
+				height: 44px !important;
+				overflow: hidden !important;
+				transition: border-color 0.2s, box-shadow 0.2s !important;
+				box-sizing: border-box !important;
 			}
 
-			.sa-hero-phone-group input {
-				border: none;
-				height: 100%;
-				width: 100%;
-				padding: 10px 14px;
-				font-size: 14px;
-				color: #0f172a;
-				background: transparent;
-				outline: none;
+			#saHeroForm select.sa-country-code-select {
+				border: none !important;
+				background: #f8fafc !important;
+				color: #0f172a !important;
+				font-size: 13.5px !important;
+				font-weight: 700 !important;
+				padding: 0 8px 0 10px !important;
+				height: 100% !important;
+				border-right: 1px solid #cbd5e1 !important;
+				cursor: pointer !important;
+				outline: none !important;
+				max-width: 108px !important;
+				width: auto !important;
+				flex-shrink: 0 !important;
+				margin: 0 !important;
+				box-shadow: none !important;
 			}
 
-			.sa-hero-submit {
-				width: 100%;
-				height: 46px;
-				background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
-				color: #ffffff;
-				font-size: 15.5px;
-				font-weight: 800;
-				border: none;
-				border-radius: 8px;
-				cursor: pointer;
-				display: flex;
-				align-items: center;
-				justify-content: center;
-				gap: 8px;
-				margin-top: 6px;
-				box-shadow: 0 8px 20px rgba(29, 78, 216, 0.35);
-				transition: all 0.25s ease;
+			#saHeroForm .sa-hero-phone-group input[type="tel"] {
+				border: none !important;
+				height: 100% !important;
+				width: 100% !important;
+				padding: 10px 14px !important;
+				font-size: 14px !important;
+				color: #0f172a !important;
+				background: transparent !important;
+				outline: none !important;
+				box-shadow: none !important;
+				margin: 0 !important;
 			}
 
-			.sa-hero-submit:hover {
-				background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
-				transform: translateY(-1px);
+			#saHeroForm button.sa-hero-submit {
+				width: 100% !important;
+				height: 46px !important;
+				background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+				color: #ffffff !important;
+				font-size: 15.5px !important;
+				font-weight: 800 !important;
+				border: none !important;
+				border-radius: 8px !important;
+				cursor: pointer !important;
+				display: flex !important;
+				align-items: center !important;
+				justify-content: center !important;
+				gap: 8px !important;
+				margin-top: 6px !important;
+				box-shadow: 0 8px 20px rgba(29, 78, 216, 0.35) !important;
+				transition: all 0.25s ease !important;
+			}
+
+			#saHeroForm button.sa-hero-submit:hover {
+				background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%) !important;
+				transform: translateY(-1px) !important;
 			}
 
 			.sa-hero-form-note {
