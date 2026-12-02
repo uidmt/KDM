@@ -208,7 +208,7 @@
           </a>
         </div>
         <div class="whatsapp_float2">
-          <a href="tel:+919555696058" title="Call Us Directly">
+          <a href="tel:+919821918208" title="Call Us Directly">
             <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
               <circle cx="22" cy="22" r="22" fill="url(#call_grad)"/>
               <path d="M26.23 23.48C25.62 23.48 25.03 23.38 24.47 23.2C24.29 23.14 24.09 23.19 23.96 23.32L22.56 25.12C19.98 23.73 18.27 22.02 16.88 19.44L18.68 18.04C18.81 17.91 18.86 17.71 18.8 17.53C18.62 16.97 18.52 16.38 18.52 15.77C18.52 15.35 18.17 15 17.75 15H15.17C14.75 15 14 15.18 14 15.77C14 23.27 19.73 29 27.23 29C27.82 29 28 28.25 28 27.83V25.25C28 24.83 27.65 24.48 27.23 24.48H26.23Z" fill="white"/>
@@ -217,7 +217,7 @@
           </a>
         </div>
         <div class="kdm-mobile-sticky-bar">
-          <a href="tel:+919555696058" class="sticky-btn sticky-call" title="Call Now">
+          <a href="tel:+919821918208" class="sticky-btn sticky-call" title="Call Now">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
             <span>Call Now</span>
           </a>

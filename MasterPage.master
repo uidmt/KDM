@@ -806,7 +806,7 @@
     </div>
 </div>
 
-<script src="js/kdm-footer-component.js?v=3.0" defer></script>
+<script src="js/kdm-footer-component.js?v=4.0" defer></script>
 <script src="js/kdm-header-component.js?v=3.0" defer></script>
 <script src="js/kdm-popup-component.js?v=2.0" defer></script>
 <script src="js/kdm-packages.js?v=3.0" defer></script>

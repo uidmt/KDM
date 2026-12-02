@@ -784,7 +784,7 @@
 <script src="js/master-custom.js"></script>
 
 <!-- Centralized Footer & Sticky Bar Component -->
-<script src="../js/kdm-footer-component.js?v=3.0"></script>
+<script src="../js/kdm-footer-component.js?v=4.0"></script>
 <script src="../js/kdm-header-component.js?v=3.0"></script>
 <!-- Centralized FAQ Accordion Controller -->
 <script src="../js/kdm-faq.js?v=2.0"></script>
