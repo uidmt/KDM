@@ -1955,7 +1955,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/Satguru%20Overseas.webp" alt="Satguru Overseas Education Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">MBBS Abroad &amp; Study Visa</span>
 									<h3>Satguru Overseas Education</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> MBBS in Russia, Georgia &amp; Global Admissions
@@ -1985,7 +1984,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/aliff.webp" alt="Aliff Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">UK, USA &amp; Australia Admissions</span>
 									<h3>Aliff</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Premium Overseas University Placements
@@ -2015,7 +2013,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/migrant-master.webp" alt="Migrant Master Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">PR &amp; Study Visa Consultants</span>
 									<h3>Migrant Master</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Canada, Australia PR &amp; Student Visas
@@ -2045,7 +2042,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/envisionoverseas.webp" alt="Envision Overseas Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">UK &amp; Canada Study Visa</span>
 									<h3>Envision Overseas</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> September &amp; January Intake Scaling
@@ -2075,7 +2071,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/goto-university.webp" alt="GoToUniversity Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">Global University Admissions</span>
 									<h3>GoToUniversity</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Scholarships &amp; Multi-Country Admissions
@@ -2105,7 +2100,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/BNPS%20International.webp" alt="BNPS International Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">Study Abroad &amp; Immigration</span>
 									<h3>BNPS International</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> High-Intent Intake Campaigns
@@ -2135,7 +2129,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/kan-visa-direction.webp" alt="KAN Visa Direction Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">Canada &amp; Australia Student PR</span>
 									<h3>KAN Visa Direction</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> SDS Visa &amp; Post-Study Work Permits
@@ -2165,7 +2158,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/as-edutech.webp" alt="AS Edutech Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">MBBS Abroad Consultants</span>
 									<h3>AS Edutech</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> MBBS in Russia, Georgia &amp; Kazakhstan
@@ -2195,7 +2187,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/focus-overseas.webp" alt="Focus Overseas Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">Germany &amp; Europe Education</span>
 									<h3>Focus Overseas</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Public Universities &amp; Scholarship Funnels
@@ -2225,7 +2216,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/continentalimmigration.webp" alt="Continental Immigration Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">Student &amp; Skilled PR Visas</span>
 									<h3>Continental Immigration</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Global Education &amp; Immigration Services
@@ -2255,7 +2245,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/aics-immigration.webp" alt="AICS Immigration Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">Global Student &amp; PR Advisory</span>
 									<h3>AICS Immigration</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Canada, UK &amp; Europe Pathways
@@ -2285,7 +2274,6 @@
 									<div class="sa-case-logo-wrap">
 										<img src="images/client/study-abroad-immigration-consultant/Afflatus%20Global%20Visa.webp" alt="Afflatus Global Visa Logo" loading="lazy" decoding="async" />
 									</div>
-									<span class="sa-case-badge">USA, UK &amp; Schengen Visas</span>
 									<h3>Afflatus Global Visa</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> F1 Student Visa &amp; Interview Prep
