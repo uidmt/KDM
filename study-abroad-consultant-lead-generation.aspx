@@ -1464,41 +1464,410 @@
 				</div>
 			</section>
 
-			<!-- 2. CLIENT LOGOS MARQUEE AT TOP -->
-			<section class="sa-marquee-section">
+			<!-- 2. CLIENT LOGOS MARQUEE AT TOP (KDM 2-ROW SHOWCASE) -->
+			<section class="kdm-industry-clients-section" style="padding: 50px 0 42px; background: #ffffff;">
 				<div class="container">
-					<div class="sa-marquee-header">
-						<span class="sa-marquee-badge"><i class="fa fa-check-circle"></i> 100+ Global &amp; Indian Consultancies</span>
-						<h3 class="sa-marquee-title">Trusted by <span>100+ Leading Study Abroad</span> &amp; MBBS Visa Consultancies</h3>
+					<div class="text-center" style="max-width: 900px; margin: 0 auto 30px auto;">
+						<div class="kdm-client-pill-badge">
+							<i class="fa fa-star" style="color: #f59e0b;"></i> TRUSTED BY 100+ STUDY ABROAD &amp; VISA CONSULTANTS
+						</div>
+						<h2 class="kdm-client-main-title">
+							100+ Study Abroad Clients <span class="kdm-blue-gradient">We Have Worked With</span>
+						</h2>
+						<p class="kdm-client-subtitle">
+							From leading overseas education consultancies, MBBS abroad advisors, and PR/visa firms to global university admissions partners &mdash; explore the 100+ study abroad clients scaling their student enquiries with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+						</p>
 					</div>
-				</div>
-				<div class="sa-marquee-viewport">
-					<div class="sa-marquee-track">
-						<div class="sa-logo-item"><img src="images/GotoUniversity.webp" alt="GotoUniversity" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/AS Edutech.webp" alt="AS Edutech" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/foucs.webp" alt="Focus Education" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/aicsimmigration.webp" alt="AICS Immigration" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/afflatusglobalvisa_img.webp" alt="Afflatus Global Visa" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/bnps_img.webp" alt="BNPS" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/advisely_img.webp" alt="Advisely App" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/canx.webp" alt="CanX Visa" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/get.webp" alt="Get Overseas" loading="lazy" decoding="async" /></div>
-						<!-- Exact duplicate for seamless infinite loop -->
-						<div class="sa-logo-item"><img src="images/GotoUniversity.webp" alt="GotoUniversity" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/AS Edutech.webp" alt="AS Edutech" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/foucs.webp" alt="Focus Education" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/enrolbuddy_img.webp" alt="Enrolbuddy" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/aicsimmigration.webp" alt="AICS Immigration" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/afflatusglobalvisa_img.webp" alt="Afflatus Global Visa" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/envisionoverseas_img.webp" alt="Envision Overseas" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/IEAC.webp" alt="IEAC" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/bnps_img.webp" alt="BNPS" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/advisely_img.webp" alt="Advisely App" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/canx.webp" alt="CanX Visa" loading="lazy" decoding="async" /></div>
-						<div class="sa-logo-item"><img src="images/get.webp" alt="Get Overseas" loading="lazy" decoding="async" /></div>
+
+					<!-- Dual Smooth Infinite Ticker / Marquee -->
+					<div class="kdm-client-marquee-wrapper">
+						<!-- Row 1: Left Scroll -->
+						<div class="kdm-client-marquee-track kdm-marquee-left">
+              <div class="kdm-client-marquee-group">
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Advisely%20Study%20Abroad.webp" alt="Advisely Study Abroad Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Advisely Study Abroad</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Afflatus%20Global%20Visa.webp" alt="Afflatus Global Visa Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Afflatus Global Visa</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/aics-immigration.webp" alt="AICS Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AICS Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/aksira-education-logo.webp" alt="Aksira Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Aksira Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/aliff.webp" alt="Aliff Study Abroad Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Aliff Study Abroad</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/as-edutech.webp" alt="AS Edutech Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AS Edutech</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/BNPS%20International.webp" alt="BNPS International Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">BNPS International</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/BrighterPrep%20Test%20Prep.webp" alt="BrighterPrep Test Prep Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">BrighterPrep Test Prep</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/canximmigration.webp" alt="CanX Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">CanX Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/continentalimmigration.webp" alt="Continental Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Continental Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/davesar.webp" alt="Davesar Consultants Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Davesar Consultants</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Enrollbuddy.webp" alt="Enrollbuddy Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Enrollbuddy</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/envisionoverseas.webp" alt="Envision Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Envision Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/focus-overseas.webp" alt="Focus Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Focus Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/get-study-visa.webp" alt="Get Study Visa Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Get Study Visa</span>
+                </div>
+              </div>
+              <div class="kdm-client-marquee-group">
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Advisely%20Study%20Abroad.webp" alt="Advisely Study Abroad Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Advisely Study Abroad</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Afflatus%20Global%20Visa.webp" alt="Afflatus Global Visa Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Afflatus Global Visa</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/aics-immigration.webp" alt="AICS Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AICS Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/aksira-education-logo.webp" alt="Aksira Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Aksira Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/aliff.webp" alt="Aliff Study Abroad Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Aliff Study Abroad</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/as-edutech.webp" alt="AS Edutech Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AS Edutech</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/BNPS%20International.webp" alt="BNPS International Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">BNPS International</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/BrighterPrep%20Test%20Prep.webp" alt="BrighterPrep Test Prep Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">BrighterPrep Test Prep</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/canximmigration.webp" alt="CanX Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">CanX Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/continentalimmigration.webp" alt="Continental Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Continental Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/davesar.webp" alt="Davesar Consultants Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Davesar Consultants</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Enrollbuddy.webp" alt="Enrollbuddy Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Enrollbuddy</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/envisionoverseas.webp" alt="Envision Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Envision Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/focus-overseas.webp" alt="Focus Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Focus Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/get-study-visa.webp" alt="Get Study Visa Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Get Study Visa</span>
+                </div>
+              </div>
+						</div>
+
+						<!-- Row 2: Right Scroll -->
+						<div class="kdm-client-marquee-track kdm-marquee-right">
+              <div class="kdm-client-marquee-group">
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/global-opportunies.webp" alt="Global Opportunities Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Global Opportunities</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/goto-university.webp" alt="GoToUniversity Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">GoToUniversity</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/ieac-education.webp" alt="IEAC Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">IEAC Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/IMG%20Overseas.webp" alt="IMG Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">IMG Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/immigration-express.webp" alt="Immigration Express Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Immigration Express</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/indian-institute-logo.webp" alt="Indian Institute Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Indian Institute</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/kan-visa-direction.webp" alt="KAN Visa Direction Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">KAN Visa Direction</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/meo.webp" alt="MEO Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">MEO Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/newlight-education.webp" alt="Newlight Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Newlight Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Peak%20Trust%20Consultants.webp" alt="Peak Trust Consultants Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Peak Trust Consultants</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/planet-education.webp" alt="Planet Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Planet Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/prep-guru-logo.webp" alt="Prep Guru Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Prep Guru</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/rwics.webp" alt="RWICS Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">RWICS Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Satguru%20Overseas.webp" alt="Satguru Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Satguru Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/unipath-education.webp" alt="Unipath Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Unipath Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Visa%20Guruji%20Global.webp" alt="Visa Guruji Global Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Visa Guruji Global</span>
+                </div>
+              </div>
+              <div class="kdm-client-marquee-group">
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/global-opportunies.webp" alt="Global Opportunities Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Global Opportunities</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/goto-university.webp" alt="GoToUniversity Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">GoToUniversity</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/ieac-education.webp" alt="IEAC Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">IEAC Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/IMG%20Overseas.webp" alt="IMG Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">IMG Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/immigration-express.webp" alt="Immigration Express Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Immigration Express</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/indian-institute-logo.webp" alt="Indian Institute Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Indian Institute</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/kan-visa-direction.webp" alt="KAN Visa Direction Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">KAN Visa Direction</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/meo.webp" alt="MEO Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">MEO Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/newlight-education.webp" alt="Newlight Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Newlight Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Peak%20Trust%20Consultants.webp" alt="Peak Trust Consultants Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Peak Trust Consultants</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/planet-education.webp" alt="Planet Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Planet Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/prep-guru-logo.webp" alt="Prep Guru Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Prep Guru</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/rwics.webp" alt="RWICS Immigration Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">RWICS Immigration</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Satguru%20Overseas.webp" alt="Satguru Overseas Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Satguru Overseas</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/unipath-education.webp" alt="Unipath Education Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Unipath Education</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="images/client/study-abroad-immigration-consultant/Visa%20Guruji%20Global.webp" alt="Visa Guruji Global Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Visa Guruji Global</span>
+                </div>
+              </div>
+						</div>
 					</div>
 				</div>
 			</section>
