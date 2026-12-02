@@ -1130,10 +1130,10 @@
 
 							<!-- CTAs -->
 							<div class="sa-hero-ctas">
-								<a href="#saHeroForm" onclick="document.getElementById('sa_name').focus();" class="sa-hero-btn-yellow">
+								<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-hero-btn-yellow">
 									Get Free Marketing Strategy <i class="fa fa-arrow-right"></i>
 								</a>
-								<a href="#case-studies-slider" class="sa-hero-btn-video">
+								<a href="#how-it-works-videos" onclick="event.preventDefault(); var v=document.getElementById('how-it-works-videos'); if(v){ v.scrollIntoView({behavior:'smooth', block:'start'}); }" class="sa-hero-btn-video">
 									<i class="fa fa-play-circle" style="font-size: 18px;"></i> Watch How It Works (2 Min)
 								</a>
 							</div>
@@ -1578,7 +1578,7 @@
 			</section>
 
 			<!-- 3.5 MUST WATCH VIDEOS FOR CONSULTANTS -->
-			<section
+			<section id="how-it-works-videos"
 				style="padding: 60px 0; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%); color: #ffffff;">
 				<div class="container">
 					<div class="sa-title-center">
