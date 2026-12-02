@@ -1330,6 +1330,318 @@
 					max-width: 290px;
 				}
 			}
+
+			/* Study Abroad Lead & Admission Calculator */
+			.sa-calc-section {
+				padding: 64px 0;
+				background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
+				border-top: 1px solid #e2e8f0;
+				border-bottom: 1px solid #e2e8f0;
+			}
+
+			.sa-calc-badge {
+				display: inline-block;
+				background: #e0f2fe;
+				color: #0088cc;
+				border: 1px solid #bae6fd;
+				font-size: 12px;
+				font-weight: 800;
+				padding: 5px 16px;
+				border-radius: 30px;
+				letter-spacing: 0.8px;
+				text-transform: uppercase;
+				margin-bottom: 10px;
+			}
+
+			.sa-calc-wrapper {
+				background: #ffffff;
+				border: 1px solid #cbd5e1;
+				border-radius: 20px;
+				box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+				padding: 28px;
+			}
+
+			.sa-calc-grid {
+				display: grid;
+				grid-template-columns: 1.05fr 1.25fr;
+				gap: 26px;
+				align-items: start;
+			}
+
+			.sa-calc-controls {
+				background: #f8fafc;
+				border: 1px solid #e2e8f0;
+				border-radius: 16px;
+				padding: 22px;
+			}
+
+			.sa-calc-controls-head {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 18px;
+				padding-bottom: 12px;
+				border-bottom: 1px solid #e2e8f0;
+			}
+
+			.sa-calc-controls-head h3 {
+				font-size: 17px;
+				font-weight: 800;
+				color: #0f172a;
+				margin: 0;
+			}
+
+			.sa-calc-reset-btn {
+				background: #e0f2fe;
+				color: #0088cc;
+				border: 1px solid #bae6fd;
+				font-size: 12px;
+				font-weight: 700;
+				padding: 5px 12px;
+				border-radius: 20px;
+				cursor: pointer;
+				transition: all 0.2s ease;
+			}
+
+			.sa-calc-reset-btn:hover {
+				background: #0088cc;
+				color: #ffffff;
+			}
+
+			.sa-calc-field {
+				margin-bottom: 16px;
+			}
+
+			.sa-calc-field:last-child {
+				margin-bottom: 0;
+			}
+
+			.sa-calc-label-row {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 6px;
+				gap: 10px;
+			}
+
+			.sa-calc-label-row label {
+				font-size: 13.5px;
+				font-weight: 700;
+				color: #1e293b;
+				margin: 0;
+			}
+
+			.sa-calc-val-pill {
+				background: #0088cc;
+				color: #ffffff;
+				font-size: 13px;
+				font-weight: 800;
+				padding: 3px 11px;
+				border-radius: 8px;
+				min-width: 68px;
+				text-align: center;
+			}
+
+			.sa-calc-val-pill.orange {
+				background: #ff6600;
+			}
+
+			.sa-calc-range {
+				width: 100%;
+				height: 7px;
+				border-radius: 5px;
+				background: #cbd5e1;
+				outline: none;
+				cursor: pointer;
+				accent-color: #0088cc;
+			}
+
+			.sa-calc-range.orange {
+				accent-color: #ff6600;
+			}
+
+			.sa-calc-sub-grid {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 12px;
+				margin-top: 8px;
+			}
+
+			.sa-calc-sub-box {
+				background: #ffffff;
+				border: 1px solid #e2e8f0;
+				border-radius: 10px;
+				padding: 10px 12px;
+			}
+
+			.sa-calc-hint {
+				font-size: 11.5px;
+				color: #64748b;
+				margin-top: 4px;
+			}
+
+			.sa-calc-results-col {
+				display: flex;
+				flex-direction: column;
+				gap: 18px;
+			}
+
+			.sa-calc-cards-pair {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 16px;
+			}
+
+			.sa-calc-channel-card {
+				border-radius: 16px;
+				padding: 20px 18px;
+				color: #ffffff;
+				position: relative;
+				overflow: hidden;
+				box-shadow: 0 12px 30px rgba(15, 23, 42, 0.16);
+			}
+
+			.sa-calc-channel-card.meta {
+				background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0284c7 100%);
+				border: 1px solid rgba(56, 189, 248, 0.35);
+			}
+
+			.sa-calc-channel-card.google {
+				background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #005580 100%);
+				border: 1px solid rgba(255, 102, 0, 0.45);
+			}
+
+			.sa-calc-channel-top {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 14px;
+				padding-bottom: 10px;
+				border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+			}
+
+			.sa-calc-channel-name {
+				font-size: 16px;
+				font-weight: 800;
+				color: #ffffff;
+				display: flex;
+				align-items: center;
+				gap: 8px;
+			}
+
+			.sa-calc-channel-tag {
+				font-size: 10.5px;
+				font-weight: 800;
+				padding: 3px 9px;
+				border-radius: 20px;
+				text-transform: uppercase;
+				letter-spacing: 0.4px;
+			}
+
+			.sa-calc-channel-card.meta .sa-calc-channel-tag {
+				background: rgba(56, 189, 248, 0.22);
+				color: #38bdf8;
+			}
+
+			.sa-calc-channel-card.google .sa-calc-channel-tag {
+				background: rgba(255, 102, 0, 0.25);
+				color: #fdba74;
+			}
+
+			.sa-calc-metric-row {
+				display: flex;
+				justify-content: space-between;
+				align-items: baseline;
+				padding: 7px 0;
+				border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
+			}
+
+			.sa-calc-metric-row:last-child {
+				border-bottom: none;
+				padding-bottom: 0;
+			}
+
+			.sa-calc-metric-lbl {
+				font-size: 12.5px;
+				color: #cbd5e1;
+			}
+
+			.sa-calc-metric-val {
+				font-size: 17px;
+				font-weight: 800;
+				color: #ffffff;
+			}
+
+			.sa-calc-metric-val.highlight {
+				font-size: 21px;
+				color: #facc15;
+			}
+
+			/* Transparent Formulas Box */
+			.sa-calc-formulas-box {
+				background: #f8fafc;
+				border: 1px solid #e2e8f0;
+				border-left: 4px solid #0088cc;
+				border-radius: 12px;
+				padding: 16px 18px;
+			}
+
+			.sa-calc-formulas-title {
+				font-size: 13.5px;
+				font-weight: 800;
+				color: #0f172a;
+				margin: 0 0 10px 0;
+				display: flex;
+				align-items: center;
+				gap: 8px;
+			}
+
+			.sa-calc-formula-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: grid;
+				gap: 8px;
+			}
+
+			.sa-calc-formula-list li {
+				font-size: 12.5px;
+				color: #334155;
+				line-height: 1.5;
+				background: #ffffff;
+				border: 1px solid #e2e8f0;
+				border-radius: 8px;
+				padding: 8px 12px;
+			}
+
+			.sa-calc-formula-list li strong {
+				color: #0088cc;
+			}
+
+			.sa-calc-disclaimer {
+				font-size: 12px;
+				color: #64748b;
+				margin: 10px 0 0 0;
+				display: flex;
+				align-items: center;
+				gap: 6px;
+			}
+
+			@media (max-width: 991px) {
+				.sa-calc-grid {
+					grid-template-columns: 1fr;
+				}
+			}
+
+			@media (max-width: 650px) {
+				.sa-calc-wrapper {
+					padding: 18px 14px;
+				}
+				.sa-calc-cards-pair,
+				.sa-calc-sub-grid {
+					grid-template-columns: 1fr;
+				}
+			}
 		</style>
     <script src="js/kdm-faq.js"></script>
 </asp:Content>
@@ -2220,6 +2532,189 @@
 				</div>
 			</section>
 
+			<!-- 3.2 META ADS VS GOOGLE ADS EXPECTED LEAD & ADMISSION CALCULATOR -->
+			<section id="lead-roi-calculator" class="sa-calc-section">
+				<div class="container">
+					<div class="sa-title-center" style="margin-bottom: 30px;">
+						<span class="sa-calc-badge"><i class="fa fa-calculator"></i> Transparent ROI &amp; Budget Planner</span>
+						<h2>Expected Study Abroad Lead &amp; Admission Calculator</h2>
+						<p>Compare <strong>Meta Ads Leads</strong> vs <strong>Google Ads Leads</strong> using adjustable assumptions (Google Ads leads cost 60% more on average with higher intent &amp; conversion).</p>
+					</div>
+
+					<div class="sa-calc-wrapper">
+						<div class="sa-calc-grid">
+							<!-- Left: Interactive Sliders -->
+							<div class="sa-calc-controls">
+								<div class="sa-calc-controls-head">
+									<h3><i class="fa fa-sliders" style="color: #0088cc;"></i> Adjust Planning Assumptions</h3>
+									<button type="button" class="sa-calc-reset-btn" onclick="resetSaCalculator()">
+										<i class="fa fa-refresh"></i> Reset Example
+									</button>
+								</div>
+
+								<!-- Target Enquiries -->
+								<div class="sa-calc-field">
+									<div class="sa-calc-label-row">
+										<label for="calcTargetLeads">Target Monthly Student Enquiries</label>
+										<span class="sa-calc-val-pill" id="lblTargetLeads">200</span>
+									</div>
+									<input type="range" id="calcTargetLeads" class="sa-calc-range" min="50" max="2000" step="10" value="200" oninput="updateSaCalculator()" />
+									<div class="sa-calc-hint">Slide between 50 and 2,000 expected enquiries per month.</div>
+								</div>
+
+								<!-- Expected Meta CPL -->
+								<div class="sa-calc-field">
+									<div class="sa-calc-label-row">
+										<label for="calcMetaCpl">Expected Meta Ads CPL (₹)</label>
+										<span class="sa-calc-val-pill" id="lblMetaCpl">₹300</span>
+									</div>
+									<input type="range" id="calcMetaCpl" class="sa-calc-range" min="100" max="1500" step="10" value="300" oninput="updateSaCalculator()" />
+									<div class="sa-calc-hint">Google Ads Expected CPL (+60% higher cost): <strong id="lblGoogleCplHint" style="color:#ff6600;">₹480</strong></div>
+								</div>
+
+								<!-- Expected Qualification Rate (%) -->
+								<div class="sa-calc-field">
+									<div class="sa-calc-label-row">
+										<label>Expected Qualification Rate (%)</label>
+									</div>
+									<div class="sa-calc-sub-grid">
+										<div class="sa-calc-sub-box">
+											<div class="sa-calc-label-row" style="margin-bottom:4px;">
+												<label for="calcMetaQual" style="font-size:12px;">Meta Ads</label>
+												<span class="sa-calc-val-pill" style="min-width:48px; font-size:12px;" id="lblMetaQual">40%</span>
+											</div>
+											<input type="range" id="calcMetaQual" class="sa-calc-range" min="10" max="85" step="1" value="40" oninput="updateSaCalculator()" />
+										</div>
+										<div class="sa-calc-sub-box">
+											<div class="sa-calc-label-row" style="margin-bottom:4px;">
+												<label for="calcGoogleQual" style="font-size:12px;">Google Ads</label>
+												<span class="sa-calc-val-pill orange" style="min-width:48px; font-size:12px;" id="lblGoogleQual">50%</span>
+											</div>
+											<input type="range" id="calcGoogleQual" class="sa-calc-range orange" min="15" max="90" step="1" value="50" oninput="updateSaCalculator()" />
+										</div>
+									</div>
+								</div>
+
+								<!-- Expected Admission Conversion Rate (%) -->
+								<div class="sa-calc-field">
+									<div class="sa-calc-label-row">
+										<label>Expected Admission Conversion Rate (%)</label>
+									</div>
+									<div class="sa-calc-sub-grid">
+										<div class="sa-calc-sub-box">
+											<div class="sa-calc-label-row" style="margin-bottom:4px;">
+												<label for="calcMetaConv" style="font-size:12px;">Meta Ads</label>
+												<span class="sa-calc-val-pill" style="min-width:48px; font-size:12px;" id="lblMetaConv">10%</span>
+											</div>
+											<input type="range" id="calcMetaConv" class="sa-calc-range" min="2" max="35" step="1" value="10" oninput="updateSaCalculator()" />
+										</div>
+										<div class="sa-calc-sub-box">
+											<div class="sa-calc-label-row" style="margin-bottom:4px;">
+												<label for="calcGoogleConv" style="font-size:12px;">Google Ads</label>
+												<span class="sa-calc-val-pill orange" style="min-width:48px; font-size:12px;" id="lblGoogleConv">12%</span>
+											</div>
+											<input type="range" id="calcGoogleConv" class="sa-calc-range orange" min="2" max="40" step="1" value="12" oninput="updateSaCalculator()" />
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Right: Vibrant Side-by-Side Channel Results & Formulas -->
+							<div class="sa-calc-results-col">
+								<div class="sa-calc-cards-pair">
+									<!-- Meta Ads Result Card -->
+									<div class="sa-calc-channel-card meta">
+										<div class="sa-calc-channel-top">
+											<span class="sa-calc-channel-name"><i class="fab fa-meta" style="color:#38bdf8;"></i> Meta Ads Leads</span>
+											<span class="sa-calc-channel-tag">Volume &amp; Scale</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected CPL</span>
+											<span class="sa-calc-metric-val" id="resMetaCpl">₹300</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Monthly Budget</span>
+											<span class="sa-calc-metric-val highlight" id="resMetaBudget">₹60,000</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Qualified Enquiries</span>
+											<span class="sa-calc-metric-val" id="resMetaQual">80</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Potential Admissions</span>
+											<span class="sa-calc-metric-val highlight" id="resMetaAdm">8</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Cost / Admission</span>
+											<span class="sa-calc-metric-val" id="resMetaCpa">₹7,500</span>
+										</div>
+									</div>
+
+									<!-- Google Ads Result Card -->
+									<div class="sa-calc-channel-card google">
+										<div class="sa-calc-channel-top">
+											<span class="sa-calc-channel-name"><i class="fab fa-google" style="color:#fdba74;"></i> Google Ads Leads</span>
+											<span class="sa-calc-channel-tag">+60% CPL &bull; High Intent</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected CPL (+60%)</span>
+											<span class="sa-calc-metric-val" id="resGoogleCpl">₹480</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Monthly Budget</span>
+											<span class="sa-calc-metric-val highlight" id="resGoogleBudget">₹96,000</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Qualified Enquiries</span>
+											<span class="sa-calc-metric-val" id="resGoogleQual">100</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Potential Admissions</span>
+											<span class="sa-calc-metric-val highlight" id="resGoogleAdm">12</span>
+										</div>
+										<div class="sa-calc-metric-row">
+											<span class="sa-calc-metric-lbl">Expected Cost / Admission</span>
+											<span class="sa-calc-metric-val" id="resGoogleCpa">₹8,000</span>
+										</div>
+									</div>
+								</div>
+
+								<!-- Transparent Formulas Breakdown -->
+								<div class="sa-calc-formulas-box">
+									<h4 class="sa-calc-formulas-title">
+										<i class="fa fa-check-square-o" style="color:#0088cc;"></i> Transparent Calculation Logic (Live Substituted)
+									</h4>
+									<ul class="sa-calc-formula-list">
+										<li>
+											<strong>Formula 1 &mdash; Expected Monthly Budget:</strong> <code>Budget = Target Leads &times; Expected CPL</code><br />
+											<span id="f1Live">Meta: 200 &times; ₹300 = ₹60,000 &nbsp;|&nbsp; Google: 200 &times; ₹480 = ₹96,000</span>
+										</li>
+										<li>
+											<strong>Formula 2 &mdash; Expected Qualified Enquiries:</strong> <code>Qualified Leads = Total Leads &times; Qualification Rate</code><br />
+											<span id="f2Live">Meta: 200 &times; 40% = 80 &nbsp;|&nbsp; Google: 200 &times; 50% = 100</span>
+										</li>
+										<li>
+											<strong>Formula 3 &mdash; Expected Admissions:</strong> <code>Admissions = Qualified Leads &times; Admission Conversion Rate</code><br />
+											<span id="f3Live">Meta: 80 &times; 10% = 8 &nbsp;|&nbsp; Google: 100 &times; 12% = 12</span>
+										</li>
+									</ul>
+									<p class="sa-calc-disclaimer">
+										<i class="fa fa-info-circle" style="color:#0088cc;"></i>
+										<span>These percentages and CPLs are adjustable planning assumptions, not guarantees or promises.</span>
+									</p>
+								</div>
+
+								<div style="text-align: right;">
+									<a href="#saHeroForm" onclick="event.preventDefault(); var f=document.getElementById('saHeroForm'); if(f){ f.scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(function(){ var i=document.getElementById('sa_name'); if(i) i.focus(); }, 450); }" class="sa-btn-glow" style="font-size:14px; padding: 11px 22px;">
+										<i class="fa fa-paper-plane"></i> Get Custom Media Plan for My Consultancy
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
 			<!-- 3.5 MUST WATCH VIDEOS FOR CONSULTANTS -->
 			<section id="how-it-works-videos"
 				style="padding: 60px 0; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%); color: #ffffff;">
@@ -2793,6 +3288,84 @@
 					});
 				}
 			});
+
+			// Study Abroad Meta Ads vs Google Ads Expected Lead & Admission Calculator
+			function formatInr(num) {
+				return '₹' + Math.round(num).toLocaleString('en-IN');
+			}
+
+			function updateSaCalculator() {
+				var targetLeads = parseInt(document.getElementById('calcTargetLeads').value, 10) || 200;
+				var metaCpl = parseInt(document.getElementById('calcMetaCpl').value, 10) || 300;
+				var metaQualPct = parseInt(document.getElementById('calcMetaQual').value, 10) || 40;
+				var googleQualPct = parseInt(document.getElementById('calcGoogleQual').value, 10) || 50;
+				var metaConvPct = parseInt(document.getElementById('calcMetaConv').value, 10) || 10;
+				var googleConvPct = parseInt(document.getElementById('calcGoogleConv').value, 10) || 12;
+
+				// Google Ads CPL is 60% higher than Meta Ads CPL
+				var googleCpl = Math.round(metaCpl * 1.60);
+
+				// Formula 1: Budget = Target Leads * Expected CPL
+				var metaBudget = targetLeads * metaCpl;
+				var googleBudget = targetLeads * googleCpl;
+
+				// Formula 2: Qualified Leads = Total Leads * Qualification Rate
+				var metaQualLeads = Math.round(targetLeads * (metaQualPct / 100));
+				var googleQualLeads = Math.round(targetLeads * (googleQualPct / 100));
+
+				// Formula 3: Admissions = Qualified Leads * Admission Conversion Rate
+				var metaAdmissions = Math.max(1, Math.round(metaQualLeads * (metaConvPct / 100)));
+				var googleAdmissions = Math.max(1, Math.round(googleQualLeads * (googleConvPct / 100)));
+
+				var metaCpa = metaBudget / metaAdmissions;
+				var googleCpa = googleBudget / googleAdmissions;
+
+				// Update control labels
+				document.getElementById('lblTargetLeads').textContent = targetLeads.toLocaleString('en-IN');
+				document.getElementById('lblMetaCpl').textContent = formatInr(metaCpl);
+				document.getElementById('lblGoogleCplHint').textContent = formatInr(googleCpl);
+				document.getElementById('lblMetaQual').textContent = metaQualPct + '%';
+				document.getElementById('lblGoogleQual').textContent = googleQualPct + '%';
+				document.getElementById('lblMetaConv').textContent = metaConvPct + '%';
+				document.getElementById('lblGoogleConv').textContent = googleConvPct + '%';
+
+				// Update Meta card
+				document.getElementById('resMetaCpl').textContent = formatInr(metaCpl);
+				document.getElementById('resMetaBudget').textContent = formatInr(metaBudget);
+				document.getElementById('resMetaQual').textContent = metaQualLeads.toLocaleString('en-IN');
+				document.getElementById('resMetaAdm').textContent = metaAdmissions.toLocaleString('en-IN');
+				document.getElementById('resMetaCpa').textContent = formatInr(metaCpa);
+
+				// Update Google card
+				document.getElementById('resGoogleCpl').textContent = formatInr(googleCpl);
+				document.getElementById('resGoogleBudget').textContent = formatInr(googleBudget);
+				document.getElementById('resGoogleQual').textContent = googleQualLeads.toLocaleString('en-IN');
+				document.getElementById('resGoogleAdm').textContent = googleAdmissions.toLocaleString('en-IN');
+				document.getElementById('resGoogleCpa').textContent = formatInr(googleCpa);
+
+				// Update live transparent formulas
+				document.getElementById('f1Live').textContent =
+					'Meta: ' + targetLeads + ' × ' + formatInr(metaCpl) + ' = ' + formatInr(metaBudget) +
+					'  |  Google: ' + targetLeads + ' × ' + formatInr(googleCpl) + ' = ' + formatInr(googleBudget);
+				document.getElementById('f2Live').textContent =
+					'Meta: ' + targetLeads + ' × ' + metaQualPct + '% = ' + metaQualLeads +
+					'  |  Google: ' + targetLeads + ' × ' + googleQualPct + '% = ' + googleQualLeads;
+				document.getElementById('f3Live').textContent =
+					'Meta: ' + metaQualLeads + ' × ' + metaConvPct + '% = ' + metaAdmissions +
+					'  |  Google: ' + googleQualLeads + ' × ' + googleConvPct + '% = ' + googleAdmissions;
+			}
+
+			function resetSaCalculator() {
+				document.getElementById('calcTargetLeads').value = 200;
+				document.getElementById('calcMetaCpl').value = 300;
+				document.getElementById('calcMetaQual').value = 40;
+				document.getElementById('calcGoogleQual').value = 50;
+				document.getElementById('calcMetaConv').value = 10;
+				document.getElementById('calcGoogleConv').value = 12;
+				updateSaCalculator();
+			}
+
+			document.addEventListener('DOMContentLoaded', updateSaCalculator);
 		</script>
     <script src="js/kdm-faq.js"></script>
 </asp:Content>
