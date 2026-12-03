@@ -136,8 +136,8 @@
 		<link rel="dns-prefetch" href="https://www.google-analytics.com">
 		<link rel="dns-prefetch" href="https://www.googletagmanager.com">
 		<link rel="dns-prefetch" href="https://connect.facebook.net">
-		<!-- Web Fonts (Non-Blocking) -->
-		<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light&display=swap" rel="stylesheet" type="text/css" media="print" onload="this.media='all'">
+		<!-- Web Fonts -->
+		<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light&display=swap" rel="stylesheet" type="text/css">
 
 		<!-- Core Layout CSS -->
 		<link rel="stylesheet" href="vendor/bootstrap/bootstrap.css">
@@ -151,23 +151,14 @@
 		<link rel="stylesheet" href="css/kdm-global-search.css?v=1.0">
 		<link rel="stylesheet" href="css/home-custom.css?v=27.0">
 
-		<!-- Secondary Stylesheets (Deferred Non-Blocking Load) -->
-		<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.min.css" media="print" onload="this.media='all'">
-		<link rel="stylesheet" href="vendor/owlcarousel/owl.theme.default.min.css" media="print" onload="this.media='all'">
-		<link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.css" media="print" onload="this.media='all'">
-		<link rel="stylesheet" href="css/carousel.css" media="print" onload="this.media='all'">
-		<link rel="stylesheet" href="css/packages.css" media="print" onload="this.media='all'">
-		<link rel="stylesheet" href="css/kdm-packages.css?v=2.0" media="print" onload="this.media='all'">
-		<link rel="stylesheet" href="css/kdm-faq.css?v=25.0" media="print" onload="this.media='all'">
-		<noscript>
-			<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.min.css">
-			<link rel="stylesheet" href="vendor/owlcarousel/owl.theme.default.min.css">
-			<link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.css">
-			<link rel="stylesheet" href="css/carousel.css">
-			<link rel="stylesheet" href="css/packages.css">
-			<link rel="stylesheet" href="css/kdm-packages.css?v=2.0">
-			<link rel="stylesheet" href="css/kdm-faq.css?v=25.0">
-		</noscript>
+		<!-- Secondary Stylesheets -->
+		<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.min.css">
+		<link rel="stylesheet" href="vendor/owlcarousel/owl.theme.default.min.css">
+		<link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.css">
+		<link rel="stylesheet" href="css/carousel.css">
+		<link rel="stylesheet" href="css/packages.css">
+		<link rel="stylesheet" href="css/kdm-packages.css?v=2.0">
+		<link rel="stylesheet" href="css/kdm-faq.css?v=25.0">
 
 		<!-- Head Libs -->
 		<script src="vendor/modernizr/modernizr.js" defer></script>
