@@ -1,10 +1,11 @@
-<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="PPC-Services.aspx.cs" Inherits="PPC_Services" %>
+<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="PPC-Services.aspx.cs"
+	Inherits="PPC_Services" %>
 
 	<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
-<!-- SEO Meta Tags -->
-		<title>Gaurav Dubey: Digital Marketing Consultant Since 2013 | SEO, Google Ads & Meta Ads Expert</title>
+		<!-- SEO Meta Tags -->
+		<title>Best Digital Marketing Consultant in India - Gaurav Dubey</title>
 		<meta name="keywords"
-			content="Gaurav Dubey, Digital Marketing Consultant, SEO Expert Delhi, Google Ads Specialist, Meta Ads Expert, Performance Marketing India, UIDMT, King of Digital Marketing">
+			content="Digital Marketing Consultant in India, Gaurav Dubey, Digital Marketing Consultant, SEO Expert Delhi, Google Ads Specialist, Meta Ads Expert, Performance Marketing India, UIDMT, King of Digital Marketing">
 		<meta name="description"
 			content="Gaurav Dubey is India's leading Digital Marketing Consultant since 2013. 13+ years experience, 900+ projects, 1850+ students trained across 15+ countries. Book your free strategy call today!">
 		<link rel="canonical" href="https://www.kingofdigitalmarketing.com/gaurav-dubey.aspx" />
@@ -264,26 +265,45 @@
 
 			/* Animations */
 			@keyframes floatBlob {
-				0%, 100% { transform: translateY(0px) scale(1); }
-				50% { transform: translateY(-20px) scale(1.05); }
+
+				0%,
+				100% {
+					transform: translateY(0px) scale(1);
+				}
+
+				50% {
+					transform: translateY(-20px) scale(1.05);
+				}
 			}
 
 			@keyframes marqueeScroll {
-				0% { transform: translateX(0%); }
-				100% { transform: translateX(-50%); }
+				0% {
+					transform: translateX(0%);
+				}
+
+				100% {
+					transform: translateX(-50%);
+				}
 			}
 
 			@keyframes pulseGlow {
-				0%, 100% { box-shadow: 0 0 15px rgba(0, 136, 204, 0.4); }
-				50% { box-shadow: 0 0 30px rgba(0, 136, 204, 0.8); }
+
+				0%,
+				100% {
+					box-shadow: 0 0 15px rgba(0, 136, 204, 0.4);
+				}
+
+				50% {
+					box-shadow: 0 0 30px rgba(0, 136, 204, 0.8);
+				}
 			}
 
 			/* 2. Vibrant Hero Section - Scroll-Stable & GPU-Optimized */
 			.gd-hero {
 				background: radial-gradient(circle at 15% 25%, rgba(6, 182, 212, 0.28) 0%, transparent 45%),
-							radial-gradient(circle at 85% 30%, rgba(99, 102, 241, 0.35) 0%, transparent 50%),
-							radial-gradient(circle at 50% 85%, rgba(236, 72, 153, 0.22) 0%, transparent 55%),
-							linear-gradient(135deg, #090e1a 0%, #0d1b2e 50%, #0f172a 100%);
+					radial-gradient(circle at 85% 30%, rgba(99, 102, 241, 0.35) 0%, transparent 50%),
+					radial-gradient(circle at 50% 85%, rgba(236, 72, 153, 0.22) 0%, transparent 55%),
+					linear-gradient(135deg, #090e1a 0%, #0d1b2e 50%, #0f172a 100%);
 				color: #ffffff;
 				padding: 75px 0 85px;
 				position: relative;
@@ -299,7 +319,7 @@
 				position: absolute;
 				inset: 0;
 				background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-								  linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+					linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
 				background-size: 40px 40px;
 				pointer-events: none;
 				opacity: 0.6;
@@ -372,11 +392,11 @@
 			}
 
 			.gd-hero h1 {
-				font-size: 46px;
+				font-size: 38px;
 				font-weight: 900;
 				color: #ffffff;
-				margin-bottom: 8px;
-				line-height: 1.15;
+				margin-bottom: 12px;
+				line-height: 1.18;
 				letter-spacing: -0.5px;
 			}
 
@@ -828,8 +848,8 @@
 			/* 5. Dark Theme About Gaurav Dubey Section */
 			.gd-about-dark-section {
 				background: radial-gradient(circle at 10% 20%, rgba(6, 182, 212, 0.18) 0%, transparent 45%),
-							radial-gradient(circle at 90% 70%, rgba(139, 92, 246, 0.2) 0%, transparent 50%),
-							linear-gradient(135deg, #090e1a 0%, #0d1b2e 50%, #0f172a 100%);
+					radial-gradient(circle at 90% 70%, rgba(139, 92, 246, 0.2) 0%, transparent 50%),
+					linear-gradient(135deg, #090e1a 0%, #0d1b2e 50%, #0f172a 100%);
 				color: #ffffff;
 				padding: 75px 0;
 				position: relative;
@@ -1343,7 +1363,8 @@
 			.gd-youtube-iframe-wrapper {
 				position: relative;
 				width: 100%;
-				padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+				padding-bottom: 56.25%;
+				/* 16:9 Aspect Ratio */
 				height: 0;
 				overflow: hidden;
 				border-radius: 14px;
@@ -1598,11 +1619,30 @@
 				transform: translateY(-4px) scale(1.1);
 			}
 
-			.gd-social-fb { background: #1877f2; box-shadow: 0 4px 12px rgba(24, 119, 242, 0.35); }
-			.gd-social-li { background: #0a66c2; box-shadow: 0 4px 12px rgba(10, 102, 194, 0.35); }
-			.gd-social-tw { background: #000000; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35); }
-			.gd-social-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); box-shadow: 0 4px 12px rgba(220, 39, 67, 0.35); }
-			.gd-social-yt { background: #ff0000; box-shadow: 0 4px 12px rgba(255, 0, 0, 0.35); }
+			.gd-social-fb {
+				background: #1877f2;
+				box-shadow: 0 4px 12px rgba(24, 119, 242, 0.35);
+			}
+
+			.gd-social-li {
+				background: #0a66c2;
+				box-shadow: 0 4px 12px rgba(10, 102, 194, 0.35);
+			}
+
+			.gd-social-tw {
+				background: #000000;
+				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+			}
+
+			.gd-social-ig {
+				background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+				box-shadow: 0 4px 12px rgba(220, 39, 67, 0.35);
+			}
+
+			.gd-social-yt {
+				background: #ff0000;
+				box-shadow: 0 4px 12px rgba(255, 0, 0, 0.35);
+			}
 
 			/* ==========================================================================
 			   COMPREHENSIVE MOBILE & TABLET RESPONSIVENESS (<992px & <768px)
@@ -1612,6 +1652,7 @@
 					padding: 45px 0 55px;
 					text-align: center;
 				}
+
 				.gd-hero .row,
 				.gd-about-dark-section .row {
 					display: flex !important;
@@ -1619,6 +1660,7 @@
 					align-items: center !important;
 					justify-content: center !important;
 				}
+
 				.gd-hero .col-lg-7,
 				.gd-hero .col-md-7,
 				.gd-hero .col-lg-5,
@@ -1638,6 +1680,7 @@
 					text-align: center !important;
 					box-sizing: border-box !important;
 				}
+
 				.gd-hero-img-wrap,
 				.gd-about-photo-wrap {
 					width: 100% !important;
@@ -1649,6 +1692,7 @@
 					text-align: center !important;
 					position: relative !important;
 				}
+
 				.gd-hero-frame-card,
 				.gd-about-photo-card {
 					width: 100% !important;
@@ -1661,6 +1705,7 @@
 					border: 2px solid rgba(56, 189, 248, 0.35) !important;
 					box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6) !important;
 				}
+
 				.gd-hero-frame-card img,
 				.gd-about-photo-card img {
 					width: 100% !important;
@@ -1673,6 +1718,7 @@
 					border-radius: 18px !important;
 					margin: 0 auto !important;
 				}
+
 				.gd-about-dark-section .col-lg-7,
 				.gd-about-dark-section .col-md-7 {
 					padding-left: 15px !important;
@@ -1680,18 +1726,23 @@
 					margin-top: 30px !important;
 					text-align: left !important;
 				}
+
 				.gd-hero h1 {
 					font-size: 38px;
 				}
+
 				.gd-about-dark-title {
 					font-size: 28px;
 				}
+
 				.gd-numbers-section {
 					padding: 45px 0;
 				}
+
 				.gd-why-grid {
 					grid-template-columns: repeat(2, 1fr);
 				}
+
 				.gd-case-grid {
 					grid-template-columns: repeat(2, 1fr);
 				}
@@ -1699,7 +1750,8 @@
 
 			@media (max-width: 768px) {
 				.gd-page {
-					padding-bottom: 65px; /* space for fixed mobile bar */
+					padding-bottom: 65px;
+					/* space for fixed mobile bar */
 				}
 
 				/* Hero Section Mobile - Centered & Data-Visible */
@@ -1708,6 +1760,7 @@
 					border-radius: 0 0 20px 20px;
 					text-align: center;
 				}
+
 				.gd-hero-badge {
 					font-size: 11px;
 					padding: 6px 16px;
@@ -1723,10 +1776,12 @@
 					border: 1.5px solid rgba(56, 189, 248, 0.5);
 					box-shadow: 0 4px 20px rgba(6, 182, 212, 0.3);
 				}
+
 				.gd-live-dot {
 					width: 8px;
 					height: 8px;
 				}
+
 				.gd-hero h1 {
 					font-size: clamp(28px, 8vw, 38px);
 					line-height: 1.15;
@@ -1734,6 +1789,7 @@
 					text-align: center;
 					letter-spacing: -0.5px;
 				}
+
 				.gd-hero-sub-vibrant {
 					font-size: 16px;
 					line-height: 1.35;
@@ -1742,6 +1798,7 @@
 					text-align: center;
 					gap: 5px;
 				}
+
 				.gd-hero-desc {
 					font-size: 14px;
 					line-height: 1.6;
@@ -1750,9 +1807,11 @@
 					text-align: center;
 					color: #cbd5e1;
 				}
+
 				.gd-floating-icon {
 					display: none !important;
 				}
+
 				.gd-blob {
 					opacity: 0.15 !important;
 					filter: blur(35px) !important;
@@ -1766,6 +1825,7 @@
 					max-width: 480px;
 					width: 100%;
 				}
+
 				.gd-vibrant-stat-card {
 					padding: 12px 14px;
 					border-radius: 14px;
@@ -1775,11 +1835,13 @@
 					box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
 					text-align: center;
 				}
+
 				.gd-stat-card-icon {
 					font-size: 18px;
 					margin-bottom: 4px;
 					display: block;
 				}
+
 				.gd-stat-card-num {
 					font-size: 19px;
 					font-weight: 900;
@@ -1788,6 +1850,7 @@
 					text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 					display: block;
 				}
+
 				.gd-stat-card-label {
 					font-size: 11px;
 					font-weight: 700;
@@ -1806,6 +1869,7 @@
 					margin: 0 auto 18px;
 					gap: 10px;
 				}
+
 				.gd-btn-vibrant-primary,
 				.gd-btn-vibrant-whatsapp {
 					width: 100%;
@@ -1818,10 +1882,12 @@
 					text-align: center;
 					box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 				}
+
 				.gd-btn-vibrant-primary:active,
 				.gd-btn-vibrant-whatsapp:active {
 					transform: scale(0.98);
 				}
+
 				.gd-hero-guarantees {
 					flex-direction: row;
 					flex-wrap: wrap;
@@ -1831,6 +1897,7 @@
 					color: #cbd5e1;
 					margin: 0 auto;
 				}
+
 				.gd-hero-guarantees span {
 					background: rgba(255, 255, 255, 0.05);
 					border: 1px solid rgba(255, 255, 255, 0.12);
@@ -1840,6 +1907,7 @@
 					align-items: center;
 					gap: 6px;
 				}
+
 				.gd-hero-guarantees span i {
 					color: #10b981;
 					font-size: 12px;
@@ -1856,6 +1924,7 @@
 					display: block;
 					text-align: center;
 				}
+
 				.gd-hero-glow-halo {
 					position: absolute;
 					inset: -6px;
@@ -1864,6 +1933,7 @@
 					filter: blur(14px);
 					opacity: 0.95;
 				}
+
 				.gd-hero-frame-card {
 					position: relative;
 					z-index: 2;
@@ -1876,6 +1946,7 @@
 					max-width: 100%;
 					box-sizing: border-box;
 				}
+
 				.gd-hero-frame-card img {
 					border-radius: 18px;
 					max-height: none;
@@ -1886,6 +1957,7 @@
 					display: block;
 					margin: 0 auto;
 				}
+
 				.gd-float-chip {
 					position: absolute !important;
 					z-index: 6;
@@ -1904,18 +1976,21 @@
 					box-sizing: border-box;
 					text-align: left;
 				}
+
 				.gd-chip-top-left {
 					top: 12px !important;
 					left: 12px !important;
 					right: auto !important;
 					border-color: rgba(245, 158, 11, 0.65);
 				}
+
 				.gd-chip-bottom-right {
 					bottom: 12px !important;
 					right: 12px !important;
 					left: auto !important;
 					border-color: rgba(56, 189, 248, 0.65);
 				}
+
 				.gd-chip-icon {
 					width: 32px;
 					height: 32px;
@@ -1923,6 +1998,7 @@
 					font-size: 15px;
 					flex-shrink: 0;
 				}
+
 				.gd-chip-title {
 					font-size: 12.5px;
 					font-weight: 800;
@@ -1930,6 +2006,7 @@
 					line-height: 1.2;
 					display: block;
 				}
+
 				.gd-chip-desc {
 					font-size: 10px;
 					font-weight: 700;
@@ -1942,9 +2019,11 @@
 				.gd-title-center {
 					margin-bottom: 25px;
 				}
+
 				.gd-title-center h2 {
 					font-size: 24px;
 				}
+
 				.gd-title-center p {
 					font-size: 14px;
 				}
@@ -1954,9 +2033,11 @@
 					grid-template-columns: 1fr;
 					gap: 14px;
 				}
+
 				.gd-why-card {
 					padding: 18px 16px;
 				}
+
 				.gd-why-card h3 {
 					font-size: 16.5px;
 				}
@@ -1965,14 +2046,17 @@
 				.gd-about-dark-section {
 					padding: 45px 0;
 				}
+
 				.gd-about-dark-title {
 					font-size: 23px;
 					line-height: 1.3;
 				}
+
 				.gd-about-dark-desc {
 					font-size: 14px;
 					line-height: 1.6;
 				}
+
 				.gd-about-photo-wrap {
 					max-width: 100%;
 					width: 100%;
@@ -1982,6 +2066,7 @@
 					display: block;
 					text-align: center;
 				}
+
 				.gd-about-photo-card {
 					width: 100%;
 					max-width: 100%;
@@ -1989,6 +2074,7 @@
 					border-radius: 24px;
 					padding: 6px;
 				}
+
 				.gd-about-photo-card img {
 					width: 100%;
 					height: auto;
@@ -1999,6 +2085,7 @@
 					border-radius: 18px;
 					margin: 0 auto;
 				}
+
 				.gd-about-name-pill {
 					font-size: 12.5px;
 					padding: 10px 16px;
@@ -2009,22 +2096,27 @@
 					margin: -18px auto 0;
 					display: block;
 				}
+
 				.gd-timeline {
 					margin-left: 10px;
 					padding-left: 22px;
 				}
+
 				.gd-timeline-item::before {
 					left: -29px;
 					width: 10px;
 					height: 10px;
 					top: 15px;
 				}
+
 				.gd-timeline-card {
 					padding: 10px 14px;
 				}
+
 				.gd-timeline-title {
 					font-size: 15px;
 				}
+
 				.gd-timeline-desc {
 					font-size: 12.5px;
 				}
@@ -2034,6 +2126,7 @@
 					grid-template-columns: 1fr;
 					gap: 14px;
 				}
+
 				.gd-service-box {
 					padding: 20px 16px;
 				}
@@ -2044,13 +2137,16 @@
 					margin: 25px 0;
 					border-radius: 14px;
 				}
+
 				.gd-number-box {
 					padding: 8px 4px;
 				}
+
 				.gd-number-stat {
 					font-size: 26px;
 					margin-bottom: 4px;
 				}
+
 				.gd-number-label {
 					font-size: 12px;
 				}
@@ -2059,12 +2155,15 @@
 				.industry-slider-section {
 					padding: 45px 0 50px;
 				}
+
 				.industry-slider {
 					padding: 10px 0 15px;
 				}
+
 				.industry-track {
 					gap: 16px;
 				}
+
 				.industry-card {
 					flex: 0 0 100% !important;
 					min-width: 100% !important;
@@ -2075,20 +2174,24 @@
 					border-radius: 16px;
 					box-sizing: border-box;
 				}
+
 				.industry-overlay {
 					padding: 26px 18px;
 					position: relative;
 					min-height: 270px;
 				}
+
 				.kdm-ind-icon-hub {
 					width: 60px;
 					height: 60px;
 					margin-bottom: 14px;
 				}
+
 				.industry-overlay .text-box h3 {
 					font-size: 20px !important;
 					margin-bottom: 8px !important;
 				}
+
 				.industry-overlay .text-box p {
 					font-size: 13.5px !important;
 					line-height: 1.6 !important;
@@ -2098,6 +2201,7 @@
 					grid-template-columns: repeat(2, 1fr);
 					gap: 10px;
 				}
+
 				.gd-flow-step {
 					padding: 14px 10px;
 				}
@@ -2107,9 +2211,11 @@
 					grid-template-columns: 1fr;
 					gap: 16px;
 				}
+
 				.gd-case-body {
 					padding: 18px 15px;
 				}
+
 				.gd-case-card h3 {
 					font-size: 17px;
 				}
@@ -2121,24 +2227,29 @@
 					border-radius: 16px;
 					text-align: center;
 				}
+
 				.gd-youtube-row {
 					display: block;
 				}
+
 				.gd-youtube-content {
 					text-align: center;
 					padding: 0;
 				}
+
 				.gd-youtube-content h2 {
 					font-size: 20px !important;
 					margin-top: 8px;
 					margin-bottom: 12px;
 					line-height: 1.35;
 				}
+
 				.gd-youtube-content p {
 					font-size: 13.5px;
 					line-height: 1.6;
 					margin-bottom: 18px;
 				}
+
 				.gd-youtube-btn {
 					width: 100%;
 					max-width: 280px;
@@ -2147,10 +2258,12 @@
 					font-size: 14px;
 					padding: 11px 18px;
 				}
+
 				.gd-youtube-video-col {
 					margin-top: 22px;
 					padding: 0;
 				}
+
 				.gd-youtube-iframe-wrapper {
 					border-radius: 12px;
 				}
@@ -2160,12 +2273,15 @@
 					grid-template-columns: repeat(2, 1fr);
 					gap: 10px;
 				}
+
 				.gd-resource-card {
 					padding: 16px 10px;
 				}
+
 				.gd-resource-card i {
 					font-size: 26px;
 				}
+
 				.gd-resource-card h4 {
 					font-size: 14px;
 				}
@@ -2176,42 +2292,51 @@
 					margin-bottom: 15px !important;
 					text-align: center;
 				}
+
 				.kdm-offer-section-title {
 					font-size: 21px !important;
 					text-align: center !important;
 					margin-bottom: 5px !important;
 				}
+
 				.kdm-offer-section-subtitle {
 					font-size: 13px !important;
 					text-align: center !important;
 					margin-bottom: 14px !important;
 				}
+
 				.kdm-offer-dark-list {
 					max-width: 480px;
 					margin: 0 auto !important;
 					gap: 10px !important;
 				}
+
 				.kdm-offer-dark-card {
 					padding: 12px 14px !important;
 					gap: 12px !important;
 					border-radius: 12px !important;
 				}
+
 				.kdm-offer-dark-icon svg {
 					width: 40px !important;
 					height: 40px !important;
 				}
+
 				.kdm-offer-dark-content h4 {
 					font-size: 14px !important;
 					margin-bottom: 2px !important;
 				}
+
 				.kdm-offer-dark-value {
 					font-size: 15.5px !important;
 					margin-bottom: 2px !important;
 				}
+
 				.kdm-offer-dark-sub {
 					font-size: 12px !important;
 					margin-bottom: 2px !important;
 				}
+
 				.kdm-offer-dark-desc {
 					font-size: 11.5px !important;
 					line-height: 1.35 !important;
@@ -2223,9 +2348,11 @@
 					margin: 25px 0;
 					border-radius: 14px;
 				}
+
 				.gd-consultation-cta h2 {
 					font-size: 24px;
 				}
+
 				.gd-consultation-cta p {
 					font-size: 15px;
 					margin-bottom: 20px;
@@ -2238,6 +2365,7 @@
 					padding: 8px 12px;
 					background: #0f172a;
 				}
+
 				.gd-sticky-mobile-cta a {
 					flex: 1;
 					text-align: center;
@@ -2258,85 +2386,102 @@
 					padding: 30px 0 38px;
 					text-align: center;
 				}
+
 				.gd-hero-badge {
 					font-size: 10px;
 					padding: 5px 12px;
 					margin: 0 auto 12px;
 				}
+
 				.gd-hero h1 {
 					font-size: 27px;
 				}
+
 				.gd-hero-sub-vibrant {
 					font-size: 15px;
 					margin: 0 auto 10px;
 				}
+
 				.gd-hero-desc {
 					font-size: 13px;
 					margin: 0 auto 18px;
 				}
+
 				.gd-trust-badges-grid {
 					grid-template-columns: repeat(2, 1fr);
 					gap: 8px;
 					margin: 0 auto 18px;
 				}
+
 				.gd-vibrant-stat-card {
 					padding: 10px 8px;
 				}
+
 				.gd-stat-card-num {
 					font-size: 17px;
 				}
+
 				.gd-stat-card-label {
 					font-size: 10px;
 				}
+
 				.gd-hero-img-wrap {
 					max-width: 100%;
 					width: 100%;
 					margin: 20px auto 0;
 					padding: 0;
 				}
+
 				.gd-chip-top-left {
 					left: 8px !important;
 					top: 8px !important;
 					right: auto !important;
 				}
+
 				.gd-chip-bottom-right {
 					right: 8px !important;
 					bottom: 8px !important;
 					left: auto !important;
 				}
+
 				.gd-float-chip {
 					padding: 6px 10px;
 					border-radius: 12px;
 				}
+
 				.gd-chip-icon {
 					width: 28px;
 					height: 28px;
 					font-size: 13px;
 				}
+
 				.gd-chip-title {
 					font-size: 11.5px;
 				}
+
 				.gd-chip-desc {
 					font-size: 9px;
 				}
+
 				.gd-hero-guarantees span {
 					font-size: 10.5px;
 					padding: 4px 8px;
 				}
+
 				.gd-resource-grid {
 					grid-template-columns: 1fr;
 				}
 			}
 		</style>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link rel="stylesheet" href="css/location-page.css">
-<link rel="stylesheet" href="css/home-custom.css?v=8.0">
-<link rel="stylesheet" href="css/kdm-faq.css">
-<link rel="stylesheet" href="css/kdm-packages.css">
-    <script src="js/kdm-faq.js"></script>
-</asp:Content>
-<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
-<div role="main" class="main gd-page">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+		<link rel="stylesheet" href="css/location-page.css">
+		<link rel="stylesheet" href="css/home-custom.css?v=8.0">
+		<link rel="stylesheet" href="css/kdm-faq.css">
+		<link rel="stylesheet" href="css/kdm-packages.css">
+		<script src="js/kdm-faq.js"></script>
+	</asp:Content>
+	<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
+		<div role="main" class="main gd-page">
 
 			<!-- ===== GAURAV DUBEY VIBRANT HERO SECTION ===== -->
 			<section class="gd-hero">
@@ -2353,33 +2498,40 @@
 							<span class="gd-hero-badge">
 								<span class="gd-live-dot"></span> #1 DIGITAL MARKETING CONSULTANT SINCE 2013
 							</span>
-							<h1>Gaurav <span class="gd-vibrant-name-grad">Dubey</span></h1>
+							<h1>Digital Marketing Consultant in India &ndash; <span class="gd-vibrant-name-grad">Gaurav Dubey</span></h1>
 							<div class="gd-hero-sub-vibrant">
-								Senior Digital Marketing Consultant &amp; <span class="highlight">Growth Architect</span>
+								Senior Digital Marketing Consultant &amp; <span class="highlight">Growth
+									Architect</span>
 							</div>
 							<p class="gd-hero-desc">
-								Empowering high-growth businesses and entrepreneurs with data-driven SEO architectures, multi-million rupee Google &amp; Meta ad funnels, AI-driven automation, and executive digital marketing performance consulting.
+								Empowering high-growth businesses and entrepreneurs with data-driven SEO architectures,
+								multi-million rupee Google &amp; Meta ad funnels, AI-driven automation, and executive
+								digital marketing performance consulting.
 							</p>
 
 							<!-- 4 Vibrant Glassmorphic Stat Cards -->
 							<div class="gd-trust-badges-grid">
 								<div class="gd-vibrant-stat-card">
-									<span class="gd-stat-card-icon" style="color: #fbbf24;"><i class="fa fa-trophy"></i></span>
+									<span class="gd-stat-card-icon" style="color: #fbbf24;"><i
+											class="fa fa-trophy"></i></span>
 									<span class="gd-stat-card-num">13+ Yrs</span>
 									<span class="gd-stat-card-label">Experience</span>
 								</div>
 								<div class="gd-vibrant-stat-card">
-									<span class="gd-stat-card-icon" style="color: #38bdf8;"><i class="fa fa-briefcase"></i></span>
+									<span class="gd-stat-card-icon" style="color: #38bdf8;"><i
+											class="fa fa-briefcase"></i></span>
 									<span class="gd-stat-card-num">900+</span>
 									<span class="gd-stat-card-label">Projects</span>
 								</div>
 								<div class="gd-vibrant-stat-card">
-									<span class="gd-stat-card-icon" style="color: #a78bfa;"><i class="fa fa-graduation-cap"></i></span>
+									<span class="gd-stat-card-icon" style="color: #a78bfa;"><i
+											class="fa fa-graduation-cap"></i></span>
 									<span class="gd-stat-card-num">1,850+</span>
 									<span class="gd-stat-card-label">Mentored</span>
 								</div>
 								<div class="gd-vibrant-stat-card">
-									<span class="gd-stat-card-icon" style="color: #34d399;"><i class="fa fa-globe"></i></span>
+									<span class="gd-stat-card-icon" style="color: #34d399;"><i
+											class="fa fa-globe"></i></span>
 									<span class="gd-stat-card-num">15+</span>
 									<span class="gd-stat-card-label">Countries</span>
 								</div>
@@ -2387,10 +2539,12 @@
 
 							<!-- Vibrant Action Buttons -->
 							<div class="gd-hero-actions">
-								<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="gd-btn-vibrant-primary">
+								<a href="javascript:void(0);" onclick="openGlobalPopupForm()"
+									class="gd-btn-vibrant-primary">
 									<i class="fa fa-calendar-check-o"></i> Book Free Strategy Call
 								</a>
-								<a href="https://api.whatsapp.com/send?phone=919821918208&amp;text=Hi%20Gaurav%20Dubey,%20I%20want%20to%20discuss%20Digital%20Marketing%20Consultation" target="_blank" class="gd-btn-vibrant-whatsapp">
+								<a href="https://api.whatsapp.com/send?phone=919821918208&amp;text=Hi%20Gaurav%20Dubey,%20I%20want%20to%20discuss%20Digital%20Marketing%20Consultation"
+									target="_blank" class="gd-btn-vibrant-whatsapp">
 									<i class="fa fa-whatsapp"></i> Chat on WhatsApp
 								</a>
 							</div>
@@ -2422,7 +2576,8 @@
 
 								<!-- Main Photo Card Frame -->
 								<div class="gd-hero-frame-card">
-									<img src="images/gaurav dubey digital marketing.webp" alt="Gaurav Dubey Digital Marketing Consultant" loading="eager">
+									<img src="images/gaurav dubey digital marketing.webp"
+										alt="Gaurav Dubey Digital Marketing Consultant" loading="eager">
 								</div>
 
 								<!-- Floating Chip 2: Bottom Right Scaling -->
@@ -2482,46 +2637,95 @@
 							<div class="gd-about-badge" style="margin-bottom: 12px; display: inline-flex;">
 								<i class="fa fa-award"></i> LEADING DIGITAL MARKETING ADVISOR
 							</div>
-							<h2 style="font-size: 32px; font-weight: 800; color: #0f172a; margin: 0 0 16px 0; line-height: 1.25; letter-spacing: -0.5px;">
+							<h2
+								style="font-size: 32px; font-weight: 800; color: #0f172a; margin: 0 0 16px 0; line-height: 1.25; letter-spacing: -0.5px;">
 								Best Digital Marketing Consultant in Delhi, India
 							</h2>
-							<div style="width: 70px; height: 4px; background: linear-gradient(90deg, #0088cc, #38bdf8); margin: 0 auto 24px auto; border-radius: 2px;"></div>
+							<div
+								style="width: 70px; height: 4px; background: linear-gradient(90deg, #0088cc, #38bdf8); margin: 0 auto 24px auto; border-radius: 2px;">
+							</div>
 						</div>
 
-						<div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px 36px 30px 36px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
+						<div
+							style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px 36px 30px 36px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
 							<p style="font-size: 15.5px; line-height: 1.75; color: #334155; margin-bottom: 16px;">
-								In today’s hyper-competitive digital economy, businesses cannot afford generic, trial-and-error marketing tactics. <strong>Gaurav Dubey</strong> stands recognized as the <strong>Best Digital Marketing Consultant in Delhi, India</strong>, bringing over 13+ years of battle-tested expertise in search engine optimization (SEO), performance advertising (Google Ads &amp; Meta Ads), high-converting funnel architecture, and full-stack growth consulting. Since pioneering his digital advisory practice in 2013, Gaurav has spearheaded digital acceleration for over <strong>900+ brands</strong> across 15+ countries, steering multi-million-rupee advertising budgets and scaling client revenues exponentially.
+								In today’s hyper-competitive digital economy, businesses cannot afford generic,
+								trial-and-error marketing tactics. <strong>Gaurav Dubey</strong> stands recognized as
+								the <strong>Best Digital Marketing Consultant in Delhi, India</strong>, bringing over
+								13+ years of battle-tested expertise in search engine optimization (SEO), performance
+								advertising (Google Ads &amp; Meta Ads), high-converting funnel architecture, and
+								full-stack growth consulting. Since pioneering his digital advisory practice in 2013,
+								Gaurav has spearheaded digital acceleration for over <strong>900+ brands</strong> across
+								15+ countries, steering multi-million-rupee advertising budgets and scaling client
+								revenues exponentially.
 							</p>
 
 							<p style="font-size: 15.5px; line-height: 1.75; color: #334155; margin-bottom: 16px;">
-								As the visionary Founder of <strong>King of Digital Marketing</strong> and Director at <strong>UIDMT</strong> &amp; <strong>Devweboic</strong>, Gaurav blends advanced algorithmic intelligence with deep consumer psychology. Unlike traditional agencies that focus on vanity metrics like impressions and clicks, his consulting framework is strictly rooted in direct revenue drivers: decreasing Cost Per Acquisition (CPA), multiplying Return on Ad Spend (ROAS), establishing untouchable #1 organic Google rankings, and architecting seamless conversion rate optimization (CRO) funnels that systematically transform cold visitors into loyal, high-paying clients.
+								As the visionary Founder of <strong>King of Digital Marketing</strong> and Director at
+								<strong>UIDMT</strong> &amp; <strong>Devweboic</strong>, Gaurav blends advanced
+								algorithmic intelligence with deep consumer psychology. Unlike traditional agencies that
+								focus on vanity metrics like impressions and clicks, his consulting framework is
+								strictly rooted in direct revenue drivers: decreasing Cost Per Acquisition (CPA),
+								multiplying Return on Ad Spend (ROAS), establishing untouchable #1 organic Google
+								rankings, and architecting seamless conversion rate optimization (CRO) funnels that
+								systematically transform cold visitors into loyal, high-paying clients.
 							</p>
 
 							<p style="font-size: 15.5px; line-height: 1.75; color: #334155; margin-bottom: 16px;">
-								Gaurav’s strategic consulting repertoire spans Enterprise SEO, Performance Max &amp; Shopping Ads, Meta Retargeting, E-commerce Growth Engineering, Online Reputation Management (ORM), and cutting-edge AI-driven marketing automation. Having personally trained and mentored more than <strong>1,850+ marketing professionals, entrepreneurs, and corporate executives</strong>, he delivers customized, high-impact growth roadmaps specifically engineered to dominate competitive landscapes across healthcare, real estate, B2B SaaS, education, e-commerce, hospitality, and luxury retail sectors.
+								Gaurav’s strategic consulting repertoire spans Enterprise SEO, Performance Max &amp;
+								Shopping Ads, Meta Retargeting, E-commerce Growth Engineering, Online Reputation
+								Management (ORM), and cutting-edge AI-driven marketing automation. Having personally
+								trained and mentored more than <strong>1,850+ marketing professionals, entrepreneurs,
+									and corporate executives</strong>, he delivers customized, high-impact growth
+								roadmaps specifically engineered to dominate competitive landscapes across healthcare,
+								real estate, B2B SaaS, education, e-commerce, hospitality, and luxury retail sectors.
 							</p>
 
 							<p style="font-size: 15.5px; line-height: 1.75; color: #334155; margin-bottom: 24px;">
-								Whether you are an established enterprise seeking to reclaim search dominance, or an ambitious startup looking for rapid, capital-efficient customer acquisition, partnering with Gaurav Dubey provides direct access to 13+ years of strategic mastery, institutional-grade analytics, and relentless execution excellence.
+								Whether you are an established enterprise seeking to reclaim search dominance, or an
+								ambitious startup looking for rapid, capital-efficient customer acquisition, partnering
+								with Gaurav Dubey provides direct access to 13+ years of strategic mastery,
+								institutional-grade analytics, and relentless execution excellence.
 							</p>
 
 							<!-- Key Feature Highlights -->
-							<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; padding-top: 18px; border-top: 1px solid #e2e8f0;">
-								<div style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
-									<div style="width: 34px; height: 34px; border-radius: 8px; background: rgba(0, 136, 204, 0.1); color: #0088cc; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;"><i class="fa fa-calendar-check"></i></div>
-									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">13+ Years</strong><span style="font-size: 11.5px; color: #64748b;">Industry Experience</span></div>
+							<div
+								style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; padding-top: 18px; border-top: 1px solid #e2e8f0;">
+								<div
+									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
+									<div
+										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(0, 136, 204, 0.1); color: #0088cc; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+										<i class="fa fa-calendar-check"></i></div>
+									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">13+
+											Years</strong><span style="font-size: 11.5px; color: #64748b;">Industry
+											Experience</span></div>
 								</div>
-								<div style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
-									<div style="width: 34px; height: 34px; border-radius: 8px; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;"><i class="fa fa-chart-line"></i></div>
-									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">900+ Projects</strong><span style="font-size: 11.5px; color: #64748b;">Successfully Scaled</span></div>
+								<div
+									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
+									<div
+										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+										<i class="fa fa-chart-line"></i></div>
+									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">900+
+											Projects</strong><span
+											style="font-size: 11.5px; color: #64748b;">Successfully Scaled</span></div>
 								</div>
-								<div style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
-									<div style="width: 34px; height: 34px; border-radius: 8px; background: rgba(245, 158, 11, 0.1); color: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;"><i class="fa fa-globe"></i></div>
-									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">15+ Countries</strong><span style="font-size: 11.5px; color: #64748b;">Global Client Footprint</span></div>
+								<div
+									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
+									<div
+										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(245, 158, 11, 0.1); color: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+										<i class="fa fa-globe"></i></div>
+									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">15+
+											Countries</strong><span style="font-size: 11.5px; color: #64748b;">Global
+											Client Footprint</span></div>
 								</div>
-								<div style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
-									<div style="width: 34px; height: 34px; border-radius: 8px; background: rgba(139, 92, 246, 0.1); color: #8b5cf6; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;"><i class="fa fa-graduation-cap"></i></div>
-									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">1,850+ Mentored</strong><span style="font-size: 11.5px; color: #64748b;">Students &amp; Leaders</span></div>
+								<div
+									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
+									<div
+										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(139, 92, 246, 0.1); color: #8b5cf6; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
+										<i class="fa fa-graduation-cap"></i></div>
+									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">1,850+
+											Mentored</strong><span style="font-size: 11.5px; color: #64748b;">Students
+											&amp; Leaders</span></div>
 								</div>
 							</div>
 						</div>
@@ -2588,20 +2792,40 @@
 									Gaurav Dubey &mdash; Digital Marketing Trainer &amp; Consultant
 								</div>
 								<div class="gd-about-social" style="margin-top: 20px;">
-									<a href="https://www.facebook.com/gauravdubey.in" target="_blank" class="gd-social-icon gd-social-fb" title="Facebook">
-										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+									<a href="https://www.facebook.com/gauravdubey.in" target="_blank"
+										class="gd-social-icon gd-social-fb" title="Facebook">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+											<path
+												d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+										</svg>
 									</a>
-									<a href="https://www.linkedin.com/in/iam-gaurav-dubey/" target="_blank" class="gd-social-icon gd-social-li" title="LinkedIn">
-										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+									<a href="https://www.linkedin.com/in/iam-gaurav-dubey/" target="_blank"
+										class="gd-social-icon gd-social-li" title="LinkedIn">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+											<path
+												d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+										</svg>
 									</a>
-									<a href="https://x.com/iamgauravdubey" target="_blank" class="gd-social-icon gd-social-tw" title="Twitter / X">
-										<svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+									<a href="https://x.com/iamgauravdubey" target="_blank"
+										class="gd-social-icon gd-social-tw" title="Twitter / X">
+										<svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+											<path
+												d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+										</svg>
 									</a>
-									<a href="https://www.instagram.com/gauravdubey.in/" target="_blank" class="gd-social-icon gd-social-ig" title="Instagram">
-										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+									<a href="https://www.instagram.com/gauravdubey.in/" target="_blank"
+										class="gd-social-icon gd-social-ig" title="Instagram">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+											<path
+												d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+										</svg>
 									</a>
-									<a href="https://www.youtube.com/@thegauravdubey" target="_blank" class="gd-social-icon gd-social-yt" title="YouTube">
-										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+									<a href="https://www.youtube.com/@thegauravdubey" target="_blank"
+										class="gd-social-icon gd-social-yt" title="YouTube">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+											<path
+												d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+										</svg>
 									</a>
 								</div>
 							</div>
@@ -2613,10 +2837,14 @@
 								<i class="fa fa-history"></i> CAREER TIMELINE &amp; EVOLUTION
 							</span>
 							<h2 class="gd-about-dark-title">
-								How Gaurav Dubey Started in <span class="gd-vibrant-name-grad">2013 as a Solo Freelancer</span> &amp; Scaled Into an International Growth Partner Today
+								How Gaurav Dubey Started in <span class="gd-vibrant-name-grad">2013 as a Solo
+									Freelancer</span> &amp; Scaled Into an International Growth Partner Today
 							</h2>
 							<p class="gd-about-dark-desc">
-								From mastering search engine algorithms and ranking Delhi NCR businesses back in 2013 to establishing King of Digital Marketing, building software firm Devweboic, founding UIDMT academy, and delivering high-ROI growth to 900+ brands across 15+ countries today — explore Gaurav Dubey's complete milestone journey below.
+								From mastering search engine algorithms and ranking Delhi NCR businesses back in 2013 to
+								establishing King of Digital Marketing, building software firm Devweboic, founding UIDMT
+								academy, and delivering high-ROI growth to 900+ brands across 15+ countries today —
+								explore Gaurav Dubey's complete milestone journey below.
 							</p>
 
 							<!-- Dark Interactive Timeline -->
@@ -2624,36 +2852,45 @@
 								<div class="gd-timeline-item">
 									<div class="gd-timeline-card">
 										<span class="gd-timeline-year">2013 &bull; THE BEGINNING</span>
-										<div class="gd-timeline-title">Started Freelancing Along with Digital Marketing Executive Job</div>
-										<p class="gd-timeline-desc">Worked 1.5 years as Digital Marketing Executive to Manager while scaling freelance client campaigns.</p>
+										<div class="gd-timeline-title">Started Freelancing Along with Digital Marketing
+											Executive Job</div>
+										<p class="gd-timeline-desc">Worked 1.5 years as Digital Marketing Executive to
+											Manager while scaling freelance client campaigns.</p>
 									</div>
 								</div>
 								<div class="gd-timeline-item">
 									<div class="gd-timeline-card">
 										<span class="gd-timeline-year">2014 &bull; AGENCY FOUNDATION</span>
 										<div class="gd-timeline-title">Founded King of Digital Marketing</div>
-										<p class="gd-timeline-desc">Established King of Digital Marketing as a full-service performance agency, building an in-house team of SEO analysts and performance marketers.</p>
+										<p class="gd-timeline-desc">Established King of Digital Marketing as a
+											full-service performance agency, building an in-house team of SEO analysts
+											and performance marketers.</p>
 									</div>
 								</div>
 								<div class="gd-timeline-item">
 									<div class="gd-timeline-card">
 										<span class="gd-timeline-year">2018 &bull; TECH EXPANSION</span>
 										<div class="gd-timeline-title">Founded Devweboic Tech. (OPC) Pvt. Ltd.</div>
-										<p class="gd-timeline-desc">Registered company and started web development and app development agency separately.</p>
+										<p class="gd-timeline-desc">Registered company and started web development and
+											app development agency separately.</p>
 									</div>
 								</div>
 								<div class="gd-timeline-item">
 									<div class="gd-timeline-card">
 										<span class="gd-timeline-year">2024 &bull; ACADEMY &amp; MENTORSHIP</span>
 										<div class="gd-timeline-title">Built UIDMT Institute</div>
-										<p class="gd-timeline-desc">Created the UpNext Institute of Digital Marketing and Technology (UIDMT) to train 1,850+ entrepreneurs, marketing managers, and students.</p>
+										<p class="gd-timeline-desc">Created the UpNext Institute of Digital Marketing
+											and Technology (UIDMT) to train 1,850+ entrepreneurs, marketing managers,
+											and students.</p>
 									</div>
 								</div>
 								<div class="gd-timeline-item">
 									<div class="gd-timeline-card">
 										<span class="gd-timeline-year">2026 &bull; GLOBAL CONSULTING</span>
 										<div class="gd-timeline-title">Scaling 900+ Brands Across 15+ Countries</div>
-										<p class="gd-timeline-desc">Advising businesses globally across USA, UK, UAE, Australia, Singapore, and Europe with high-conversion funnels and AI-powered growth marketing.</p>
+										<p class="gd-timeline-desc">Advising businesses globally across USA, UK, UAE,
+											Australia, Singapore, and Europe with high-conversion funnels and AI-powered
+											growth marketing.</p>
 									</div>
 								</div>
 							</div>
@@ -2666,9 +2903,11 @@
 			<section style="padding: 60px 0; background: #f8fafc;">
 				<div class="container">
 					<div class="gd-title-center">
-						<span class="gd-about-badge" style="margin-bottom: 12px; display: inline-flex;"><i class="fa fa-cogs"></i> CONSULTING EXPERTISE &amp; SERVICES</span>
+						<span class="gd-about-badge" style="margin-bottom: 12px; display: inline-flex;"><i
+								class="fa fa-cogs"></i> CONSULTING EXPERTISE &amp; SERVICES</span>
 						<h2>Specialized Digital Marketing &amp; <strong>Growth Solutions</strong></h2>
-						<p>12 High-Impact Performance &amp; Marketing Capabilities Engineered by Gaurav Dubey to Scale Revenue, Organic Rankings &amp; Conversions</p>
+						<p>12 High-Impact Performance &amp; Marketing Capabilities Engineered by Gaurav Dubey to Scale
+							Revenue, Organic Rankings &amp; Conversions</p>
 					</div>
 
 					<div class="gd-services-grid">
@@ -2802,8 +3041,10 @@
 						<div class="kdm-credentials-badge">
 							<i class="fa fa-certificate fa-solid fa-award"></i> PROVEN MILESTONES &amp; RECORD
 						</div>
-						<h2 class="kdm-credentials-title">CONSULTING <span class="kdm-blue-gradient">CREDENTIALS</span></h2>
-						<p class="kdm-credentials-subtitle">These Numbers Speak A Lot About Gaurav Dubey's 13+ Years of Experience</p>
+						<h2 class="kdm-credentials-title">CONSULTING <span class="kdm-blue-gradient">CREDENTIALS</span>
+						</h2>
+						<p class="kdm-credentials-subtitle">These Numbers Speak A Lot About Gaurav Dubey's 13+ Years of
+							Experience</p>
 					</div>
 
 					<div class="kdm-credentials-5grid counters dark counters-row">
@@ -2884,9 +3125,12 @@
 			<section class="industry-slider-section">
 				<div class="container">
 					<div class="gd-title-center" style="margin-bottom: 25px;">
-						<span class="gd-about-badge" style="margin-bottom: 12px; display: inline-flex;"><i class="fa fa-industry"></i> INDUSTRY VERTICALS</span>
-						<h2 style="color: #ffffff;">Most Popular Industries <strong>We Have Scaled Since 2013</strong></h2>
-						<p style="color: #94a3b8;">Custom performance architectures crafted for 150+ specialized sectors</p>
+						<span class="gd-about-badge" style="margin-bottom: 12px; display: inline-flex;"><i
+								class="fa fa-industry"></i> INDUSTRY VERTICALS</span>
+						<h2 style="color: #ffffff;">Most Popular Industries <strong>We Have Scaled Since 2013</strong>
+						</h2>
+						<p style="color: #94a3b8;">Custom performance architectures crafted for 150+ specialized sectors
+						</p>
 					</div>
 
 					<div class="industry-slider">
@@ -2894,15 +3138,18 @@
 							<!-- Industry 1: Astrology -->
 							<div class="industry-card">
 								<div class="industry-overlay">
-									<div class="kdm-ind-icon-hub" style="background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.3);">
-										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<div class="kdm-ind-icon-hub"
+										style="background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.3);">
+										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fbbf24"
+											stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 											<path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M4.93 19.07l14.14-14.14" />
 											<circle cx="12" cy="12" r="4" fill="#fbbf24" fill-opacity="0.2" />
 										</svg>
 									</div>
 									<div class="text-box">
 										<h3>Astrology &amp; Tarot</h3>
-										<p>Handled 60+ astrology projects for lead generation, consultation calls, and app growth.</p>
+										<p>Handled 60+ astrology projects for lead generation, consultation calls, and
+											app growth.</p>
 									</div>
 								</div>
 							</div>
@@ -2910,15 +3157,18 @@
 							<!-- Industry 2: Hair Transplant & Clinics -->
 							<div class="industry-card">
 								<div class="industry-overlay">
-									<div class="kdm-ind-icon-hub" style="background: rgba(236, 72, 153, 0.12); border-color: rgba(236, 72, 153, 0.3);">
-										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<div class="kdm-ind-icon-hub"
+										style="background: rgba(236, 72, 153, 0.12); border-color: rgba(236, 72, 153, 0.3);">
+										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ec4899"
+											stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 											<path d="M12 2v10M12 12l-4-4M12 12l4-4M6 18c0-3.3 2.7-6 6-6s6 2.7 6 6" />
 											<circle cx="12" cy="20" r="2" fill="#ec4899" />
 										</svg>
 									</div>
 									<div class="text-box">
 										<h3>Hair Transplant &amp; Clinics</h3>
-										<p>Delivered 50+ medical lead generation, SEO, and Google Ads campaigns for patient bookings.</p>
+										<p>Delivered 50+ medical lead generation, SEO, and Google Ads campaigns for
+											patient bookings.</p>
 									</div>
 								</div>
 							</div>
@@ -2926,15 +3176,18 @@
 							<!-- Industry 3: Study Abroad -->
 							<div class="industry-card">
 								<div class="industry-overlay">
-									<div class="kdm-ind-icon-hub" style="background: rgba(129, 140, 248, 0.12); border-color: rgba(129, 140, 248, 0.3);">
-										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<div class="kdm-ind-icon-hub"
+										style="background: rgba(129, 140, 248, 0.12); border-color: rgba(129, 140, 248, 0.3);">
+										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#818cf8"
+											stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 											<path d="M22 10v6M2 10l10-5 10 5-10 5z" />
 											<path d="M6 12v5c0 2 6 3 6 3s6-1 6-3v-5" />
 										</svg>
 									</div>
 									<div class="text-box">
 										<h3>Study Abroad &amp; Immigration</h3>
-										<p>Trusted by 35+ immigration consultants for student inquiries and international visibility.</p>
+										<p>Trusted by 35+ immigration consultants for student inquiries and
+											international visibility.</p>
 									</div>
 								</div>
 							</div>
@@ -2942,15 +3195,18 @@
 							<!-- Industry 4: Real Estate -->
 							<div class="industry-card">
 								<div class="industry-overlay">
-									<div class="kdm-ind-icon-hub" style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3);">
-										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<div class="kdm-ind-icon-hub"
+										style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3);">
+										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#10b981"
+											stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 											<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
 											<polyline points="9 22 9 12 15 12 15 22"></polyline>
 										</svg>
 									</div>
 									<div class="text-box">
 										<h3>Real Estate &amp; Builders</h3>
-										<p>Generated verified site visits and qualified high-ticket buyer inquiries for premium developers.</p>
+										<p>Generated verified site visits and qualified high-ticket buyer inquiries for
+											premium developers.</p>
 									</div>
 								</div>
 							</div>
@@ -2958,16 +3214,20 @@
 							<!-- Industry 5: eCommerce & D2C -->
 							<div class="industry-card">
 								<div class="industry-overlay">
-									<div class="kdm-ind-icon-hub" style="background: rgba(14, 165, 233, 0.12); border-color: rgba(14, 165, 233, 0.3);">
-										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<div class="kdm-ind-icon-hub"
+										style="background: rgba(14, 165, 233, 0.12); border-color: rgba(14, 165, 233, 0.3);">
+										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9"
+											stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 											<circle cx="9" cy="21" r="1"></circle>
 											<circle cx="20" cy="21" r="1"></circle>
-											<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+											<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6">
+											</path>
 										</svg>
 									</div>
 									<div class="text-box">
 										<h3>eCommerce &amp; D2C Brands</h3>
-										<p>Scaled Shopify, WooCommerce &amp; Amazon stores with profitable ROAS and high-converting funnels.</p>
+										<p>Scaled Shopify, WooCommerce &amp; Amazon stores with profitable ROAS and
+											high-converting funnels.</p>
 									</div>
 								</div>
 							</div>
@@ -2975,22 +3235,27 @@
 							<!-- Industry 6: Education & Coaching -->
 							<div class="industry-card">
 								<div class="industry-overlay">
-									<div class="kdm-ind-icon-hub" style="background: rgba(245, 158, 11, 0.12); border-color: rgba(245, 158, 11, 0.3);">
-										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<div class="kdm-ind-icon-hub"
+										style="background: rgba(245, 158, 11, 0.12); border-color: rgba(245, 158, 11, 0.3);">
+										<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#f59e0b"
+											stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 											<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-											<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+											<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z">
+											</path>
 										</svg>
 									</div>
 									<div class="text-box">
 										<h3>Coaching &amp; EdTech</h3>
-										<p>Proven track record driving massive student admissions and counseling leads for top institutes.</p>
+										<p>Proven track record driving massive student admissions and counseling leads
+											for top institutes.</p>
 									</div>
 								</div>
 							</div>
 						</div>
 					</div>
 					<div style="text-align: center; margin-top: 30px;">
-						<a href="industries-we-serve.aspx" class="gd-btn-glow" style="background: linear-gradient(135deg, #0284c7, #2563eb); font-size: 14px; padding: 12px 28px;">
+						<a href="industries-we-serve.aspx" class="gd-btn-glow"
+							style="background: linear-gradient(135deg, #0284c7, #2563eb); font-size: 14px; padding: 12px 28px;">
 							Explore All 150+ Industries <i class="fa fa-arrow-right"></i>
 						</a>
 					</div>
@@ -3092,8 +3357,10 @@
 				<div class="container">
 					<div class="kdm-testimonial-header">
 						<span class="kdm-testimonial-badge"><i class="fa fa-star"></i> CLIENT TESTIMONIALS</span>
-						<h2 class="kdm-testimonial-title">What Global Founders &amp; Leaders <strong>Say About Gaurav Dubey</strong></h2>
-						<p class="kdm-testimonial-subtitle">Verified feedback from business owners and founders across India, USA, Dubai, UK, and Europe who scaled their businesses with Gaurav Dubey.</p>
+						<h2 class="kdm-testimonial-title">What Global Founders &amp; Leaders <strong>Say About Gaurav
+								Dubey</strong></h2>
+						<p class="kdm-testimonial-subtitle">Verified feedback from business owners and founders across
+							India, USA, Dubai, UK, and Europe who scaled their businesses with Gaurav Dubey.</p>
 					</div>
 
 					<div class="kdm-testimonial-wrapper">
@@ -3103,14 +3370,18 @@
 							<div class="kdm-testimonial-card active">
 								<div class="kdm-testimonial-quote-icon">
 									<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
-										<path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+										<path
+											d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
 									</svg>
 								</div>
 								<div class="kdm-testimonial-stars">
-									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+										class="fa fa-star"></i><i class="fa fa-star"></i>
 								</div>
 								<p class="kdm-testimonial-quote">
-									"Gaurav Dubey is an outstanding digital marketing consultant. He took over our SEO and performance campaigns and delivered exponential growth. His deep expertise in organic search and lead generation funnels is unmatched."
+									"Gaurav Dubey is an outstanding digital marketing consultant. He took over our SEO
+									and performance campaigns and delivered exponential growth. His deep expertise in
+									organic search and lead generation funnels is unmatched."
 								</p>
 								<div class="kdm-testimonial-author-box">
 									<div class="kdm-testimonial-avatar grad-1">AJ</div>
@@ -3125,14 +3396,18 @@
 							<div class="kdm-testimonial-card">
 								<div class="kdm-testimonial-quote-icon">
 									<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
-										<path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+										<path
+											d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
 									</svg>
 								</div>
 								<div class="kdm-testimonial-stars">
-									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+										class="fa fa-star"></i><i class="fa fa-star"></i>
 								</div>
 								<p class="kdm-testimonial-quote">
-									"Working with Gaurav Dubey has been one of our best decisions. He helped us dominate Google search rankings for competitive study abroad queries in Dubai. Communication, reporting, and ROI have been world-class."
+									"Working with Gaurav Dubey has been one of our best decisions. He helped us dominate
+									Google search rankings for competitive study abroad queries in Dubai. Communication,
+									reporting, and ROI have been world-class."
 								</p>
 								<div class="kdm-testimonial-author-box">
 									<div class="kdm-testimonial-avatar grad-2">R</div>
@@ -3147,14 +3422,18 @@
 							<div class="kdm-testimonial-card">
 								<div class="kdm-testimonial-quote-icon">
 									<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
-										<path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+										<path
+											d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
 									</svg>
 								</div>
 								<div class="kdm-testimonial-stars">
-									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+										class="fa fa-star"></i><i class="fa fa-star"></i>
 								</div>
 								<p class="kdm-testimonial-quote">
-									"This is a result-oriented SEO consultant. I met Mr. Gaurav personally and handed over our enterprise software website. His team performed amazingly, and our main keywords rank between positions 1 to 5 on Google."
+									"This is a result-oriented SEO consultant. I met Mr. Gaurav personally and handed
+									over our enterprise software website. His team performed amazingly, and our main
+									keywords rank between positions 1 to 5 on Google."
 								</p>
 								<div class="kdm-testimonial-author-box">
 									<div class="kdm-testimonial-avatar grad-3">D</div>
@@ -3169,14 +3448,18 @@
 							<div class="kdm-testimonial-card">
 								<div class="kdm-testimonial-quote-icon">
 									<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
-										<path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+										<path
+											d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
 									</svg>
 								</div>
 								<div class="kdm-testimonial-stars">
-									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+										class="fa fa-star"></i><i class="fa fa-star"></i>
 								</div>
 								<p class="kdm-testimonial-quote">
-									"Gaurav Dubey and his agency delivered exceptional performance on our US marketing campaigns. Within months, we saw a massive increase in qualified traffic, inquiries, and conversions. They deliver exactly what they promise."
+									"Gaurav Dubey and his agency delivered exceptional performance on our US marketing
+									campaigns. Within months, we saw a massive increase in qualified traffic, inquiries,
+									and conversions. They deliver exactly what they promise."
 								</p>
 								<div class="kdm-testimonial-author-box">
 									<div class="kdm-testimonial-avatar grad-5">D</div>
@@ -3191,14 +3474,18 @@
 							<div class="kdm-testimonial-card">
 								<div class="kdm-testimonial-quote-icon">
 									<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" opacity="0.3">
-										<path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+										<path
+											d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
 									</svg>
 								</div>
 								<div class="kdm-testimonial-stars">
-									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+									<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+										class="fa fa-star"></i><i class="fa fa-star"></i>
 								</div>
 								<p class="kdm-testimonial-quote">
-									"After consulting with Gaurav Dubey, we noticed immediate improvement in patient inquiries and Google Maps ranking. Gaurav personally oversaw every aspect of our medical clinic's digital marketing."
+									"After consulting with Gaurav Dubey, we noticed immediate improvement in patient
+									inquiries and Google Maps ranking. Gaurav personally oversaw every aspect of our
+									medical clinic's digital marketing."
 								</p>
 								<div class="kdm-testimonial-author-box">
 									<div class="kdm-testimonial-avatar grad-6">DS</div>
@@ -3237,7 +3524,8 @@
 								updates, Google Ads case studies, digital marketing strategies, and career guidance.
 							</p>
 							<a href="https://www.youtube.com/@thegauravdubey" target="_blank"
-								class="gd-btn-glow gd-youtube-btn"><i class="fa fa-youtube-play"></i> Subscribe on YouTube</a>
+								class="gd-btn-glow gd-youtube-btn"><i class="fa fa-youtube-play"></i> Subscribe on
+								YouTube</a>
 						</div>
 
 						<div class="col-md-6 col-sm-12 col-xs-12 gd-youtube-video-col">
@@ -3314,172 +3602,265 @@
 					<div class="row" style="display: flex; flex-wrap: wrap;">
 						<!-- Left: FAQ Accordion (15 Items) -->
 						<div class="col-md-6 col-lg-6" style="margin-bottom: 30px;">
-							<h2 class="kdm-faq-title" style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 6px;">Frequently Asked <strong>Questions (FAQs)</strong></h2>
-							<p class="kdm-faq-subtitle" style="font-size: 13.5px; color: #64748b; margin-bottom: 18px;">Got questions about digital marketing consulting with Gaurav Dubey? Here are answers to the 15 most common questions regarding services, audits, ad budgets, and consulting models.</p>
+							<h2 class="kdm-faq-title"
+								style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 6px;">
+								Frequently Asked <strong>Questions (FAQs)</strong></h2>
+							<p class="kdm-faq-subtitle" style="font-size: 13.5px; color: #64748b; margin-bottom: 18px;">
+								Got questions about digital marketing consulting with Gaurav Dubey? Here are answers to
+								the 15 most common questions regarding services, audits, ad budgets, and consulting
+								models.</p>
 
 							<div class="kdm-faq-accordion">
 								<!-- FAQ 1 -->
 								<div class="kdm-faq-item active">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.1. Who is Gaurav Dubey and what is his experience in digital marketing?</span>
+										<span class="kdm-faq-question">Q.1. Who is Gaurav Dubey and what is his
+											experience in digital marketing?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav Dubey is one of India's leading Digital Marketing Consultants, Performance Marketers, and Corporate Trainers with over 13+ years of hands-on agency experience since 2013. Having architected growth strategies for 900+ businesses across 15+ countries and managed tens of crores in profitable advertising spend, he serves as the Founder of King of Digital Marketing and Director at UIDMT &amp; Devweboic.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav Dubey is
+											one of India's leading Digital Marketing Consultants, Performance Marketers,
+											and Corporate Trainers with over 13+ years of hands-on agency experience
+											since 2013. Having architected growth strategies for 900+ businesses across
+											15+ countries and managed tens of crores in profitable advertising spend, he
+											serves as the Founder of King of Digital Marketing and Director at UIDMT
+											&amp; Devweboic.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 2 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.2. What digital marketing consulting services does Gaurav Dubey provide in Delhi, India?</span>
+										<span class="kdm-faq-question">Q.2. What digital marketing consulting services
+											does Gaurav Dubey provide in Delhi, India?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav Dubey provides end-to-end strategic consulting across Enterprise SEO &amp; AI Search Optimization, Google Ads (PPC, Performance Max, Search &amp; Shopping), Meta Ads (Facebook &amp; Instagram), Full-Funnel Lead Generation, Conversion Rate Optimization (CRO), E-commerce Revenue Scaling, Online Reputation Management (ORM), High-Converting Landing Page Architecture, and Executive Corporate Training.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav Dubey
+											provides end-to-end strategic consulting across Enterprise SEO &amp; AI
+											Search Optimization, Google Ads (PPC, Performance Max, Search &amp;
+											Shopping), Meta Ads (Facebook &amp; Instagram), Full-Funnel Lead Generation,
+											Conversion Rate Optimization (CRO), E-commerce Revenue Scaling, Online
+											Reputation Management (ORM), High-Converting Landing Page Architecture, and
+											Executive Corporate Training.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 3 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.3. Why hire a Digital Marketing Consultant instead of a traditional digital marketing agency?</span>
+										<span class="kdm-faq-question">Q.3. Why hire a Digital Marketing Consultant
+											instead of a traditional digital marketing agency?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> A dedicated consultant like Gaurav Dubey offers senior-level strategic oversight, customized roadmaps tailored directly to your unit economics, and 1-on-1 accountability without intermediate account managers or cookie-cutter templates. You gain direct access to 13+ years of battle-tested algorithmic mastery, eliminating wasted ad spend and accelerating measurable ROI.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> A dedicated
+											consultant like Gaurav Dubey offers senior-level strategic oversight,
+											customized roadmaps tailored directly to your unit economics, and 1-on-1
+											accountability without intermediate account managers or cookie-cutter
+											templates. You gain direct access to 13+ years of battle-tested algorithmic
+											mastery, eliminating wasted ad spend and accelerating measurable ROI.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 4 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.4. How does Gaurav Dubey approach a new client project or campaign?</span>
+										<span class="kdm-faq-question">Q.4. How does Gaurav Dubey approach a new client
+											project or campaign?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Every engagement begins with a comprehensive 360-degree Digital Health Audit covering technical SEO, competitor benchmarks, past ad data, user friction points, and conversion tracking. Based on the audit insights, Gaurav formulates a custom 30-60-90 day ROI growth blueprint with clear KPIs, tracking architectures, creative positioning, and phased scaling milestones.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Every
+											engagement begins with a comprehensive 360-degree Digital Health Audit
+											covering technical SEO, competitor benchmarks, past ad data, user friction
+											points, and conversion tracking. Based on the audit insights, Gaurav
+											formulates a custom 30-60-90 day ROI growth blueprint with clear KPIs,
+											tracking architectures, creative positioning, and phased scaling milestones.
+										</p>
 									</div>
 								</div>
 
 								<!-- FAQ 5 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.5. What industries and business niches has Gaurav Dubey consulted for?</span>
+										<span class="kdm-faq-question">Q.5. What industries and business niches has
+											Gaurav Dubey consulted for?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav Dubey has successfully scaled brands across 150+ diverse industries including Healthcare &amp; Clinics, Real Estate Developers, E-commerce &amp; D2C Brands, B2B SaaS, Education &amp; EdTech, Legal &amp; Financial Services, Hospitality &amp; Tourism, Manufacturing, Astrological Consulting, FMCG, and Luxury Retail across India, UAE, USA, UK, Canada, and Australia.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav Dubey
+											has successfully scaled brands across 150+ diverse industries including
+											Healthcare &amp; Clinics, Real Estate Developers, E-commerce &amp; D2C
+											Brands, B2B SaaS, Education &amp; EdTech, Legal &amp; Financial Services,
+											Hospitality &amp; Tourism, Manufacturing, Astrological Consulting, FMCG, and
+											Luxury Retail across India, UAE, USA, UK, Canada, and Australia.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 6 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.6. How quickly can I expect measurable results from Gaurav Dubey's consulting?</span>
+										<span class="kdm-faq-question">Q.6. How quickly can I expect measurable results
+											from Gaurav Dubey's consulting?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Paid advertising campaigns (Google Ads &amp; Meta Ads) typically yield qualified inbound leads and immediate sales traction within the first 7 to 14 days following tracking setup and campaign launch. For organic SEO and content authority strategies, sustainable rankings and exponential organic traffic growth generally establish between 60 to 90 days.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Paid
+											advertising campaigns (Google Ads &amp; Meta Ads) typically yield qualified
+											inbound leads and immediate sales traction within the first 7 to 14 days
+											following tracking setup and campaign launch. For organic SEO and content
+											authority strategies, sustainable rankings and exponential organic traffic
+											growth generally establish between 60 to 90 days.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 7 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.7. How can I book a 1-on-1 strategy consultation call with Gaurav Dubey?</span>
+										<span class="kdm-faq-question">Q.7. How can I book a 1-on-1 strategy
+											consultation call with Gaurav Dubey?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> You can book a consultation by clicking the "Book Free Strategy Call" button on this page, submitting the consultation form, sending a WhatsApp message to +91 9821918208, or calling directly at +91 9555696058. Initial audit discussions are arranged within 24 business hours.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> You can book a
+											consultation by clicking the "Book Free Strategy Call" button on this page,
+											submitting the consultation form, sending a WhatsApp message to +91
+											9821918208, or calling directly at +91 9555696058. Initial audit discussions
+											are arranged within 24 business hours.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 8 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.8. Does Gaurav Dubey work with startups, SMEs, and enterprise brands?</span>
+										<span class="kdm-faq-question">Q.8. Does Gaurav Dubey work with startups, SMEs,
+											and enterprise brands?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes, Gaurav works across the entire business lifecycle. For funded startups and growing SMEs, he crafts agile, cost-effective performance marketing funnels to achieve rapid product-market fit. For enterprise corporations, he builds multi-channel organic search domination, international expansion strategies, and advanced tracking infrastructures.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes, Gaurav
+											works across the entire business lifecycle. For funded startups and growing
+											SMEs, he crafts agile, cost-effective performance marketing funnels to
+											achieve rapid product-market fit. For enterprise corporations, he builds
+											multi-channel organic search domination, international expansion strategies,
+											and advanced tracking infrastructures.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 9 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.9. What tools and marketing technologies does Gaurav Dubey utilize?</span>
+										<span class="kdm-faq-question">Q.9. What tools and marketing technologies does
+											Gaurav Dubey utilize?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav utilizes an enterprise stack of 35+ premium technologies including Google Analytics 4 (GA4), Google Tag Manager, Google Search Console, Semrush, Ahrefs, Screaming Frog, Meta Ads Manager, Microsoft Clarity, Hotjar, Zapier, HubSpot, Mailchimp, WordPress, Shopify, and generative AI workflow automation tools.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Gaurav utilizes
+											an enterprise stack of 35+ premium technologies including Google Analytics 4
+											(GA4), Google Tag Manager, Google Search Console, Semrush, Ahrefs, Screaming
+											Frog, Meta Ads Manager, Microsoft Clarity, Hotjar, Zapier, HubSpot,
+											Mailchimp, WordPress, Shopify, and generative AI workflow automation tools.
+										</p>
 									</div>
 								</div>
 
 								<!-- FAQ 10 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.10. Does Gaurav Dubey handle international digital marketing campaigns outside India?</span>
+										<span class="kdm-faq-question">Q.10. Does Gaurav Dubey handle international
+											digital marketing campaigns outside India?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Absolutely. Gaurav has successfully strategized and managed high-converting campaigns across 15+ countries including the United States, United Kingdom, United Arab Emirates (Dubai), Canada, Australia, Singapore, Germany, and Ireland, adapting creative messaging and bidding strategies to local purchasing habits.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Absolutely.
+											Gaurav has successfully strategized and managed high-converting campaigns
+											across 15+ countries including the United States, United Kingdom, United
+											Arab Emirates (Dubai), Canada, Australia, Singapore, Germany, and Ireland,
+											adapting creative messaging and bidding strategies to local purchasing
+											habits.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 11 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.11. What is the fee structure and engagement model for Gaurav Dubey's consulting services?</span>
+										<span class="kdm-faq-question">Q.11. What is the fee structure and engagement
+											model for Gaurav Dubey's consulting services?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Engagement models are flexible based on project scope and business objectives, including Monthly Strategic Retainers, Performance Marketing Management (Ad Spend + Management Fee), Fixed-Scope 360° Audits, and One-on-One Executive Advisory Sessions. Transparent deliverables, milestone reporting, and dedicated weekly reviews are standard.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Engagement
+											models are flexible based on project scope and business objectives,
+											including Monthly Strategic Retainers, Performance Marketing Management (Ad
+											Spend + Management Fee), Fixed-Scope 360° Audits, and One-on-One Executive
+											Advisory Sessions. Transparent deliverables, milestone reporting, and
+											dedicated weekly reviews are standard.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 12 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.12. Can Gaurav Dubey audit and optimize our existing Google Ads or Meta Ads accounts?</span>
+										<span class="kdm-faq-question">Q.12. Can Gaurav Dubey audit and optimize our
+											existing Google Ads or Meta Ads accounts?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes. Gaurav conducts deep-dive ad account audits analyzing bidding strategies, search query reports, negative keyword hygiene, audience overlap, creative fatigue, tracking discrepancies, and conversion funnel leakages to immediately reduce Cost Per Acquisition (CPA) and maximize ROAS.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes. Gaurav
+											conducts deep-dive ad account audits analyzing bidding strategies, search
+											query reports, negative keyword hygiene, audience overlap, creative fatigue,
+											tracking discrepancies, and conversion funnel leakages to immediately reduce
+											Cost Per Acquisition (CPA) and maximize ROAS.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 13 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.13. How does Gaurav Dubey ensure campaign transparency and performance reporting?</span>
+										<span class="kdm-faq-question">Q.13. How does Gaurav Dubey ensure campaign
+											transparency and performance reporting?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Clients receive live interactive Looker Studio / GA4 dashboards providing 24/7 visibility into key performance indicators such as clicks, impressions, Cost Per Click (CPC), Cost Per Lead (CPL), Return on Ad Spend (ROAS), and gross revenue generated, accompanied by bi-weekly strategy review calls.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Clients receive
+											live interactive Looker Studio / GA4 dashboards providing 24/7 visibility
+											into key performance indicators such as clicks, impressions, Cost Per Click
+											(CPC), Cost Per Lead (CPL), Return on Ad Spend (ROAS), and gross revenue
+											generated, accompanied by bi-weekly strategy review calls.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 14 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.14. Does Gaurav Dubey provide customized corporate digital marketing training for in-house teams?</span>
+										<span class="kdm-faq-question">Q.14. Does Gaurav Dubey provide customized
+											corporate digital marketing training for in-house teams?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes. Having trained over 1,850+ professionals, students, and CXOs through UIDMT and corporate workshops, Gaurav delivers customized in-house training programs covering Advanced Performance Marketing, AI-Powered SEO, Meta &amp; Google Ads mastery, and Growth Hacking tailored to your company's vertical.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes. Having
+											trained over 1,850+ professionals, students, and CXOs through UIDMT and
+											corporate workshops, Gaurav delivers customized in-house training programs
+											covering Advanced Performance Marketing, AI-Powered SEO, Meta &amp; Google
+											Ads mastery, and Growth Hacking tailored to your company's vertical.</p>
 									</div>
 								</div>
 
 								<!-- FAQ 15 -->
 								<div class="kdm-faq-item">
 									<button type="button" class="kdm-faq-header">
-										<span class="kdm-faq-question">Q.15. How do I get started with Gaurav Dubey's consulting services today?</span>
+										<span class="kdm-faq-question">Q.15. How do I get started with Gaurav Dubey's
+											consulting services today?</span>
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Getting started is seamless: (1) Request your free strategy call via form or WhatsApp (+91 9821918208); (2) Participate in a 30-minute discovery call where Gaurav assesses your current digital footprint and growth bottlenecks; (3) Receive a bespoke growth roadmap and commence your scaling journey.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Getting started
+											is seamless: (1) Request your free strategy call via form or WhatsApp (+91
+											9821918208); (2) Participate in a 30-minute discovery call where Gaurav
+											assesses your current digital footprint and growth bottlenecks; (3) Receive
+											a bespoke growth roadmap and commence your scaling journey.</p>
 									</div>
 								</div>
 							</div>
@@ -3488,63 +3869,103 @@
 						<!-- Right: Grand Offers Cards (10%, 15%, 20% OFF) -->
 						<div class="col-md-6 col-lg-6">
 							<div class="kdm-offer-header-wrap" style="margin-bottom: 20px;">
-								<h2 class="kdm-offer-section-title" style="text-align: left; font-size: 26px; font-weight: 800; color: #0f172a; margin: 0 0 6px 0; line-height: 1.3;">Grand Offers <strong>for Startups &amp; Businesses</strong></h2>
-								<p class="kdm-offer-section-subtitle" style="font-size: 13.5px; color: #64748b; margin: 0 0 16px 0;">Exclusive limited-time growth consulting packages with instant discount savings.</p>
+								<h2 class="kdm-offer-section-title"
+									style="text-align: left; font-size: 26px; font-weight: 800; color: #0f172a; margin: 0 0 6px 0; line-height: 1.3;">
+									Grand Offers <strong>for Startups &amp; Businesses</strong></h2>
+								<p class="kdm-offer-section-subtitle"
+									style="font-size: 13.5px; color: #64748b; margin: 0 0 16px 0;">Exclusive
+									limited-time growth consulting packages with instant discount savings.</p>
 							</div>
 
 							<div class="kdm-offer-dark-list">
 								<!-- Offer 1: 10% OFF -->
 								<div class="kdm-offer-dark-card" onclick="openGlobalPopupForm()">
 									<div class="kdm-offer-dark-icon">
-										<svg width="56" height="56" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<rect width="60" height="60" rx="14" fill="url(#num_grad_d1)"/>
-											<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.71.79-1.81.79-1.81" transform="translate(18, 14)" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-											<path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2L12 15z" transform="translate(18, 14)" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-											<defs><linearGradient id="num_grad_d1" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#0284c7"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs>
+										<svg width="56" height="56" viewBox="0 0 60 60" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<rect width="60" height="60" rx="14" fill="url(#num_grad_d1)" />
+											<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.71.79-1.81.79-1.81"
+												transform="translate(18, 14)" stroke="white" stroke-width="2.5"
+												stroke-linecap="round" />
+											<path
+												d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2L12 15z"
+												transform="translate(18, 14)" stroke="white" stroke-width="2.5"
+												stroke-linecap="round" />
+											<defs>
+												<linearGradient id="num_grad_d1" x1="0" y1="0" x2="60" y2="60"
+													gradientUnits="userSpaceOnUse">
+													<stop stop-color="#0284c7" />
+													<stop offset="1" stop-color="#0369a1" />
+												</linearGradient>
+											</defs>
 										</svg>
 									</div>
 									<div class="kdm-offer-dark-content">
 										<h4>Startup Consulting Booster Offer</h4>
 										<p class="kdm-offer-dark-value">Get 10% OFF</p>
 										<h5 class="kdm-offer-dark-sub">On Quarterly 3-Month Consulting Package</h5>
-										<h5 class="kdm-offer-dark-desc">Launch high-converting campaigns &amp; SEO roadmap with 10% instant discount plus free audit!</h5>
+										<h5 class="kdm-offer-dark-desc">Launch high-converting campaigns &amp; SEO
+											roadmap with 10% instant discount plus free audit!</h5>
 									</div>
 								</div>
 
 								<!-- Offer 2: 15% OFF -->
 								<div class="kdm-offer-dark-card" onclick="openGlobalPopupForm()">
 									<div class="kdm-offer-dark-icon">
-										<svg width="56" height="56" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<rect width="60" height="60" rx="14" fill="url(#num_grad_d2)"/>
-											<line x1="18" y1="20" x2="18" y2="10" transform="translate(18, 14)" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-											<line x1="12" y1="20" x2="12" y2="4" transform="translate(18, 14)" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-											<line x1="6" y1="20" x2="6" y2="14" transform="translate(18, 14)" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-											<polyline points="18 6 12 2 6 8" transform="translate(18, 14)" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
-											<defs><linearGradient id="num_grad_d2" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#0284c7"/></linearGradient></defs>
+										<svg width="56" height="56" viewBox="0 0 60 60" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<rect width="60" height="60" rx="14" fill="url(#num_grad_d2)" />
+											<line x1="18" y1="20" x2="18" y2="10" transform="translate(18, 14)"
+												stroke="white" stroke-width="2.5" stroke-linecap="round" />
+											<line x1="12" y1="20" x2="12" y2="4" transform="translate(18, 14)"
+												stroke="white" stroke-width="2.5" stroke-linecap="round" />
+											<line x1="6" y1="20" x2="6" y2="14" transform="translate(18, 14)"
+												stroke="white" stroke-width="2.5" stroke-linecap="round" />
+											<polyline points="18 6 12 2 6 8" transform="translate(18, 14)"
+												stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+											<defs>
+												<linearGradient id="num_grad_d2" x1="0" y1="0" x2="60" y2="60"
+													gradientUnits="userSpaceOnUse">
+													<stop stop-color="#0ea5e9" />
+													<stop offset="1" stop-color="#0284c7" />
+												</linearGradient>
+											</defs>
 										</svg>
 									</div>
 									<div class="kdm-offer-dark-content">
 										<h4>Growth Marketing Scaling Offer</h4>
 										<p class="kdm-offer-dark-value">Get 15% OFF</p>
 										<h5 class="kdm-offer-dark-sub">On 6-Months Performance Consulting Plan</h5>
-										<h5 class="kdm-offer-dark-desc">Lock in multi-channel scaling, lower CPA &amp; higher ROAS while saving BIG!</h5>
+										<h5 class="kdm-offer-dark-desc">Lock in multi-channel scaling, lower CPA &amp;
+											higher ROAS while saving BIG!</h5>
 									</div>
 								</div>
 
 								<!-- Offer 3: 20% OFF -->
 								<div class="kdm-offer-dark-card" onclick="openGlobalPopupForm()">
 									<div class="kdm-offer-dark-icon">
-										<svg width="56" height="56" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<rect width="60" height="60" rx="14" fill="url(#num_grad_d3)"/>
-											<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" transform="translate(18, 14)" fill="#F59E0B" stroke="white" stroke-width="1.5"/>
-											<defs><linearGradient id="num_grad_d3" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient></defs>
+										<svg width="56" height="56" viewBox="0 0 60 60" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<rect width="60" height="60" rx="14" fill="url(#num_grad_d3)" />
+											<polygon
+												points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+												transform="translate(18, 14)" fill="#F59E0B" stroke="white"
+												stroke-width="1.5" />
+											<defs>
+												<linearGradient id="num_grad_d3" x1="0" y1="0" x2="60" y2="60"
+													gradientUnits="userSpaceOnUse">
+													<stop stop-color="#1e293b" />
+													<stop offset="1" stop-color="#0f172a" />
+												</linearGradient>
+											</defs>
 										</svg>
 									</div>
 									<div class="kdm-offer-dark-content">
 										<h4>Enterprise Market Dominance Offer</h4>
 										<p class="kdm-offer-dark-value">Get 20% OFF</p>
 										<h5 class="kdm-offer-dark-sub">On 12-Month Annual Advisory Retainer</h5>
-										<h5 class="kdm-offer-dark-desc">Dominate search rankings &amp; paid funnels all year with direct mentorship &amp; save maximum!</h5>
+										<h5 class="kdm-offer-dark-desc">Dominate search rankings &amp; paid funnels all
+											year with direct mentorship &amp; save maximum!</h5>
 									</div>
 								</div>
 							</div>
@@ -3560,8 +3981,8 @@
 					Call Now</a>
 				<a href="https://api.whatsapp.com/send?phone=919821918208" target="_blank"
 					style="background: #25d366; color: #ffffff;"><i class="fa fa-whatsapp"></i> WhatsApp</a>
-				<a href="javascript:void(0)" onclick="openGlobalPopupForm()" style="background: #38bdf8; color: #0f172a;"><i
-						class="fa fa-calendar"></i> Book Call</a>
+				<a href="javascript:void(0)" onclick="openGlobalPopupForm()"
+					style="background: #38bdf8; color: #0f172a;"><i class="fa fa-calendar"></i> Book Call</a>
 			</div>
 
 		</div>
@@ -3710,7 +4131,7 @@
 
 				// Avoid duplicate clones
 				if (track.getAttribute('data-cloned') !== 'true') {
-					originalCards.forEach(function(card) {
+					originalCards.forEach(function (card) {
 						track.appendChild(card.cloneNode(true));
 					});
 					track.setAttribute('data-cloned', 'true');
@@ -3743,11 +4164,11 @@
 
 					if (index >= originalCards.length) {
 						isTransitioning = true;
-						setTimeout(function() {
+						setTimeout(function () {
 							track.style.transition = 'none';
 							index = 0;
 							track.style.transform = 'translateX(0)';
-							setTimeout(function() {
+							setTimeout(function () {
 								track.style.transition = 'transform 0.7s cubic-bezier(0.25, 1, 0.5, 1)';
 								isTransitioning = false;
 							}, 50);
@@ -3777,13 +4198,13 @@
 				var touchStartX = 0;
 				var touchEndX = 0;
 
-				slider.addEventListener('touchstart', function(e) {
+				slider.addEventListener('touchstart', function (e) {
 					if (e.touches && e.touches.length > 0) {
 						touchStartX = e.touches[0].clientX;
 					}
 				}, { passive: true });
 
-				slider.addEventListener('touchend', function(e) {
+				slider.addEventListener('touchend', function (e) {
 					if (e.changedTouches && e.changedTouches.length > 0) {
 						touchEndX = e.changedTouches[0].clientX;
 						var diff = touchStartX - touchEndX;
@@ -3800,7 +4221,7 @@
 					}
 				}, { passive: true });
 
-				window.addEventListener('resize', function() {
+				window.addEventListener('resize', function () {
 					var slideWidth = getSlideWidth();
 					track.style.transition = 'none';
 					track.style.transform = 'translateX(-' + (index * slideWidth) + 'px)';
@@ -3808,7 +4229,7 @@
 			}
 
 			if (document.readyState === 'loading') {
-				document.addEventListener('DOMContentLoaded', function() {
+				document.addEventListener('DOMContentLoaded', function () {
 					initTestimonials();
 					initCounters();
 					initIndustrySlider();
@@ -3819,5 +4240,5 @@
 				initIndustrySlider();
 			}
 		</script>
-    <script src="js/kdm-faq.js"></script>
-</asp:Content>
+		<script src="js/kdm-faq.js"></script>
+	</asp:Content>
