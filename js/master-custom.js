@@ -706,13 +706,33 @@ document.addEventListener("DOMContentLoaded", function () {
 
     var processVideos = document.querySelectorAll(".kdm-process-v2-video");
     if (processVideos.length) {
-        processVideos.forEach(function (vid) {
+        function playVideoMuted(vid) {
             vid.muted = true;
             vid.defaultMuted = true;
+            if (vid.getAttribute("preload") === "none") {
+                vid.setAttribute("preload", "auto");
+            }
             var playPromise = vid.play();
             if (playPromise !== undefined) {
                 playPromise.catch(function () {});
             }
-        });
+        }
+
+        if ("IntersectionObserver" in window) {
+            var vidObserver = new IntersectionObserver(function (entries, observer) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        playVideoMuted(entry.target);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: "300px 0px" });
+
+            processVideos.forEach(function (vid) {
+                vidObserver.observe(vid);
+            });
+        } else {
+            processVideos.forEach(playVideoMuted);
+        }
     }
 });

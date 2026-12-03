@@ -1653,7 +1653,7 @@
                         <!-- Phase 1: Workshops -->
                         <div class="kdm-process-v2-card" data-progress="25">
                             <div class="kdm-process-v2-media">
-                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase1-workshop-poster.webp" data-autoplay="true">
                                     <source src="videos/phase1-workshop.mp4" type="video/mp4" />
                                 </video>
                             </div>
@@ -1675,7 +1675,7 @@
                         <!-- Phase 2: Planning -->
                         <div class="kdm-process-v2-card" data-progress="50">
                             <div class="kdm-process-v2-media">
-                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase2-planning-poster.webp" data-autoplay="true">
                                     <source src="videos/phase2-planning.mp4" type="video/mp4" />
                                 </video>
                             </div>
@@ -1697,7 +1697,7 @@
                         <!-- Phase 3: A/B Testing -->
                         <div class="kdm-process-v2-card" data-progress="75">
                             <div class="kdm-process-v2-media">
-                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase3-testing-poster.webp" data-autoplay="true">
                                     <source src="videos/phase3-testing.mp4" type="video/mp4" />
                                 </video>
                             </div>
@@ -1719,7 +1719,7 @@
                         <!-- Phase 4: Execution -->
                         <div class="kdm-process-v2-card" data-progress="100">
                             <div class="kdm-process-v2-media">
-                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase4-execution-poster.webp" data-autoplay="true">
                                     <source src="videos/phase4-execution.mp4" type="video/mp4" />
                                 </video>
                             </div>
