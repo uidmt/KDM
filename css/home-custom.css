@@ -9770,3 +9770,184 @@ svg.kdm-ppc-svg-icon {
     padding: 24px 20px;
   }
 }
+
+/* ==========================================================================
+   DIGITAL MARKETING PROCESS V2 (4-PHASE VIDEO CARDS)
+   ========================================================================== */
+.kdm-process-v2-section {
+  padding: 72px 0 80px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.kdm-process-progress-track {
+  width: 100%;
+  height: 3px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  margin: 0 0 32px 0;
+  overflow: hidden;
+}
+
+.kdm-process-progress-fill {
+  height: 100%;
+  width: 25%;
+  background: linear-gradient(90deg, #0088cc 0%, #38bdf8 100%);
+  border-radius: 4px;
+  transition: width 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.kdm-process-v2-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.kdm-process-v2-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.kdm-process-v2-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 136, 204, 0.14);
+  border-color: #0088cc;
+}
+
+.kdm-process-v2-media {
+  position: relative;
+  width: 100%;
+  height: 185px;
+  background: #0f172a;
+  overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+.kdm-process-v2-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.kdm-process-v2-card:hover .kdm-process-v2-video {
+  transform: scale(1.05);
+}
+
+.kdm-process-v2-body {
+  padding: 18px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.kdm-process-v2-step-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.kdm-process-v2-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0088cc 0%, #0284c7 100%);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 136, 204, 0.3);
+  flex-shrink: 0;
+}
+
+.kdm-process-v2-phase-tag {
+  font-size: 11px;
+  font-weight: 800;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+}
+
+.kdm-process-v2-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 12px 0;
+  line-height: 1.25;
+}
+
+.kdm-process-v2-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kdm-process-v2-bullets li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #475569;
+  margin-bottom: 9px;
+  line-height: 1.45;
+}
+
+.kdm-process-v2-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.kdm-process-v2-bullets li i {
+  color: #0088cc;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.kdm-process-v2-roi-badge {
+  margin-top: 16px;
+  padding: 7px 12px;
+  background: #eff6ff;
+  border: 1px solid #bae6fd;
+  border-radius: 30px;
+  color: #0088cc;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+@media (max-width: 1199px) {
+  .kdm-process-v2-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .kdm-process-v2-section {
+    padding: 50px 0 56px;
+  }
+  .kdm-process-v2-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .kdm-process-v2-media {
+    height: 195px;
+  }
+}

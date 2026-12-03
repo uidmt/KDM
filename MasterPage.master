@@ -149,7 +149,7 @@
 		<link rel="stylesheet" href="css/kdm-footer.css?v=2.5">
 		<!-- Global Search CSS -->
 		<link rel="stylesheet" href="css/kdm-global-search.css?v=1.0">
-		<link rel="stylesheet" href="css/home-custom.css?v=26.0">
+		<link rel="stylesheet" href="css/home-custom.css?v=27.0">
 
 		<!-- Secondary Stylesheets -->
 		<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.min.css">
@@ -810,7 +810,7 @@
 <script src="js/kdm-header-component.js?v=3.0" defer></script>
 <script src="js/kdm-popup-component.js?v=2.0" defer></script>
 <script src="js/kdm-packages.js?v=3.0" defer></script>
-<script src="js/master-custom.js?v=3.0" defer></script>
+<script src="js/master-custom.js?v=4.0" defer></script>
 <script src="js/kdm-faq.js?v=25.0" defer></script>
 <script>
 	// Non-blocking lazy search engine loader (saves 378KB on critical pageload)

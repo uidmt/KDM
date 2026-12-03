@@ -1630,9 +1630,9 @@
                     </div>
                 </div>
             </section>
-            <!-- ===== DIGITAL MARKETING PROCESS SECTION (WHITE THEME) ===== -->
-            <section class="kdm-process-white-section">
-                <div class="container" style="position: relative; z-index: 2;">
+            <!-- ===== DIGITAL MARKETING PROCESS SECTION (4-PHASE VIDEO CARDS) ===== -->
+            <section class="kdm-process-v2-section">
+                <div class="container">
 
                     <!-- Header -->
                     <div class="kdm-process-header">
@@ -1647,98 +1647,100 @@
                         </p>
                     </div>
 
-                    <!-- 4 Steps Grid -->
-                    <div class="kdm-process-grid">
+                    <!-- Progress Bar -->
+                    <div class="kdm-process-progress-track">
+                        <div class="kdm-process-progress-fill" id="kdmProcessProgressFill"></div>
+                    </div>
 
-                        <!-- Step 1 -->
-                        <div class="kdm-process-card-wrapper">
-                            <div class="kdm-process-light-card">
-                                <div class="kdm-process-light-num">01</div>
-                                <div class="kdm-process-light-icon-box">
-                                    <i class="fa fa-users fa-solid fa-people-group"></i>
+                    <!-- 4 Phases Grid -->
+                    <div class="kdm-process-v2-grid">
+
+                        <!-- Phase 1: Workshops -->
+                        <div class="kdm-process-v2-card" data-progress="25">
+                            <div class="kdm-process-v2-media">
+                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                    <source src="videos/phase1-workshop.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="kdm-process-v2-body">
+                                <div class="kdm-process-v2-step-row">
+                                    <span class="kdm-process-v2-num">01</span>
+                                    <span class="kdm-process-v2-phase-tag">Phase 01 &bull; Discovery</span>
                                 </div>
-                                <h3 class="kdm-process-light-card-title">Workshops</h3>
-                                <div class="kdm-process-light-divider"></div>
-                                <ul class="kdm-process-light-bullets">
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Business Analysis
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Campaign Objective
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Preparing Proposal
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Deciding
-                                        Deliverables
-                                    </li>
+                                <h3 class="kdm-process-v2-title">Workshops</h3>
+                                <ul class="kdm-process-v2-bullets">
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Business Analysis</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Campaign Objective</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Preparing Proposal</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Deciding Deliverables</li>
                                 </ul>
                             </div>
                         </div>
 
-                        <!-- Step 2 -->
-                        <div class="kdm-process-card-wrapper">
-                            <div class="kdm-process-light-card">
-                                <div class="kdm-process-light-num">02</div>
-                                <div class="kdm-process-light-icon-box">
-                                    <i class="fa fa-clipboard fa-solid fa-clipboard-list"></i>
+                        <!-- Phase 2: Planning -->
+                        <div class="kdm-process-v2-card" data-progress="50">
+                            <div class="kdm-process-v2-media">
+                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                    <source src="videos/phase2-planning.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="kdm-process-v2-body">
+                                <div class="kdm-process-v2-step-row">
+                                    <span class="kdm-process-v2-num">02</span>
+                                    <span class="kdm-process-v2-phase-tag">Phase 02 &bull; Strategy</span>
                                 </div>
-                                <h3 class="kdm-process-light-card-title">Planning</h3>
-                                <div class="kdm-process-light-divider"></div>
-                                <ul class="kdm-process-light-bullets">
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Industry Research
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Competitor Research
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Selecting Channels
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Strategy Development
-                                    </li>
+                                <h3 class="kdm-process-v2-title">Planning</h3>
+                                <ul class="kdm-process-v2-bullets">
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Industry Research</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Competitor Research</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Selecting Channels</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Strategy Development</li>
                                 </ul>
                             </div>
                         </div>
 
-                        <!-- Step 3 -->
-                        <div class="kdm-process-card-wrapper">
-                            <div class="kdm-process-light-card">
-                                <div class="kdm-process-light-num">03</div>
-                                <div class="kdm-process-light-icon-box">
-                                    <i class="fa fa-flask fa-solid fa-vial"></i>
+                        <!-- Phase 3: A/B Testing -->
+                        <div class="kdm-process-v2-card" data-progress="75">
+                            <div class="kdm-process-v2-media">
+                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                    <source src="videos/phase3-testing.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="kdm-process-v2-body">
+                                <div class="kdm-process-v2-step-row">
+                                    <span class="kdm-process-v2-num">03</span>
+                                    <span class="kdm-process-v2-phase-tag">Phase 03 &bull; Experiments</span>
                                 </div>
-                                <h3 class="kdm-process-light-card-title">A/B Testing</h3>
-                                <div class="kdm-process-light-divider"></div>
-                                <ul class="kdm-process-light-bullets">
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Experimenting with
-                                        Ads
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Content Variation
-                                    </li>
+                                <h3 class="kdm-process-v2-title">A/B Testing</h3>
+                                <ul class="kdm-process-v2-bullets">
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Experimenting with Ads</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Content Variation</li>
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> SEO Experiments</li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Audience Analysis
-                                    </li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Audience Analysis</li>
                                 </ul>
                             </div>
                         </div>
 
-                        <!-- Step 4 -->
-                        <div class="kdm-process-card-wrapper">
-                            <div class="kdm-process-light-card">
-                                <div class="kdm-process-light-num">04</div>
-                                <div class="kdm-process-light-icon-box">
-                                    <i class="fa fa-rocket fa-solid fa-rocket"></i>
+                        <!-- Phase 4: Execution -->
+                        <div class="kdm-process-v2-card" data-progress="100">
+                            <div class="kdm-process-v2-media">
+                                <video class="kdm-process-v2-video" autoplay muted loop playsinline preload="metadata">
+                                    <source src="videos/phase4-execution.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="kdm-process-v2-body">
+                                <div class="kdm-process-v2-step-row">
+                                    <span class="kdm-process-v2-num">04</span>
+                                    <span class="kdm-process-v2-phase-tag">Phase 04 &bull; Scaling</span>
                                 </div>
-                                <h3 class="kdm-process-light-card-title">Execution</h3>
-                                <div class="kdm-process-light-divider"></div>
-                                <ul class="kdm-process-light-bullets">
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Creating Campaign
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Content Production
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Strategy
-                                        Optimization
-                                    </li>
-                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Analysis &amp;
-                                        Reporting
-                                    </li>
+                                <h3 class="kdm-process-v2-title">Execution</h3>
+                                <ul class="kdm-process-v2-bullets">
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Creating Campaign</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Content Production</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Strategy Optimization</li>
+                                    <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Analysis &amp; Reporting</li>
                                 </ul>
-                                <div class="kdm-process-light-final-tag">
+                                <div class="kdm-process-v2-roi-badge">
                                     <i class="fa fa-check fa-solid fa-check"></i> Maximum ROI Step
                                 </div>
                             </div>
@@ -1750,8 +1752,7 @@
                     <div class="kdm-process-light-cta-box">
                         <h3 class="kdm-process-light-cta-title">Ready to Transform Your Digital Presence?</h3>
                         <p class="kdm-process-light-cta-text">Let's discuss how our proven 4-step process can drive
-                            growth
-                            and qualified leads for your business.</p>
+                            growth and qualified leads for your business.</p>
                         <div>
                             <a href="tel:+919821918208" target="_blank" class="kdm-btn-primary-glow">
                                 <i class="fa fa-phone fa-solid fa-phone"></i> Let's Talk About Your Business

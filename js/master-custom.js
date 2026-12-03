@@ -680,3 +680,39 @@ function clearIndustryClientSearch(containerSelector) {
     }
     filterIndustryClients(containerSelector);
 }
+
+// ==========================================================================
+// DIGITAL MARKETING PROCESS V2 (MUTED VIDEO AUTOPLAY & PROGRESS BAR SYNC)
+// ==========================================================================
+document.addEventListener("DOMContentLoaded", function () {
+    var processCards = document.querySelectorAll(".kdm-process-v2-card");
+    var progressFill = document.getElementById("kdmProcessProgressFill");
+
+    if (processCards.length && progressFill) {
+        processCards.forEach(function (card) {
+            card.addEventListener("mouseenter", function () {
+                var pct = card.getAttribute("data-progress") || "25";
+                progressFill.style.width = pct + "%";
+            });
+        });
+
+        var grid = document.querySelector(".kdm-process-v2-grid");
+        if (grid) {
+            grid.addEventListener("mouseleave", function () {
+                progressFill.style.width = "25%";
+            });
+        }
+    }
+
+    var processVideos = document.querySelectorAll(".kdm-process-v2-video");
+    if (processVideos.length) {
+        processVideos.forEach(function (vid) {
+            vid.muted = true;
+            vid.defaultMuted = true;
+            var playPromise = vid.play();
+            if (playPromise !== undefined) {
+                playPromise.catch(function () {});
+            }
+        });
+    }
+});
