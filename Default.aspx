@@ -1639,17 +1639,12 @@
                         <div class="kdm-process-light-badge">
                             <i class="fa fa-cogs fa-solid fa-gears"></i> OUR PROVEN APPROACH
                         </div>
-                        <h2 class="kdm-process-light-title">DIGITAL MARKETING <span
-                                class="kdm-process-blue-gradient">PROCESS</span></h2>
+                        <h2 class="kdm-process-light-title">Four phases. <span
+                                class="kdm-process-blue-gradient">No surprises.</span></h2>
                         <p class="kdm-process-light-subtitle">
-                            From strategy to execution, our systematic 4-step process delivers measurable growth and
-                            scalable ROI for your business.
+                            Every campaign runs on the same milestone plan, with weekly performance reviews during
+                            execution. You always know what is live, what is next and what it delivers.
                         </p>
-                    </div>
-
-                    <!-- Progress Bar -->
-                    <div class="kdm-process-progress-track">
-                        <div class="kdm-process-progress-fill" id="kdmProcessProgressFill"></div>
                     </div>
 
                     <!-- 4 Phases Grid -->
@@ -1746,21 +1741,6 @@
                             </div>
                         </div>
 
-                    </div>
-
-                    <!-- Process Call To Action -->
-                    <div class="kdm-process-light-cta-box">
-                        <h3 class="kdm-process-light-cta-title">Ready to Transform Your Digital Presence?</h3>
-                        <p class="kdm-process-light-cta-text">Let's discuss how our proven 4-step process can drive
-                            growth and qualified leads for your business.</p>
-                        <div>
-                            <a href="tel:+919821918208" target="_blank" class="kdm-btn-primary-glow">
-                                <i class="fa fa-phone fa-solid fa-phone"></i> Let's Talk About Your Business
-                            </a>
-                            <a href="javascript:void(0);" onclick="openPopup()" class="kdm-btn-glass">
-                                Get Started Today <i class="fa fa-arrow-right fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
                     </div>
 
                 </div>
