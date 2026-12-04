@@ -8721,6 +8721,7 @@ svg.kdm-ppc-svg-icon {
 
 .kdm-gr-card {
   flex: 0 0 calc((100% - 48px) / 3);
+  font-family: 'Roboto', Arial, sans-serif;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 18px;
@@ -8779,9 +8780,11 @@ svg.kdm-ppc-svg-icon {
 }
 
 .kdm-gr-user-name {
-  font-size: 16px;
-  font-weight: 700;
-  color: #0f172a;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #202124;
+  line-height: 1.35;
   margin: 0 0 2px 0;
   white-space: nowrap;
   overflow: hidden;
@@ -8789,8 +8792,10 @@ svg.kdm-ppc-svg-icon {
 }
 
 .kdm-gr-user-meta {
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 12px;
-  color: #64748b;
+  font-weight: 400;
+  color: #70757a;
   display: flex;
   align-items: center;
   gap: 5px;
@@ -8837,11 +8842,13 @@ svg.kdm-ppc-svg-icon {
 }
 
 .kdm-gr-text {
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 14px;
-  color: #334155;
-  line-height: 1.65;
+  font-weight: 400;
+  color: #3c4043;
+  line-height: 1.48;
   margin: 0 0 18px 0;
-  font-style: italic;
+  font-style: normal;
   flex: 1;
 }
 
