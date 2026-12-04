@@ -292,7 +292,10 @@
 
 			#saHeroForm .sa-hero-input-group input[type="text"],
 			#saHeroForm .sa-hero-input-group input[type="email"],
-			#saHeroForm .sa-hero-input-group input {
+			#saHeroForm .sa-hero-input-group input,
+			#saPopupForm .sa-hero-input-group input[type="text"],
+			#saPopupForm .sa-hero-input-group input[type="email"],
+			#saPopupForm .sa-hero-input-group input {
 				width: 100% !important;
 				height: 44px !important;
 				padding: 10px 14px 10px 38px !important;
@@ -308,19 +311,23 @@
 				margin: 0 !important;
 			}
 
-			#saHeroForm input::placeholder {
+			#saHeroForm input::placeholder,
+			#saPopupForm input::placeholder {
 				color: #64748b !important;
 				opacity: 1 !important;
 			}
 
 			#saHeroForm .sa-hero-input-group input:focus,
-			#saHeroForm .sa-hero-phone-group:focus-within {
+			#saHeroForm .sa-hero-phone-group:focus-within,
+			#saPopupForm .sa-hero-input-group input:focus,
+			#saPopupForm .sa-hero-phone-group:focus-within {
 				outline: none !important;
 				border-color: #0088cc !important;
 				box-shadow: 0 0 0 3px rgba(0, 136, 204, 0.16) !important;
 			}
 
-			#saHeroForm .sa-hero-phone-group {
+			#saHeroForm .sa-hero-phone-group,
+			#saPopupForm .sa-hero-phone-group {
 				display: flex !important;
 				align-items: center !important;
 				border: 1px solid #cbd5e1 !important;
@@ -333,7 +340,8 @@
 				box-sizing: border-box !important;
 			}
 
-			#saHeroForm select.sa-country-code-select {
+			#saHeroForm select.sa-country-code-select,
+			#saPopupForm select.sa-country-code-select {
 				border: none !important;
 				background: #f8fafc !important;
 				color: #0f172a !important;
@@ -351,7 +359,8 @@
 				box-shadow: none !important;
 			}
 
-			#saHeroForm .sa-hero-phone-group input[type="tel"] {
+			#saHeroForm .sa-hero-phone-group input[type="tel"],
+			#saPopupForm .sa-hero-phone-group input[type="tel"] {
 				border: none !important;
 				height: 100% !important;
 				width: 100% !important;
@@ -365,7 +374,8 @@
 				margin: 0 !important;
 			}
 
-			#saHeroForm button.sa-hero-submit {
+			#saHeroForm button.sa-hero-submit,
+			#saPopupForm button.sa-hero-submit {
 				width: 100% !important;
 				height: 46px !important;
 				background: linear-gradient(135deg, #0088cc 0%, #0284c7 100%) !important;
@@ -384,9 +394,61 @@
 				transition: all 0.25s ease !important;
 			}
 
-			#saHeroForm button.sa-hero-submit:hover {
+			#saHeroForm button.sa-hero-submit:hover,
+			#saPopupForm button.sa-hero-submit:hover {
 				background: linear-gradient(135deg, #006699 0%, #005580 100%) !important;
 				transform: translateY(-1px) !important;
+			}
+
+			/* Study Abroad Unified Popup Modal */
+			.sa-popup-overlay {
+				display: none;
+				position: fixed;
+				inset: 0;
+				background: rgba(2, 6, 23, 0.78);
+				backdrop-filter: blur(5px);
+				z-index: 999999;
+				align-items: center;
+				justify-content: center;
+				padding: 16px;
+			}
+
+			.sa-popup-overlay.open {
+				display: flex;
+			}
+
+			.sa-popup-dialog {
+				position: relative;
+				width: 100%;
+				max-width: 460px;
+				max-height: 92vh;
+				overflow-y: auto;
+			}
+
+			.sa-popup-close {
+				position: absolute;
+				top: 12px;
+				right: 12px;
+				width: 32px;
+				height: 32px;
+				border-radius: 50%;
+				background: #f1f5f9;
+				color: #0f172a;
+				border: 1px solid #cbd5e1;
+				font-size: 18px;
+				font-weight: 800;
+				line-height: 1;
+				cursor: pointer;
+				z-index: 5;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+
+			.sa-popup-close:hover {
+				background: #0088cc;
+				color: #ffffff;
+				border-color: #0088cc;
 			}
 
 			.sa-hero-form-note {
@@ -3122,6 +3184,70 @@
 				</div>
 			</section>
 
+			<!-- STUDY ABROAD UNIFIED POPUP MODAL (MATCHES HERO FORM) -->
+			<div id="saPopupModal" class="sa-popup-overlay" onclick="if(event.target===this) closeSaPopupForm();">
+				<div class="sa-popup-dialog">
+					<button type="button" class="sa-popup-close" onclick="closeSaPopupForm()" aria-label="Close">&times;</button>
+					<div class="sa-hero-form-card">
+						<div class="sa-hero-form-header">
+							<h3>Get Your Free Study Abroad Marketing Strategy</h3>
+							<p>Fill the details and our team will get in touch to discuss a growth plan for your consultancy.</p>
+						</div>
+						<form id="saPopupForm" method="post" action="study-abroad-consultant-lead-generation.aspx">
+							<input type="text" name="sa_honey" value="" style="display:none !important;" tabindex="-1" autocomplete="off" />
+
+							<div class="sa-hero-input-group">
+								<i class="fa fa-user sa-input-icon"></i>
+								<input type="text" id="sa_popup_name" name="sa_name" placeholder="Your Name" required="required" />
+							</div>
+
+							<div class="sa-hero-input-group">
+								<i class="fa fa-envelope sa-input-icon"></i>
+								<input type="email" id="sa_popup_email" name="sa_email" placeholder="Your Email Address" required="required" />
+							</div>
+
+							<div class="sa-hero-phone-group">
+								<select name="sa_country_code" class="sa-country-code-select" aria-label="Country Code">
+									<option value="+91" selected="selected">IN +91</option>
+									<option value="+1">US/CA +1</option>
+									<option value="+44">UK +44</option>
+									<option value="+61">AU +61</option>
+									<option value="+971">AE +971</option>
+									<option value="+49">DE +49</option>
+									<option value="+65">SG +65</option>
+									<option value="+64">NZ +64</option>
+									<option value="+353">IE +353</option>
+									<option value="+33">FR +33</option>
+									<option value="+974">QA +974</option>
+									<option value="+966">SA +966</option>
+									<option value="+60">MY +60</option>
+									<option value="+977">NP +977</option>
+									<option value="+880">BD +880</option>
+								</select>
+								<input type="tel" id="sa_popup_phone" name="sa_phone" placeholder="Phone / WhatsApp Number" required="required" />
+							</div>
+
+							<div class="sa-hero-input-group">
+								<i class="fa fa-building sa-input-icon"></i>
+								<input type="text" id="sa_popup_business" name="sa_business" placeholder="Company Name" required="required" />
+							</div>
+
+							<div class="sa-hero-input-group">
+								<i class="fa fa-map-marker-alt sa-input-icon"></i>
+								<input type="text" id="sa_popup_city" name="sa_city" placeholder="Your City" required="required" />
+							</div>
+
+							<button type="submit" class="sa-hero-submit">
+								Get My Free Strategy <i class="fa fa-arrow-right"></i>
+							</button>
+							<p class="sa-hero-form-note">
+								<i class="fa fa-lock"></i> No spam. No obligation. Just a growth discussion.
+							</p>
+						</form>
+					</div>
+				</div>
+			</div>
+
 			<!-- STICKY MOBILE CTA BAR -->
 			<div class="sa-sticky-mobile-cta">
 				<a href="tel:+919821918208" style="background: #0088cc; color: #ffffff;"><i class="fa fa-phone"></i>
@@ -3183,6 +3309,28 @@
 				var lb = document.getElementById('saDashLightbox');
 				if (lb) lb.classList.remove('open');
 			}
+
+			// Unified Study Abroad Popup Form (Replaces global popup on this page)
+			function openSaPopupForm() {
+				var modal = document.getElementById('saPopupModal');
+				if (modal) {
+					modal.classList.add('open');
+					setTimeout(function () {
+						var inp = document.getElementById('sa_popup_name');
+						if (inp) inp.focus();
+					}, 120);
+				}
+			}
+			function closeSaPopupForm() {
+				var modal = document.getElementById('saPopupModal');
+				if (modal) modal.classList.remove('open');
+			}
+			window.openGlobalPopupForm = openSaPopupForm;
+			window.openPopup = openSaPopupForm;
+			window.addEventListener('load', function () {
+				window.openGlobalPopupForm = openSaPopupForm;
+				window.openPopup = openSaPopupForm;
+			});
 
 			// Listen for postMessage from contact.aspx to auto-resize iframe height dynamically
 			window.addEventListener('message', function (e) {
