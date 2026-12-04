@@ -451,6 +451,54 @@
 				border-color: #0088cc;
 			}
 
+			/* Google Business Profile Font & Card Alignment (Matches Screenshot) */
+			.sa-gbp-reviews .kdm-gr-card {
+				font-family: 'Roboto', Arial, sans-serif !important;
+			}
+
+			.sa-gbp-reviews .kdm-gr-user-name {
+				font-family: 'Roboto', Arial, sans-serif !important;
+				font-size: 14px !important;
+				font-weight: 500 !important;
+				color: #202124 !important;
+				line-height: 1.35 !important;
+			}
+
+			.sa-gbp-reviews .kdm-gr-user-meta {
+				font-family: 'Roboto', Arial, sans-serif !important;
+				font-size: 12px !important;
+				font-weight: 400 !important;
+				color: #70757a !important;
+			}
+
+			.sa-gbp-reviews .kdm-gr-card-rating {
+				display: flex !important;
+				align-items: center !important;
+				gap: 8px !important;
+				margin-bottom: 8px !important;
+			}
+
+			.sa-gbp-reviews .kdm-gr-stars i {
+				color: #fbbc04 !important;
+				font-size: 13.5px !important;
+			}
+
+			.sa-gbp-reviews .kdm-gr-time {
+				font-family: 'Roboto', Arial, sans-serif !important;
+				font-size: 12px !important;
+				font-weight: 400 !important;
+				color: #70757a !important;
+			}
+
+			.sa-gbp-reviews .kdm-gr-text {
+				font-family: 'Roboto', Arial, sans-serif !important;
+				font-size: 14px !important;
+				font-weight: 400 !important;
+				font-style: normal !important;
+				color: #3c4043 !important;
+				line-height: 1.48 !important;
+			}
+
 			.sa-hero-form-note {
 				text-align: center;
 				font-size: 12px;
@@ -3161,7 +3209,252 @@
 				</div>
 			</section>
 
-			<!-- 8. CONSULTATION CTA & FORM SECTION -->
+			<!-- 8. VERIFIED GOOGLE REVIEWS FROM STUDY ABROAD LEADERS -->
+			<section class="kdm-google-reviews-section sa-gbp-reviews" id="google-reviews">
+				<div class="container">
+					<!-- Top Trust & Header Row -->
+					<div class="kdm-gr-header-row">
+						<div class="kdm-gr-header-left">
+							<div class="kdm-gr-badge">
+								<svg class="kdm-google-icon" viewBox="0 0 24 24" aria-hidden="true">
+									<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+									<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+									<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+									<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+								</svg>
+								<span>VERIFIED GOOGLE REVIEWS</span>
+							</div>
+							<h2 class="kdm-gr-title">What Study Abroad Directors Say On <strong>Google</strong></h2>
+							<p class="kdm-gr-subtitle">Honest feedback from founders, directors, and managers of leading overseas education &amp; immigration consultancies.</p>
+						</div>
+
+						<!-- Overall Google Rating Summary Card -->
+						<div class="kdm-gr-score-card">
+							<div class="kdm-gr-score-top">
+								<span class="kdm-gr-score-num">4.9</span>
+								<div class="kdm-gr-score-details">
+									<div class="kdm-gr-stars-gold">
+										<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+									</div>
+									<span class="kdm-gr-score-label">4.9/5 Rating &middot; 150+ Reviews</span>
+								</div>
+							</div>
+							<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-review-btn">
+								<i class="fa fa-pencil-square-o"></i> <span>Write a Review</span>
+							</a>
+						</div>
+					</div>
+
+					<!-- Slider Wrapper -->
+					<div class="kdm-gr-slider-wrapper">
+						<button class="kdm-gr-nav-arrow prev" type="button" aria-label="Previous Google Reviews">
+							<i class="fa fa-chevron-left"></i>
+						</button>
+						<button class="kdm-gr-nav-arrow next" type="button" aria-label="Next Google Reviews">
+							<i class="fa fa-chevron-right"></i>
+						</button>
+
+						<div class="kdm-gr-slider" id="kdmGoogleReviewsSlider">
+							<div class="kdm-gr-track">
+
+								<!-- Review 1: Mr. Aslam (Aliff Overseas) -->
+								<div class="kdm-gr-card">
+									<div>
+										<div class="kdm-gr-card-head">
+											<div class="kdm-gr-avatar grad-1">MA</div>
+											<div class="kdm-gr-user-info">
+												<h4 class="kdm-gr-user-name">Mr. Aslam</h4>
+												<span class="kdm-gr-user-meta">Director, Aliff Overseas &middot; 3 reviews</span>
+											</div>
+											<svg class="kdm-gr-google-badge" viewBox="0 0 24 24" aria-hidden="true">
+												<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+												<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+												<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+												<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+											</svg>
+										</div>
+										<div class="kdm-gr-card-rating">
+											<div class="kdm-gr-stars">
+												<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+											</div>
+											<span class="kdm-gr-time">3 months ago</span>
+										</div>
+										<p class="kdm-gr-text">We started working with King of Digital Marketing for our UK and Australia admission campaigns and education fair promotions. The lead quality from Mumbai and nearby metro cities has been steady, and their team is responsive whenever we need to adjust course targeting.</p>
+									</div>
+									<div class="kdm-gr-card-foot">
+										<span class="kdm-gr-date"><i class="fa fa-check-circle"></i> Aliff Overseas</span>
+										<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-posted-link">
+											<span>Posted on Google</span> <i class="fa fa-angle-right"></i>
+										</a>
+									</div>
+								</div>
+
+								<!-- Review 2: Mr. Roopak (GoToUniversity) -->
+								<div class="kdm-gr-card">
+									<div>
+										<div class="kdm-gr-card-head">
+											<div class="kdm-gr-avatar grad-2">MR</div>
+											<div class="kdm-gr-user-info">
+												<h4 class="kdm-gr-user-name">Mr. Roopak</h4>
+												<span class="kdm-gr-user-meta">Director, GoToUniversity &middot; 2 reviews</span>
+											</div>
+											<svg class="kdm-gr-google-badge" viewBox="0 0 24 24" aria-hidden="true">
+												<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+												<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+												<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+												<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+											</svg>
+										</div>
+										<div class="kdm-gr-card-rating">
+											<div class="kdm-gr-stars">
+												<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+											</div>
+											<span class="kdm-gr-time">4 months ago</span>
+										</div>
+										<p class="kdm-gr-text">We needed consistent student enquiries across both India and the UAE for university admissions. Gaurav and his team structured our Google Search and Meta campaigns well, which helped reduce irrelevant clicks and improved our counselor connect rate.</p>
+									</div>
+									<div class="kdm-gr-card-foot">
+										<span class="kdm-gr-date"><i class="fa fa-check-circle"></i> GoToUniversity</span>
+										<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-posted-link">
+											<span>Posted on Google</span> <i class="fa fa-angle-right"></i>
+										</a>
+									</div>
+								</div>
+
+								<!-- Review 3: Mr. Ashish (SatGuru Overseas) -->
+								<div class="kdm-gr-card">
+									<div>
+										<div class="kdm-gr-card-head">
+											<div class="kdm-gr-avatar grad-3">MA</div>
+											<div class="kdm-gr-user-info">
+												<h4 class="kdm-gr-user-name">Mr. Ashish</h4>
+												<span class="kdm-gr-user-meta">CEO, SatGuru Overseas &middot; 4 reviews</span>
+											</div>
+											<svg class="kdm-gr-google-badge" viewBox="0 0 24 24" aria-hidden="true">
+												<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+												<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+												<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+												<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+											</svg>
+										</div>
+										<div class="kdm-gr-card-rating">
+											<div class="kdm-gr-stars">
+												<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+											</div>
+											<span class="kdm-gr-time">2 months ago</span>
+										</div>
+										<p class="kdm-gr-text">Running campaigns across Indian Tier 1-2 cities and African countries for MBBS and overseas study requires careful filtering. Their team set up clear country-wise ad sets and helped us keep our cost per enquiry within our target range.</p>
+									</div>
+									<div class="kdm-gr-card-foot">
+										<span class="kdm-gr-date"><i class="fa fa-check-circle"></i> SatGuru Overseas</span>
+										<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-posted-link">
+											<span>Posted on Google</span> <i class="fa fa-angle-right"></i>
+										</a>
+									</div>
+								</div>
+
+								<!-- Review 4: Mr. Swapnil Kale (Migrant Master) -->
+								<div class="kdm-gr-card">
+									<div>
+										<div class="kdm-gr-card-head">
+											<div class="kdm-gr-avatar grad-4">SK</div>
+											<div class="kdm-gr-user-info">
+												<h4 class="kdm-gr-user-name">Mr. Swapnil Kale</h4>
+												<span class="kdm-gr-user-meta">Migrant Master &middot; 1 review</span>
+											</div>
+											<svg class="kdm-gr-google-badge" viewBox="0 0 24 24" aria-hidden="true">
+												<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+												<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+												<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+												<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+											</svg>
+										</div>
+										<div class="kdm-gr-card-rating">
+											<div class="kdm-gr-stars">
+												<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+											</div>
+											<span class="kdm-gr-time">5 months ago</span>
+										</div>
+										<p class="kdm-gr-text">We partnered with KDM for Canada PR and study visa lead generation across India and Canada. Initially it took a couple of weeks to fine-tune the qualification questions, after which the enquiries became much more relevant for our counselors.</p>
+									</div>
+									<div class="kdm-gr-card-foot">
+										<span class="kdm-gr-date"><i class="fa fa-check-circle"></i> Migrant Master</span>
+										<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-posted-link">
+											<span>Posted on Google</span> <i class="fa fa-angle-right"></i>
+										</a>
+									</div>
+								</div>
+
+								<!-- Review 5: Ms. Mahima Masih (Envision Overseas) -->
+								<div class="kdm-gr-card">
+									<div>
+										<div class="kdm-gr-card-head">
+											<div class="kdm-gr-avatar grad-5">MM</div>
+											<div class="kdm-gr-user-info">
+												<h4 class="kdm-gr-user-name">Ms. Mahima Masih</h4>
+												<span class="kdm-gr-user-meta">Manager, Envision Overseas &middot; 2 reviews</span>
+											</div>
+											<svg class="kdm-gr-google-badge" viewBox="0 0 24 24" aria-hidden="true">
+												<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+												<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+												<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+												<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+											</svg>
+										</div>
+										<div class="kdm-gr-card-rating">
+											<div class="kdm-gr-stars">
+												<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+											</div>
+											<span class="kdm-gr-time">3 months ago</span>
+										</div>
+										<p class="kdm-gr-text">Our main requirement was genuine September and January intake leads for UK and Canada. They handled our Meta lead forms and WhatsApp follow-up integration neatly, and we saw a noticeable improvement in students picking up calls.</p>
+									</div>
+									<div class="kdm-gr-card-foot">
+										<span class="kdm-gr-date"><i class="fa fa-check-circle"></i> Envision Overseas</span>
+										<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-posted-link">
+											<span>Posted on Google</span> <i class="fa fa-angle-right"></i>
+										</a>
+									</div>
+								</div>
+
+								<!-- Review 6: Mr. Amrit Khungar (BNPS International) -->
+								<div class="kdm-gr-card">
+									<div>
+										<div class="kdm-gr-card-head">
+											<div class="kdm-gr-avatar grad-6">AK</div>
+											<div class="kdm-gr-user-info">
+												<h4 class="kdm-gr-user-name">Mr. Amrit Khungar</h4>
+												<span class="kdm-gr-user-meta">Director, BNPS International &middot; 2 reviews</span>
+											</div>
+											<svg class="kdm-gr-google-badge" viewBox="0 0 24 24" aria-hidden="true">
+												<path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+												<path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+												<path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+												<path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+											</svg>
+										</div>
+										<div class="kdm-gr-card-rating">
+											<div class="kdm-gr-stars">
+												<i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+											</div>
+											<span class="kdm-gr-time">1 month ago</span>
+										</div>
+										<p class="kdm-gr-text">Good experience working with the KDM team on our PAN India study abroad campaigns. Weekly reporting is transparent, and they focus on qualified student enquiries rather than just increasing raw lead numbers.</p>
+									</div>
+									<div class="kdm-gr-card-foot">
+										<span class="kdm-gr-date"><i class="fa fa-check-circle"></i> BNPS International</span>
+										<a href="https://maps.app.goo.gl/FUFB8vvFBRCeLjam7" target="_blank" rel="noopener noreferrer" class="kdm-gr-posted-link">
+											<span>Posted on Google</span> <i class="fa fa-angle-right"></i>
+										</a>
+									</div>
+								</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
 			<!-- 9. BOTTOM CALL TO ACTION STRIP -->
 			<section id="consultation-booking" class="container" style="margin-bottom: 40px;">
 				<div class="sa-consultation-cta" style="padding: 42px 28px; border-radius: 20px;">
