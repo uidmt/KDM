@@ -1840,8 +1840,8 @@
             <div class="lg-features-grid">
                 <div class="lg-feature-card">
                     <div class="lg-feature-icon"><i class="fa fa-shield-alt"></i></div>
-                    <h4>100% Policy-Compliant Creatives</h4>
-                    <p>Medical ad copy and before/after storytelling designed to pass Meta &amp; Google healthcare policies without account bans.</p>
+                    <h4>100% NMC &amp; Policy-Compliant Creatives</h4>
+                    <p>We strictly follow NMC guidelines alongside Meta &amp; Google healthcare policies so your clinic generates leads ethically without account bans.</p>
                 </div>
                 <div class="lg-feature-card">
                     <div class="lg-feature-icon"><i class="fa fa-filter"></i></div>
