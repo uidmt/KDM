@@ -1650,7 +1650,7 @@
                     <!-- 4 Phases Grid -->
                     <div class="kdm-process-v2-grid">
 
-                        <!-- Phase 1: Workshops -->
+                        <!-- Phase 1 -->
                         <div class="kdm-process-v2-card" data-progress="25">
                             <div class="kdm-process-v2-media">
                                 <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase1-workshop-poster.webp" data-autoplay="true">
@@ -1660,9 +1660,8 @@
                             <div class="kdm-process-v2-body">
                                 <div class="kdm-process-v2-step-row">
                                     <span class="kdm-process-v2-num">01</span>
-                                    <span class="kdm-process-v2-phase-tag">Phase 01 &bull; Discovery</span>
+                                    <h3 class="kdm-process-v2-phase-tag">Phase 01 <span>&bull; Discovery</span></h3>
                                 </div>
-                                <h3 class="kdm-process-v2-title">Workshops</h3>
                                 <ul class="kdm-process-v2-bullets">
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Business Analysis</li>
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Campaign Objective</li>
@@ -1672,7 +1671,7 @@
                             </div>
                         </div>
 
-                        <!-- Phase 2: Planning -->
+                        <!-- Phase 2 -->
                         <div class="kdm-process-v2-card" data-progress="50">
                             <div class="kdm-process-v2-media">
                                 <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase2-planning-poster.webp" data-autoplay="true">
@@ -1682,9 +1681,8 @@
                             <div class="kdm-process-v2-body">
                                 <div class="kdm-process-v2-step-row">
                                     <span class="kdm-process-v2-num">02</span>
-                                    <span class="kdm-process-v2-phase-tag">Phase 02 &bull; Strategy</span>
+                                    <h3 class="kdm-process-v2-phase-tag">Phase 02 <span>&bull; Strategy</span></h3>
                                 </div>
-                                <h3 class="kdm-process-v2-title">Planning</h3>
                                 <ul class="kdm-process-v2-bullets">
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Industry Research</li>
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Competitor Research</li>
@@ -1694,7 +1692,7 @@
                             </div>
                         </div>
 
-                        <!-- Phase 3: A/B Testing -->
+                        <!-- Phase 3 -->
                         <div class="kdm-process-v2-card" data-progress="75">
                             <div class="kdm-process-v2-media">
                                 <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase3-testing-poster.webp" data-autoplay="true">
@@ -1704,9 +1702,8 @@
                             <div class="kdm-process-v2-body">
                                 <div class="kdm-process-v2-step-row">
                                     <span class="kdm-process-v2-num">03</span>
-                                    <span class="kdm-process-v2-phase-tag">Phase 03 &bull; Experiments</span>
+                                    <h3 class="kdm-process-v2-phase-tag">Phase 03 <span>&bull; Experiments</span></h3>
                                 </div>
-                                <h3 class="kdm-process-v2-title">A/B Testing</h3>
                                 <ul class="kdm-process-v2-bullets">
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Experimenting with Ads</li>
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Content Variation</li>
@@ -1716,7 +1713,7 @@
                             </div>
                         </div>
 
-                        <!-- Phase 4: Execution -->
+                        <!-- Phase 4 -->
                         <div class="kdm-process-v2-card" data-progress="100">
                             <div class="kdm-process-v2-media">
                                 <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="videos/phase4-execution-poster.webp" data-autoplay="true">
@@ -1726,9 +1723,8 @@
                             <div class="kdm-process-v2-body">
                                 <div class="kdm-process-v2-step-row">
                                     <span class="kdm-process-v2-num">04</span>
-                                    <span class="kdm-process-v2-phase-tag">Phase 04 &bull; Scaling</span>
+                                    <h3 class="kdm-process-v2-phase-tag">Phase 04 <span>&bull; Scaling</span></h3>
                                 </div>
-                                <h3 class="kdm-process-v2-title">Execution</h3>
                                 <ul class="kdm-process-v2-bullets">
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Creating Campaign</li>
                                     <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Content Production</li>

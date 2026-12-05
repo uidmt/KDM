@@ -9860,17 +9860,19 @@ svg.kdm-ppc-svg-icon {
 .kdm-process-v2-step-row {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
+  gap: 11px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
 }
 
 .kdm-process-v2-num {
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   background: linear-gradient(135deg, #0088cc 0%, #0284c7 100%);
   color: #ffffff;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 800;
   display: inline-flex;
   align-items: center;
@@ -9880,11 +9882,16 @@ svg.kdm-ppc-svg-icon {
 }
 
 .kdm-process-v2-phase-tag {
-  font-size: 11px;
+  font-size: 15.5px;
   font-weight: 800;
-  color: #64748b;
-  text-transform: uppercase;
-  letter-spacing: 0.9px;
+  color: #0f172a;
+  letter-spacing: -0.1px;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.kdm-process-v2-phase-tag span {
+  color: #0088cc;
 }
 
 .kdm-process-v2-title {
