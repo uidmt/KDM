@@ -1768,6 +1768,110 @@
         </div>
     </section>
 
+    <!-- 4B. FOUR PHASES PROCESS SECTION (HAIR TRANSPLANT TAILORED) -->
+    <section class="kdm-process-v2-section">
+        <div class="container">
+            <div class="kdm-process-header">
+                <div class="kdm-process-light-badge">
+                    <i class="fa fa-cogs fa-solid fa-gears"></i> OUR PROVEN CLINIC SYSTEM
+                </div>
+                <h2 class="kdm-process-light-title">Four phases. <span class="kdm-process-blue-gradient">No surprises.</span></h2>
+                <p class="kdm-process-light-subtitle">
+                    Every hair transplant campaign runs on a transparent milestone plan, with weekly consultation reviews during execution. You always know what is live, what is next and what it delivers.
+                </p>
+            </div>
+
+            <div class="kdm-process-v2-grid">
+                <!-- Phase 1 -->
+                <div class="kdm-process-v2-card" data-progress="25">
+                    <div class="kdm-process-v2-media">
+                        <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="../videos/phase1-workshop-poster.webp" data-autoplay="true">
+                            <source src="../videos/phase1-workshop.mp4" type="video/mp4" />
+                        </video>
+                    </div>
+                    <div class="kdm-process-v2-body">
+                        <div class="kdm-process-v2-step-row">
+                            <span class="kdm-process-v2-num">01</span>
+                            <h3 class="kdm-process-v2-phase-tag">Phase 01 <span>&bull; Discovery</span></h3>
+                        </div>
+                        <ul class="kdm-process-v2-bullets">
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Clinic &amp; Competitor Audit</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> FUE / DHI / PRP Goal Mapping</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Target City &amp; Graft Pricing Fit</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Weekly Lead KPI Roadmap</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="kdm-process-v2-card" data-progress="50">
+                    <div class="kdm-process-v2-media">
+                        <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="../videos/phase2-planning-poster.webp" data-autoplay="true">
+                            <source src="../videos/phase2-planning.mp4" type="video/mp4" />
+                        </video>
+                    </div>
+                    <div class="kdm-process-v2-body">
+                        <div class="kdm-process-v2-step-row">
+                            <span class="kdm-process-v2-num">02</span>
+                            <h3 class="kdm-process-v2-phase-tag">Phase 02 <span>&bull; Strategy</span></h3>
+                        </div>
+                        <ul class="kdm-process-v2-bullets">
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Norwood Stage Audience Research</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Policy-Safe Creative Scripting</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Google, Meta &amp; GMB Channel Mix</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> WhatsApp Photo Funnel Design</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="kdm-process-v2-card" data-progress="75">
+                    <div class="kdm-process-v2-media">
+                        <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="../videos/phase3-testing-poster.webp" data-autoplay="true">
+                            <source src="../videos/phase3-testing.mp4" type="video/mp4" />
+                        </video>
+                    </div>
+                    <div class="kdm-process-v2-body">
+                        <div class="kdm-process-v2-step-row">
+                            <span class="kdm-process-v2-num">03</span>
+                            <h3 class="kdm-process-v2-phase-tag">Phase 03 <span>&bull; Experiments</span></h3>
+                        </div>
+                        <ul class="kdm-process-v2-bullets">
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Testing Surgeon Explainer Reels</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Graft Estimator Landing Tests</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Local SEO &amp; Map Pack Signals</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> CPL &amp; Lead Quality Filtering</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="kdm-process-v2-card" data-progress="100">
+                    <div class="kdm-process-v2-media">
+                        <video class="kdm-process-v2-video" muted loop playsinline preload="none" poster="../videos/phase4-execution-poster.webp" data-autoplay="true">
+                            <source src="../videos/phase4-execution.mp4" type="video/mp4" />
+                        </video>
+                    </div>
+                    <div class="kdm-process-v2-body">
+                        <div class="kdm-process-v2-step-row">
+                            <span class="kdm-process-v2-num">04</span>
+                            <h3 class="kdm-process-v2-phase-tag">Phase 04 <span>&bull; Scaling</span></h3>
+                        </div>
+                        <ul class="kdm-process-v2-bullets">
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Multi-City Campaign Scaling</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Automated WhatsApp Follow-Ups</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Consultation-to-Surgery ROAS</li>
+                            <li><i class="fa fa-check-circle fa-solid fa-circle-check"></i> Transparent Weekly Reporting</li>
+                        </ul>
+                        <div class="kdm-process-v2-roi-badge">
+                            <i class="fa fa-check fa-solid fa-check"></i> Maximum ROI Step
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 5. VERIFIED GOOGLE REVIEWS -->
     <section class="kdm-google-reviews-section lg-gbp-reviews" id="google-reviews">
         <div class="container">

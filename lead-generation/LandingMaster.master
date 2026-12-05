@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.css" />
     <link rel="stylesheet" href="../vendor/fontawesome/css/font-awesome.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <link rel="stylesheet" href="../css/home-custom.css?v=28.0" />
+    <link rel="stylesheet" href="../css/home-custom.css?v=29.0" />
     <link rel="stylesheet" href="../css/kdm-faq.css?v=25.0" />
 
     <style>
