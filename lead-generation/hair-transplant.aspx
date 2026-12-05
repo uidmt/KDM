@@ -848,7 +848,7 @@
                         We help Hair Transplant Clinics, Trichologists, and Aesthetic Surgeons generate high-intent FUE, FUT &amp; DHI patient consultations through Meta Ads, Google Ads and Local SEO.
                     </p>
                     <ul class="lg-hero-checks">
-                        <li><i class="fa fa-check-circle"></i> Experience with 50+ Hair Transplant &amp; Aesthetic Clinics</li>
+                        <li><i class="fa fa-check-circle"></i> Experience with 100+ Hair Transplant &amp; Aesthetic Clinics</li>
                         <li><i class="fa fa-check-circle"></i> Policy-Compliant FUE, DHI &amp; PRP Ad Funnels</li>
                         <li><i class="fa fa-check-circle"></i> Patient Lead Filtering &amp; WhatsApp Booking Automation</li>
                     </ul>
@@ -918,8 +918,8 @@
                 <div class="lg-stat-strip-item">
                     <div class="lg-stat-strip-icon"><i class="fa fa-user-md"></i></div>
                     <div>
-                        <div class="lg-stat-strip-num">50+</div>
-                        <div class="lg-stat-strip-lbl">Hair Transplant Clinics Scaled</div>
+                        <div class="lg-stat-strip-num">100+</div>
+                        <div class="lg-stat-strip-lbl">Hair Transplant Clinics Worked With</div>
                     </div>
                 </div>
                 <div class="lg-stat-strip-item">
@@ -952,10 +952,10 @@
 				<div class="container">
 					<div class="text-center" style="max-width: 900px; margin: 0 auto 30px auto;">
 						<div class="kdm-client-pill-badge">
-							<i class="fa fa-star" style="color: #f59e0b;"></i> TRUSTED BY 50+ HAIR TRANSPLANT &amp; AESTHETIC CLINICS
+							<i class="fa fa-star" style="color: #f59e0b;"></i> TRUSTED BY 100+ HAIR TRANSPLANT &amp; AESTHETIC CLINICS
 						</div>
 						<h2 class="kdm-client-main-title">
-							50+ Hair Transplant Clinics <span class="kdm-blue-gradient">We Have Worked With</span>
+							100+ Hair Transplant Clinics <span class="kdm-blue-gradient">We Have Worked With</span>
 						</h2>
 						<p class="kdm-client-subtitle">
 							From celebrity hair transplant surgeons and FUE/DHI chains to trichology &amp; PRP clinics across India, UAE &amp; UK &mdash; explore clinics scaling patient bookings with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
@@ -1413,32 +1413,6 @@
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/medispa.webp" alt="Medispa Hair Transplant Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Medispa Hair Transplant</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Metro cities &amp; NRI Medical Tourism for FUE &amp; FUT Hair Transplants
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-intent surgical hair restoration inquiries via Google Search, YouTube authority funnels &amp; Meta retargeting.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+380%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-36%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
 										<img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
 									</div>
 									<h3>QHT Hair Clinic</h3>
@@ -1465,48 +1439,22 @@
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/sareen-hair-clinic.webp" alt="Sareen Hair Clinic Logo" loading="lazy" decoding="async" />
+										<img src="../images/client/hair-cosmetic-surgeon/vlcc-hair-build.webp" alt="VLCC Hair Build Logo" loading="lazy" decoding="async" />
 									</div>
-									<h3>Sareen Hair Clinic</h3>
+									<h3>VLCC Hair Build</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Delhi NCR &amp; North India for FUE Hair Transplant &amp; PRP Therapy
+										<strong>Focus:</strong> Patient leads across PAN India centers for Non-Surgical &amp; Surgical Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Combined Google Local Map Pack dominance with high-intent Search PPC to cut cost per booked consultation.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled center-wise lead generation through structured Meta &amp; Google Search campaigns.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+310%</div>
+											<div class="lg-metric-val">+330%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-38%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>AdGro Hair Clinic</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Multi-city patient leads across South &amp; West India for Hair Regrowth &amp; Grafting
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Executed hyper-local Meta &amp; Google Ads per clinic branch with automated WhatsApp pre-qualification.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+350%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+42%</div>
+											<div class="lg-metric-val">+39%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1517,48 +1465,22 @@
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/cocoona.webp" alt="Cocoona Aesthetic Centre Logo" loading="lazy" decoding="async" />
+										<img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Dr. A's Clinic (Fuse Hair Transplant) Logo" loading="lazy" decoding="async" />
 									</div>
-									<h3>Cocoona Aesthetic Centre</h3>
+									<h3>Dr. A's Clinic (Fuse Hair Transplant)</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> High-ticket patient leads across India &amp; UAE (Dubai) for Hair Transplant &amp; Aesthetics
+										<strong>Focus:</strong> Patient leads from Delhi NCR, Mumbai &amp; UK/USA medical tourists for FUE &amp; Corrective Surgery
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted NRI &amp; HNI demographics with compliant video explainers and surgeon-led consultation funnels.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Precision keyword targeting and doctor-led video funnels for high-density FUE procedures.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+290%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-34%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Enhance Hair Clinics</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads across PAN India metro branches for Hair Transplant &amp; Scalp Micropigmentation
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Optimized Search &amp; PMax campaigns filtering out low-intent price shoppers to boost surgery walk-ins.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-35%</div>
+											<div class="lg-metric-val">-33%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+44%</div>
+											<div class="lg-metric-val">+45%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1595,23 +1517,179 @@
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Logo" loading="lazy" decoding="async" />
+										<img src="../images/client/hair-cosmetic-surgeon/scala-clinic.webp" alt="Scala Hair Clinic Logo" loading="lazy" decoding="async" />
 									</div>
-									<h3>Dr. Sanjay Parashar</h3>
+									<h3>Scala Hair Clinic</h3>
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads across UAE &amp; India for Celebrity Hair &amp; Plastic Surgery
+										<strong>Focus:</strong> Patient leads from Metro &amp; Tier 1 cities of India for Hair Transplant &amp; PRP Therapy
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">High-intent Search &amp; YouTube retargeting campaigns focused on premium aesthetic consultations.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Launched high-converting Meta lead forms and Google Search ads reducing cost per booked consultation.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+315%</div>
+											<div class="lg-metric-val">+340%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-32%</div>
+											<div class="lg-metric-val">-35%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Clinic Mumbai Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Cara Clinic Mumbai</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads from Mumbai &amp; Western India for Hair Transplant &amp; Aesthetic Procedures
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Hyper-local Google Map Pack dominance paired with Instagram Reels funnels for premium clinic walk-ins.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+305%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+43%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/cocoona.webp" alt="Cocoona Aesthetic Centre Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Cocoona Aesthetic Centre</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> High-ticket patient leads across India &amp; UAE (Dubai) for Hair Transplant &amp; Aesthetics
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted NRI &amp; HNI demographics with compliant video explainers and surgeon-led consultation funnels.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+290%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-34%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>AdGro Hair Clinic</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Multi-city patient leads across South &amp; West India for Hair Regrowth &amp; Grafting
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Executed hyper-local Meta &amp; Google Ads per clinic branch with automated WhatsApp pre-qualification.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+350%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+42%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/sareen-hair-clinic.webp" alt="Sareen Hair Clinic Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Sareen Hair Clinic</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads from Delhi NCR &amp; North India for FUE Hair Transplant &amp; PRP Therapy
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Combined Google Local Map Pack dominance with high-intent Search PPC to cut cost per booked consultation.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+310%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-38%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/medispa.webp" alt="Medispa Hair Transplant Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Medispa Hair Transplant</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads from Metro cities &amp; NRI Medical Tourism for FUE &amp; FUT Hair Transplants
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-intent surgical hair restoration inquiries via Google Search, YouTube authority funnels &amp; Meta retargeting.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+380%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-36%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Enhance Hair Clinics</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads across PAN India metro branches for Hair Transplant &amp; Scalp Micropigmentation
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Optimized Search &amp; PMax campaigns filtering out low-intent price shoppers to boost surgery walk-ins.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-35%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+44%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
@@ -1637,84 +1715,6 @@
 										</div>
 										<div class="lg-metric-pill">
 											<div class="lg-metric-val">+41%</div>
-											<div class="lg-metric-lbl">Conversion Rate</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/cliniq-hair-transplant.webp" alt="Cliniq Hair Transplant Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Cliniq Hair Transplant</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Metro cities for DHI &amp; Sapphire FUE Hair Transplants
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built policy-compliant Meta creatives and high-speed mobile landing pages to improve call pickup rates.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+285%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-37%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Fuse Hair Transplant</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Delhi NCR, Mumbai &amp; UK/USA medical tourists
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Precision keyword targeting for corrective &amp; high-density FUE procedures.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-33%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+45%</div>
-											<div class="lg-metric-lbl">Conversion Rate</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/vlcc-hair-build.webp" alt="VLCC Hair Build Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>VLCC Hair Build</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads across PAN India centers for Non-Surgical &amp; Surgical Hair Restoration
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled center-wise lead generation through structured Meta &amp; Google Search campaigns.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+330%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+39%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
