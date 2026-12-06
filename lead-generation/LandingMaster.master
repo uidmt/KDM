@@ -277,7 +277,7 @@
     <!-- Shared Scripts -->
     <script src="../vendor/jquery/jquery.js" defer></script>
     <script src="../vendor/bootstrap/bootstrap.js" defer></script>
-    <script src="../js/master-custom.js?v=5.0" defer></script>
+    <script src="../js/master-custom.js?v=6.0" defer></script>
     <script src="../js/kdm-faq.js?v=25.0" defer></script>
 </body>
 </html>

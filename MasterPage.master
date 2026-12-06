@@ -810,7 +810,7 @@
 <script src="js/kdm-header-component.js?v=3.0" defer></script>
 <script src="js/kdm-popup-component.js?v=2.0" defer></script>
 <script src="js/kdm-packages.js?v=3.0" defer></script>
-<script src="js/master-custom.js?v=5.0" defer></script>
+<script src="js/master-custom.js?v=6.0" defer></script>
 <script src="js/kdm-faq.js?v=25.0" defer></script>
 <script>
 	// Non-blocking lazy search engine loader (saves 378KB on critical pageload)

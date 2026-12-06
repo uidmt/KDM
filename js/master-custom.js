@@ -2,6 +2,20 @@
  * Master Page Custom JS
  */
 function openGlobalPopupForm(packageName) {
+    var lgModal = document.getElementById("lgPopupModal");
+    if (lgModal) {
+        lgModal.classList.add("open");
+        var lgInp = document.getElementById("lg_popup_name");
+        if (lgInp) setTimeout(function () { lgInp.focus(); }, 120);
+        return;
+    }
+    var saModal = document.getElementById("saPopupModal");
+    if (saModal) {
+        saModal.classList.add("open");
+        var saInp = document.getElementById("sa_popup_name");
+        if (saInp) setTimeout(function () { saInp.focus(); }, 120);
+        return;
+    }
     if (typeof openPackageModal === "function") {
         openPackageModal(packageName);
     } else {
@@ -23,6 +37,10 @@ function openGlobalPopupForm(packageName) {
 }
 
 function closeGlobalPopupForm() {
+    var lgModal = document.getElementById("lgPopupModal");
+    if (lgModal) lgModal.classList.remove("open");
+    var saModal = document.getElementById("saPopupModal");
+    if (saModal) saModal.classList.remove("open");
     if (typeof closePackageModal === "function") {
         closePackageModal();
     } else {
