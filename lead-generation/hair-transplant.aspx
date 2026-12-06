@@ -818,6 +818,52 @@
             border-radius: 12px;
             overflow: hidden;
             background: #020617;
+            cursor: pointer;
+        }
+
+        .lg-short-frame img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+
+        .lg-short-card:hover .lg-short-frame img {
+            transform: scale(1.03);
+        }
+
+        .lg-short-play-pill {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(56, 189, 248, 0.55);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            padding: 7px 14px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(6px);
+            transition: all 0.25s ease;
+            z-index: 2;
+        }
+
+        .lg-short-play-pill i {
+            color: #facc15;
+            font-size: 11px;
+        }
+
+        .lg-short-card:hover .lg-short-play-pill {
+            background: #0088cc;
+            border-color: #38bdf8;
+            transform: translateY(-2px);
         }
 
         .lg-short-frame iframe {
@@ -1958,23 +2004,27 @@
 
             <div class="lg-shorts-grid">
                 <div class="lg-short-card">
-                    <div class="lg-short-frame">
-                        <iframe src="https://www.youtube.com/embed/kumMaLjsstE?rel=0" title="Hair Transplant Lead Generation Strategy 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'kumMaLjsstE', 'Hair Transplant Lead Generation Strategy 1')">
+                        <img src="https://i.ytimg.com/vi/kumMaLjsstE/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 1" loading="lazy" decoding="async" />
+                        <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
                     </div>
                 </div>
                 <div class="lg-short-card">
-                    <div class="lg-short-frame">
-                        <iframe src="https://www.youtube.com/embed/Mbf36JcVRUo?rel=0" title="Hair Transplant Lead Generation Strategy 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'Mbf36JcVRUo', 'Hair Transplant Lead Generation Strategy 2')">
+                        <img src="https://i.ytimg.com/vi/Mbf36JcVRUo/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 2" loading="lazy" decoding="async" />
+                        <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
                     </div>
                 </div>
                 <div class="lg-short-card">
-                    <div class="lg-short-frame">
-                        <iframe src="https://www.youtube.com/embed/pHqMzbsAhzQ?rel=0" title="Hair Transplant Lead Generation Strategy 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'pHqMzbsAhzQ', 'Hair Transplant Lead Generation Strategy 3')">
+                        <img src="https://i.ytimg.com/vi/pHqMzbsAhzQ/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 3" loading="lazy" decoding="async" />
+                        <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
                     </div>
                 </div>
                 <div class="lg-short-card">
-                    <div class="lg-short-frame">
-                        <iframe src="https://www.youtube.com/embed/i-73UIgFwr8?rel=0" title="Hair Transplant Lead Generation Strategy 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'i-73UIgFwr8', 'Hair Transplant Lead Generation Strategy 4')">
+                        <img src="https://i.ytimg.com/vi/i-73UIgFwr8/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 4" loading="lazy" decoding="async" />
+                        <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
                     </div>
                 </div>
             </div>
@@ -2203,6 +2253,12 @@
         if (lgSliderIdx < 0) lgSliderIdx = 0;
         if (lgSliderIdx > maxIdx) lgSliderIdx = maxIdx;
         track.style.transform = 'translateX(-' + (lgSliderIdx * cardWidth) + 'px)';
+    }
+
+    function playLgShort(el, videoId, title) {
+        if (!el || el.getAttribute('data-playing') === 'true') return;
+        el.setAttribute('data-playing', 'true');
+        el.innerHTML = '<iframe src="https://www.youtube.com/embed/' + videoId + '?autoplay=1&rel=0" title="' + title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>';
     }
 
     function openLgPopupForm() {
