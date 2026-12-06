@@ -1103,7 +1103,7 @@
 						</p>
 					</div>
 
-										<div class="kdm-client-marquee-wrapper">
+															<div class="kdm-client-marquee-wrapper">
 						<div class="kdm-client-marquee-track kdm-marquee-left">
               <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
@@ -1202,6 +1202,12 @@
                   </div>
                   <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
                 </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Aesthetic Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Eterna Aesthetic Clinic</span>
+                </div>
               </div>
               <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
@@ -1300,16 +1306,16 @@
                   </div>
                   <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
                 </div>
-              </div>
-						</div>
-						<div class="kdm-client-marquee-track kdm-marquee-right">
-              <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Aesthetic Clinic Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Eterna Aesthetic Clinic</span>
                 </div>
+              </div>
+						</div>
+						<div class="kdm-client-marquee-track kdm-marquee-right">
+              <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant Logo" loading="lazy" decoding="async" />
@@ -1351,6 +1357,18 @@
                     <img src="../images/client/hair-cosmetic-surgeon/medispa.webp" alt="Medispa Hair Transplant Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Medispa Hair Transplant</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/MYB%20Aesthetics.webp" alt="MYB Aesthetics Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">MYB Aesthetics</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/Pearl%20Aesthetic.webp" alt="Pearl Aesthetic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Pearl Aesthetic</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
@@ -1410,12 +1428,6 @@
               <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Aesthetic Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Eterna Aesthetic Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Fuse Hair Transplant</span>
@@ -1455,6 +1467,18 @@
                     <img src="../images/client/hair-cosmetic-surgeon/medispa.webp" alt="Medispa Hair Transplant Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Medispa Hair Transplant</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/MYB%20Aesthetics.webp" alt="MYB Aesthetics Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">MYB Aesthetics</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/Pearl%20Aesthetic.webp" alt="Pearl Aesthetic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Pearl Aesthetic</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">

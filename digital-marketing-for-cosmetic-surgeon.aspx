@@ -273,7 +273,7 @@
         </div>
       </div>
 
-                        <!-- ===== 1B. KDM-IND-CLIENTS-SHOWCASE: INDUSTRY CLIENTS SHOWCASE SECTION ===== -->
+                              <!-- ===== 1B. KDM-IND-CLIENTS-SHOWCASE: INDUSTRY CLIENTS SHOWCASE SECTION ===== -->
       <section class="kdm-industry-clients-section">
         <div class="container">
           <div class="text-center" style="max-width: 900px; margin: 0 auto 35px auto;">
@@ -292,7 +292,7 @@
           <div class="kdm-client-marquee-wrapper">
             <!-- Row 1: Left Scroll -->
             <div class="kdm-client-marquee-track kdm-marquee-left">
-              <div class="kdm-client-marquee-group" style="animation-duration: 30s;">
+              <div class="kdm-client-marquee-group" style="animation-duration: 32s;">
                 
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -396,124 +396,130 @@
           </div>
           <span class="kdm-client-marquee-name">Eterna Hair & Aesthetic Clinic (EVA)</span>
         </div>
-              </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 30s;">
-                
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AdGro Hair Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/age-hair-transplant.webp" alt="AGE Hair Transplant Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AGE Hair Transplant Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/aishh.webp" alt="AISHH Hair & Aesthetic Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">AISHH Hair & Aesthetic Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/auqual-logo.webp" alt="Auqual Hair & Aesthetics Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Auqual Hair & Aesthetics</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Hair & Aesthetic Clinic (Mumbai) Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Cara Hair & Aesthetic Clinic (Mumbai)</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/chavan-cosmetic-clinic.webp" alt="Chavan Hair & Aesthetic Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Chavan Hair & Aesthetic Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/city-clinic.webp" alt="City Hair & Skin Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">City Hair & Skin Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/cliniq-hair-transplant.webp" alt="Cliniq Hair Transplant Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Cliniq Hair Transplant</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/cocoona.webp" alt="Cocoona Hair & Aesthetic Centre Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Cocoona Hair & Aesthetic Centre</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Sheth Hair Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">DNCC - Dr. Nishita Sheth Hair Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/dr-compass.webp" alt="Dr. Compass Hair Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Dr. Compass Hair Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/drgcgautamchaoudhary.webp" alt="Dr. Gautam Choudhary Hair Clinic Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Dr. Gautam Choudhary Hair Clinic</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/drgirishsharma%20karnal.webp" alt="Dr. Girish Sharma Hair Transplant (Karnal) Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Dr. Girish Sharma Hair Transplant (Karnal)</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Hair Transplant Surgeon Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Dr. P.K. Talwar Hair Transplant Surgeon</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Hair & Plastic Surgeon Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Dr. Sanjay Parashar Hair & Plastic Surgeon</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
-        </div>
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Hair & Aesthetic Clinic (EVA) Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Eterna Hair & Aesthetic Clinic (EVA)</span>
-        </div>
-              </div>
-            </div>
-
-            <!-- Row 2: Right Scroll -->
-            <div class="kdm-client-marquee-track kdm-marquee-right">
-              <div class="kdm-client-marquee-group" style="animation-duration: 28s;">
-                
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
             <img src="images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant (Dr. A's) Logo" loading="lazy" decoding="async" />
           </div>
           <span class="kdm-client-marquee-name">Fuse Hair Transplant (Dr. A's)</span>
         </div>
+              </div>
+              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 32s;">
+                
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AdGro Hair Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/age-hair-transplant.webp" alt="AGE Hair Transplant Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AGE Hair Transplant Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/aishh.webp" alt="AISHH Hair & Aesthetic Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">AISHH Hair & Aesthetic Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/auqual-logo.webp" alt="Auqual Hair & Aesthetics Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Auqual Hair & Aesthetics</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Hair & Aesthetic Clinic (Mumbai) Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Cara Hair & Aesthetic Clinic (Mumbai)</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/chavan-cosmetic-clinic.webp" alt="Chavan Hair & Aesthetic Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Chavan Hair & Aesthetic Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/city-clinic.webp" alt="City Hair & Skin Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">City Hair & Skin Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/cliniq-hair-transplant.webp" alt="Cliniq Hair Transplant Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Cliniq Hair Transplant</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/cocoona.webp" alt="Cocoona Hair & Aesthetic Centre Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Cocoona Hair & Aesthetic Centre</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Sheth Hair Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">DNCC - Dr. Nishita Sheth Hair Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/dr-compass.webp" alt="Dr. Compass Hair Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Dr. Compass Hair Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/drgcgautamchaoudhary.webp" alt="Dr. Gautam Choudhary Hair Clinic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Dr. Gautam Choudhary Hair Clinic</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/drgirishsharma%20karnal.webp" alt="Dr. Girish Sharma Hair Transplant (Karnal) Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Dr. Girish Sharma Hair Transplant (Karnal)</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Hair Transplant Surgeon Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Dr. P.K. Talwar Hair Transplant Surgeon</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Hair & Plastic Surgeon Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Dr. Sanjay Parashar Hair & Plastic Surgeon</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Hair & Aesthetic Clinic (EVA) Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Eterna Hair & Aesthetic Clinic (EVA)</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant (Dr. A's) Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Fuse Hair Transplant (Dr. A's)</span>
+        </div>
+              </div>
+            </div>
+
+            <!-- Row 2: Right Scroll -->
+            <div class="kdm-client-marquee-track kdm-marquee-right">
+              <div class="kdm-client-marquee-group" style="animation-duration: 30s;">
+                
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
             <img src="images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="Hairtransplant Success Stories Logo" loading="lazy" decoding="async" />
@@ -549,6 +555,18 @@
             <img src="images/client/hair-cosmetic-surgeon/medispa.webp" alt="Medispa Hair Transplant Centre Logo" loading="lazy" decoding="async" />
           </div>
           <span class="kdm-client-marquee-name">Medispa Hair Transplant Centre</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/MYB%20Aesthetics.webp" alt="MYB Aesthetics Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">MYB Aesthetics</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/Pearl%20Aesthetic.webp" alt="Pearl Aesthetic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Pearl Aesthetic</span>
         </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -605,14 +623,8 @@
           <span class="kdm-client-marquee-name">VLCC Hair Build</span>
         </div>
               </div>
-              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 28s;">
+              <div class="kdm-client-marquee-group" aria-hidden="true" style="animation-duration: 30s;">
                 
-        <div class="kdm-client-marquee-item">
-          <div class="kdm-client-marquee-img-wrap">
-            <img src="images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant (Dr. A's) Logo" loading="lazy" decoding="async" />
-          </div>
-          <span class="kdm-client-marquee-name">Fuse Hair Transplant (Dr. A's)</span>
-        </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
             <img src="images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="Hairtransplant Success Stories Logo" loading="lazy" decoding="async" />
@@ -648,6 +660,18 @@
             <img src="images/client/hair-cosmetic-surgeon/medispa.webp" alt="Medispa Hair Transplant Centre Logo" loading="lazy" decoding="async" />
           </div>
           <span class="kdm-client-marquee-name">Medispa Hair Transplant Centre</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/MYB%20Aesthetics.webp" alt="MYB Aesthetics Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">MYB Aesthetics</span>
+        </div>
+        <div class="kdm-client-marquee-item">
+          <div class="kdm-client-marquee-img-wrap">
+            <img src="images/client/hair-cosmetic-surgeon/Pearl%20Aesthetic.webp" alt="Pearl Aesthetic Logo" loading="lazy" decoding="async" />
+          </div>
+          <span class="kdm-client-marquee-name">Pearl Aesthetic</span>
         </div>
         <div class="kdm-client-marquee-item">
           <div class="kdm-client-marquee-img-wrap">
@@ -714,7 +738,7 @@
             <button type="button" class="kdm-client-search-clear" id="kdmIndustrySearchClear" onclick="clearIndustryClientSearch()" title="Clear Search"><i class="fa fa-times"></i></button>
           </div>
 
-          <!-- 33 Client Logos Responsive Grid (Strict A to Z) -->
+          <!-- 35 Client Logos Responsive Grid (Strict A to Z) -->
           <div class="kdm-industry-clients-grid" id="kdmIndustryClientsGrid">
             
         <div class="kdm-industry-client-card" data-name="adgro hair clinic">
@@ -955,6 +979,26 @@
             <span class="kdm-client-badge kdm-cat-surgery">Cosmetic Surgery & Hair Clinic</span>
             <h4 class="kdm-industry-client-title">Medispa Hair Transplant Centre</h4>
             <p class="kdm-industry-client-desc">Natural Hairline Crafting & Cosmetic Scalp Surgery</p>
+          </div>
+        </div>
+        <div class="kdm-industry-client-card" data-name="myb aesthetics">
+          <div class="kdm-industry-client-logo-box">
+            <img src="images/client/hair-cosmetic-surgeon/MYB%20Aesthetics.webp" alt="MYB Aesthetics Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
+          </div>
+          <div class="kdm-industry-client-info">
+            <span class="kdm-client-badge kdm-cat-surgery">Cosmetic Surgery Client</span>
+            <h4 class="kdm-industry-client-title">MYB Aesthetics</h4>
+            <p class="kdm-industry-client-desc">Verified Cosmetic & Plastic Surgery Clinic</p>
+          </div>
+        </div>
+        <div class="kdm-industry-client-card" data-name="pearl aesthetic">
+          <div class="kdm-industry-client-logo-box">
+            <img src="images/client/hair-cosmetic-surgeon/Pearl%20Aesthetic.webp" alt="Pearl Aesthetic Logo" class="kdm-industry-client-img" loading="lazy" decoding="async" />
+          </div>
+          <div class="kdm-industry-client-info">
+            <span class="kdm-client-badge kdm-cat-surgery">Cosmetic Surgery Client</span>
+            <h4 class="kdm-industry-client-title">Pearl Aesthetic</h4>
+            <p class="kdm-industry-client-desc">Verified Cosmetic & Plastic Surgery Clinic</p>
           </div>
         </div>
         <div class="kdm-industry-client-card" data-name="procerus hair & skin clinic">
