@@ -768,6 +768,81 @@
             line-height: 1.48 !important;
         }
 
+        /* Hair Transplant YouTube Shorts Section */
+        .lg-shorts-section {
+            padding: 62px 0;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%);
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .lg-shorts-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.45);
+            color: #38bdf8;
+            font-size: 12px;
+            font-weight: 800;
+            padding: 6px 16px;
+            border-radius: 30px;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .lg-shorts-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .lg-short-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 16px;
+            padding: 10px;
+            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+            transition: transform 0.28s ease, border-color 0.28s ease;
+        }
+
+        .lg-short-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .lg-short-frame {
+            position: relative;
+            width: 100%;
+            padding-bottom: 177.77%;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #020617;
+        }
+
+        .lg-short-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        @media (max-width: 991px) {
+            .lg-shorts-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .lg-shorts-grid {
+                grid-template-columns: 1fr;
+                max-width: 340px;
+                margin: 0 auto;
+            }
+        }
+
         @media (max-width: 1199px) {
             .lg-challenges-grid {
                 grid-template-columns: repeat(3, 1fr);
@@ -1868,6 +1943,46 @@
                     <h4>Transparent Weekly ROI Reporting</h4>
                     <p>Track exact cost per consultation, walk-in rate, and surgery ROAS with dedicated account managers.</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4C. HAIR TRANSPLANT GROWTH INSIGHTS & VIDEO SHORTS -->
+    <section class="lg-shorts-section" id="clinic-video-insights">
+        <div class="container">
+            <div class="lg-title-center" style="margin-bottom: 34px;">
+                <span class="lg-shorts-badge"><i class="fab fa-youtube"></i> Clinic Growth Insights &amp; Ad Strategies</span>
+                <h2 style="color: #ffffff;">Watch How We Scale <span style="color: #facc15;">Hair Transplant Patient Bookings</span></h2>
+                <p style="color: #e0f2fe; max-width: 720px; margin: 0 auto;">Informative breakdowns, NMC-compliant ad strategies, and proven patient lead generation frameworks directly from Gaurav Dubey.</p>
+            </div>
+
+            <div class="lg-shorts-grid">
+                <div class="lg-short-card">
+                    <div class="lg-short-frame">
+                        <iframe src="https://www.youtube.com/embed/kumMaLjsstE?rel=0" title="Hair Transplant Lead Generation Strategy 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+                <div class="lg-short-card">
+                    <div class="lg-short-frame">
+                        <iframe src="https://www.youtube.com/embed/Mbf36JcVRUo?rel=0" title="Hair Transplant Lead Generation Strategy 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+                <div class="lg-short-card">
+                    <div class="lg-short-frame">
+                        <iframe src="https://www.youtube.com/embed/pHqMzbsAhzQ?rel=0" title="Hair Transplant Lead Generation Strategy 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+                <div class="lg-short-card">
+                    <div class="lg-short-frame">
+                        <iframe src="https://www.youtube.com/embed/i-73UIgFwr8?rel=0" title="Hair Transplant Lead Generation Strategy 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-hero-btn-yellow">
+                    Get Free Clinic Growth Strategy <i class="fa fa-arrow-right"></i>
+                </a>
             </div>
         </div>
     </section>
