@@ -1103,7 +1103,7 @@
 						</p>
 					</div>
 
-					<div class="kdm-client-marquee-wrapper">
+										<div class="kdm-client-marquee-wrapper">
 						<div class="kdm-client-marquee-track kdm-marquee-left">
               <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
@@ -1318,6 +1318,12 @@
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">HairTransplant Success Stories</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/heal24.webp" alt="Heal24 Hair Clinic Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Heal24 Hair Clinic</span>
@@ -1413,6 +1419,12 @@
                     <img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Hair Transplant Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Fuse Hair Transplant</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">HairTransplant Success Stories</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
@@ -1623,6 +1635,32 @@
 										<div class="lg-metric-pill">
 											<div class="lg-metric-val">+31%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>HairTransplant Success Stories</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads across PAN India &amp; Tier 1/2 cities for Hair Transplant &amp; Hair Restoration
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built patient-journey video storytelling and NMC-safe Meta lead funnels with WhatsApp consultation scheduling.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+102%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-29%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
