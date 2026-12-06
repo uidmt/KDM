@@ -874,6 +874,26 @@
             border: none;
         }
 
+        .lg-short-caption {
+            padding: 12px 6px 4px;
+            text-align: left;
+        }
+
+        .lg-short-caption h4 {
+            font-size: 14.5px;
+            font-weight: 800;
+            color: #ffffff;
+            margin: 0 0 4px 0;
+            line-height: 1.35;
+        }
+
+        .lg-short-caption p {
+            font-size: 12.5px;
+            color: #cbd5e1;
+            margin: 0;
+            line-height: 1.4;
+        }
+
         @media (max-width: 991px) {
             .lg-shorts-grid {
                 grid-template-columns: repeat(2, 1fr);
@@ -2004,27 +2024,43 @@
 
             <div class="lg-shorts-grid">
                 <div class="lg-short-card">
-                    <div class="lg-short-frame" onclick="playLgShort(this, 'kumMaLjsstE', 'Hair Transplant Lead Generation Strategy 1')">
-                        <img src="https://i.ytimg.com/vi/kumMaLjsstE/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 1" loading="lazy" decoding="async" />
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'kumMaLjsstE', 'Why Running Ads Alone Is Not Enough')">
+                        <img src="https://i.ytimg.com/vi/kumMaLjsstE/oar2.jpg" alt="Why Running Ads Alone Is Not Enough" loading="lazy" decoding="async" />
                         <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
+                    </div>
+                    <div class="lg-short-caption">
+                        <h4>Why Running Ads Alone Isn&rsquo;t Enough</h4>
+                        <p>How Hair Transplant clinics build trust before the consultation.</p>
                     </div>
                 </div>
                 <div class="lg-short-card">
-                    <div class="lg-short-frame" onclick="playLgShort(this, 'Mbf36JcVRUo', 'Hair Transplant Lead Generation Strategy 2')">
-                        <img src="https://i.ytimg.com/vi/Mbf36JcVRUo/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 2" loading="lazy" decoding="async" />
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'Mbf36JcVRUo', 'Fix Hair Transplant Lead Flow Under NMC Guidelines')">
+                        <img src="https://i.ytimg.com/vi/Mbf36JcVRUo/oar2.jpg" alt="Fix Hair Transplant Lead Flow Under NMC Guidelines" loading="lazy" decoding="async" />
                         <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
+                    </div>
+                    <div class="lg-short-caption">
+                        <h4>NMC-Compliant Lead Generation Flow</h4>
+                        <p>Scale patient enquiries safely without ad account bans.</p>
                     </div>
                 </div>
                 <div class="lg-short-card">
-                    <div class="lg-short-frame" onclick="playLgShort(this, 'pHqMzbsAhzQ', 'Hair Transplant Lead Generation Strategy 3')">
-                        <img src="https://i.ytimg.com/vi/pHqMzbsAhzQ/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 3" loading="lazy" decoding="async" />
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'pHqMzbsAhzQ', 'Getting Leads But Why No Sales?')">
+                        <img src="https://i.ytimg.com/vi/pHqMzbsAhzQ/oar2.jpg" alt="Getting Leads But Why No Sales?" loading="lazy" decoding="async" />
                         <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
+                    </div>
+                    <div class="lg-short-caption">
+                        <h4>Getting Leads, But No Bookings?</h4>
+                        <p>Fix lead qualification &amp; counselor follow-up leaks fast.</p>
                     </div>
                 </div>
                 <div class="lg-short-card">
-                    <div class="lg-short-frame" onclick="playLgShort(this, 'i-73UIgFwr8', 'Hair Transplant Lead Generation Strategy 4')">
-                        <img src="https://i.ytimg.com/vi/i-73UIgFwr8/oar2.jpg" alt="Hair Transplant Lead Generation Strategy 4" loading="lazy" decoding="async" />
+                    <div class="lg-short-frame" onclick="playLgShort(this, 'i-73UIgFwr8', 'Meta Ads vs Google Ads for Hair Transplant Clinics')">
+                        <img src="https://i.ytimg.com/vi/i-73UIgFwr8/oar2.jpg" alt="Meta Ads vs Google Ads for Hair Transplant Clinics" loading="lazy" decoding="async" />
                         <span class="lg-short-play-pill"><i class="fa fa-play"></i> Watch Video</span>
+                    </div>
+                    <div class="lg-short-caption">
+                        <h4>Meta Ads vs. Google Ads for Clinics</h4>
+                        <p>How to balance high-intent search &amp; social lead funnels.</p>
                     </div>
                 </div>
             </div>
