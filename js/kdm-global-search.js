@@ -2444,7 +2444,7 @@
   },
   {
     "t": "Study Abroad Consultant Lead Generation Services",
-    "u": "https://www.kingofdigitalmarketing.com/study-abroad-consultant-lead-generation.aspx",
+    "u": "https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant-lead-generation.aspx",
     "c": "Service",
     "d": "Acquire high-intent verified student leads for your study abroad & MBBS consultancy. Scalable leads for UK, USA, Canada, Austra...",
     "k": "study abroad consultant lead generation study abroad lead generation, overseas education lead generation, study abroad consultant marketing, student leads for visa consultants, mbbs abroad l"
