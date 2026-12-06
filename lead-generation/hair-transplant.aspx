@@ -1540,16 +1540,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads across PAN India &amp; Tier 1/2 cities for Hair Transplant &amp; Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built graft-calculator landing pages and Meta Reels lead funnels generating consistent daily surgery bookings.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Refined Meta lead form qualification and Google Search city targeting to filter out low-budget inquiries and boost serious consultations.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+420%</div>
+											<div class="lg-metric-val">+115%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+46%</div>
+											<div class="lg-metric-val">+28%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1566,16 +1566,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads across PAN India centers for Non-Surgical &amp; Surgical Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled center-wise lead generation through structured Meta &amp; Google Search campaigns.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Restructured center-wise ad sets with localized radius targeting and weekly lead quality audits across major metro clinics.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+330%</div>
+											<div class="lg-metric-val">+85%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+39%</div>
+											<div class="lg-metric-val">+22%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1592,16 +1592,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Delhi NCR, Mumbai &amp; UK/USA medical tourists for Hair Transplant &amp; Corrective Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Precision keyword targeting and doctor-led video funnels for Hair Transplant &amp; Hair Restoration procedures.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Focused Google Search on high-intent procedure keywords paired with surgeon explainer videos to improve consultation show-up rates.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-33%</div>
+											<div class="lg-metric-val">-26%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+45%</div>
+											<div class="lg-metric-val">+31%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1618,16 +1618,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Delhi NCR &amp; NRI patients for Hair &amp; Cosmetic Surgery
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Full-funnel Google Search, Local SEO &amp; reputation building driving steady high-trust surgical bookings.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Combined Google Local Map Pack optimization with search campaigns for South Delhi, driving steady appointment bookings.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+275%</div>
+											<div class="lg-metric-val">+78%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+49%</div>
+											<div class="lg-metric-val">+29%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1644,16 +1644,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Metro &amp; Tier 1 cities of India for Hair Transplant &amp; Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Launched high-converting Meta lead forms and Google Search ads reducing cost per booked consultation.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Replaced broad ad targeting with NMC-compliant educational creatives and WhatsApp callback automation to reduce wasted spend.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+340%</div>
+											<div class="lg-metric-val">+95%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-35%</div>
+											<div class="lg-metric-val">-28%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
@@ -1670,16 +1670,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Mumbai &amp; Western India for Hair Transplant &amp; Aesthetic Procedures
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Hyper-local Google Map Pack dominance paired with Instagram Reels funnels for premium clinic walk-ins.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built hyper-local Google Map Pack visibility and Mumbai-focused Instagram Reels funnels for consistent clinic walk-ins.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+305%</div>
+											<div class="lg-metric-val">+88%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+43%</div>
+											<div class="lg-metric-val">+24%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1696,16 +1696,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> High-ticket patient leads across India &amp; UAE (Dubai) for Hair Transplant &amp; Aesthetics
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted NRI &amp; HNI demographics with compliant video explainers and surgeon-led consultation funnels.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Targeted UAE &amp; metro India audiences using bilingual/English doctor trust videos and pre-consultation screening.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+290%</div>
+											<div class="lg-metric-val">+72%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-34%</div>
+											<div class="lg-metric-val">-24%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
@@ -1722,16 +1722,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Multi-city patient leads across South &amp; West India for Hair Regrowth &amp; Grafting
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Executed hyper-local Meta &amp; Google Ads per clinic branch with automated WhatsApp pre-qualification.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Implemented branch-level Meta &amp; Google Ads with automated WhatsApp scalp-photo collection before counselor calls.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+350%</div>
+											<div class="lg-metric-val">+110%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+42%</div>
+											<div class="lg-metric-val">+26%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1748,16 +1748,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Delhi NCR &amp; North India for Hair Transplant &amp; Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Combined Google Local Map Pack dominance with high-intent Search PPC to cut cost per booked consultation.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Aligned Google Search negative keyword lists and NMC-safe Meta creatives to lower cost per booked clinic visit.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+310%</div>
+											<div class="lg-metric-val">+92%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-38%</div>
+											<div class="lg-metric-val">-31%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
@@ -1774,16 +1774,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Metro cities &amp; NRI Medical Tourism for Hair Transplant &amp; Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-intent surgical hair restoration inquiries via Google Search, YouTube authority funnels &amp; Meta retargeting.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built YouTube surgeon authority retargeting alongside Google Search campaigns for outstation and NRI consultation bookings.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+380%</div>
+											<div class="lg-metric-val">+105%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-36%</div>
+											<div class="lg-metric-val">-27%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 									</div>
@@ -1800,16 +1800,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads across PAN India metro branches for Hair Transplant &amp; Scalp Micropigmentation
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Optimized Search &amp; PMax campaigns filtering out low-intent price shoppers to boost surgery walk-ins.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Filtered out price-only clicks using multi-step qualification questions, improving counselor call pickup and walk-in ratio.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-35%</div>
+											<div class="lg-metric-val">-25%</div>
 											<div class="lg-metric-lbl">CPL Reduction</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+44%</div>
+											<div class="lg-metric-val">+27%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
@@ -1826,16 +1826,16 @@
 									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
 										<strong>Focus:</strong> Patient leads from Tier 1 &amp; 2 cities of India for Hair Transplant, Beard &amp; Hair Restoration
 									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Launched city-targeted Meta lead forms with instant WhatsApp callback automation.</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Set up regional language Meta video ads and instant WhatsApp follow-ups to keep consultation slots consistently filled.</p>
 								</div>
 								<div>
 									<div class="lg-case-metrics">
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+340%</div>
+											<div class="lg-metric-val">+98%</div>
 											<div class="lg-metric-lbl">Qualified Leads</div>
 										</div>
 										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+41%</div>
+											<div class="lg-metric-val">+23%</div>
 											<div class="lg-metric-lbl">Conversion Rate</div>
 										</div>
 									</div>
