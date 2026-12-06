@@ -1,4 +1,4 @@
-<%@ Page Language="C#" MasterPageFile="~/lead-generation/LandingMaster.master" AutoEventWireup="true" CodeFile="study-abroad-consultant-lead-generation.aspx.cs" Inherits="LeadGenStudyAbroad" %>
+<%@ Page Language="C#" MasterPageFile="~/lead-generation/LandingMaster.master" AutoEventWireup="true" CodeFile="study-abroad-consultant.aspx.cs" Inherits="LeadGenStudyAbroad" %>
 
 	<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
 <!-- SEO Meta Tags -->
@@ -8,7 +8,7 @@
 		<meta name="description"
 			content="Acquire high-intent verified student leads for your study abroad & MBBS consultancy. Scalable leads for UK, USA, Canada, Australia, Germany, Russia, Uzbekistan, Kazakhstan & Europe. Book a free strategy call today!">
 		<link rel="canonical"
-			href="https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant-lead-generation.aspx" />
+			href="https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant.aspx" />
 
 		<!-- OpenGraph Meta Tags -->
 		<meta property="og:title" content="Study Abroad Consultant Lead Generation Services | Scalable Student Leads">
@@ -17,7 +17,7 @@
 		<meta property="og:image"
 			content="https://www.kingofdigitalmarketing.com/images/thumbnail/digital%20marketing%20For%20study%20abroad%20consultant.jpg">
 		<meta property="og:url"
-			content="https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant-lead-generation.aspx">
+			content="https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant.aspx">
 		<meta property="og:type" content="website" />
 
 		<!-- FontAwesome CSS -->
@@ -43,7 +43,7 @@
 	  "@type": "ProfessionalService",
 	  "name": "Study Abroad Consultant Lead Generation Services - King of Digital Marketing",
 	  "image": "https://www.kingofdigitalmarketing.com/images/thumbnail/digital%20marketing%20For%20study%20abroad%20consultant.jpg",
-	  "url": "https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant-lead-generation.aspx",
+	  "url": "https://www.kingofdigitalmarketing.com/lead-generation/study-abroad-consultant.aspx",
 	  "telephone": "+919555696058",
 	  "priceRange": "$$$",
 	  "address": {
@@ -1711,7 +1711,7 @@
 									<h3>Get Your Free Study Abroad Marketing Strategy</h3>
 									<p>Fill the details and our team will get in touch to discuss a growth plan for your consultancy.</p>
 								</div>
-								<form id="saHeroForm" method="post" action="study-abroad-consultant-lead-generation.aspx">
+								<form id="saHeroForm" method="post" action="study-abroad-consultant.aspx">
 									<input type="text" name="sa_honey" value="" style="display:none !important;" tabindex="-1" autocomplete="off" />
 
 									<div class="sa-hero-input-group">
@@ -3486,7 +3486,7 @@
 							<h3>Get Your Free Study Abroad Marketing Strategy</h3>
 							<p>Fill the details and our team will get in touch to discuss a growth plan for your consultancy.</p>
 						</div>
-						<form id="saPopupForm" method="post" action="study-abroad-consultant-lead-generation.aspx">
+						<form id="saPopupForm" method="post" action="study-abroad-consultant.aspx">
 							<input type="text" name="sa_honey" value="" style="display:none !important;" tabindex="-1" autocomplete="off" />
 
 							<div class="sa-hero-input-group">

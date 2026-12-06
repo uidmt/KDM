@@ -57,7 +57,7 @@ public partial class LeadGenStudyAbroad : System.Web.UI.Page
                 mail.Body = "<html><body><table width='80%'><tr><td><hr color='#1d4ed8' size='5' />" +
                             "<table width='100%'><tr><td align='left'><h1>kingofdigitalmarketing.com</h1></td></tr></table>" +
                             "<hr color='#facc15' size='2' />" +
-                            "<b>Source Page:</b> Study Abroad Consultant Lead Generation (/lead-generation/study-abroad-consultant-lead-generation.aspx)<br /><br />" +
+                            "<b>Source Page:</b> Study Abroad Consultant Lead Generation (/lead-generation/study-abroad-consultant.aspx)<br /><br />" +
                             "<b>Name:</b> " + HttpUtility.HtmlEncode(name) + "<br /><br />" +
                             "<b>Email ID:</b> " + HttpUtility.HtmlEncode(email) + "<br /><br />" +
                             "<b>Phone / WhatsApp:</b> " + HttpUtility.HtmlEncode(fullPhone) + "<br /><br />" +
