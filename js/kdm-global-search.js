@@ -2450,6 +2450,13 @@
     "k": "study abroad consultant lead generation study abroad lead generation, overseas education lead generation, study abroad consultant marketing, student leads for visa consultants, mbbs abroad l"
   },
   {
+    "t": "Astrology, Numerology, Tarot & Vastu Lead Generation Services",
+    "u": "https://www.kingofdigitalmarketing.com/lead-generation/astrology.aspx",
+    "c": "Service",
+    "d": "High-intent paid consultation leads for Astrologers, Numerologists, Tarot Card Readers & Vastu Consultants via Google Ads, Meta Ads & SEO.",
+    "k": "astrology lead generation, astrologer marketing, numerology lead generation, tarot card reader leads, vastu consultant leads, kundali consultation leads"
+  },
+  {
     "t": "Our Team",
     "u": "https://www.kingofdigitalmarketing.com/team.aspx",
     "c": "Resource",
