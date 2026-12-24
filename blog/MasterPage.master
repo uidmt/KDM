@@ -161,6 +161,7 @@
 		<link rel="stylesheet" href="css/blog-custom.css?v=2.0">
 		<link rel="stylesheet" href="../css/kdm-faq.css?v=2.0">
 		<link rel="stylesheet" href="../css/kdm-footer.css?v=4.5">
+		<link rel="stylesheet" href="../css/winter-offer.css?v=1.0">
 
 		<!-- Current Page CSS -->
 		<link rel="stylesheet" href="vendor/rs-plugin/css/settings.css" media="screen">
@@ -788,6 +789,7 @@
 <script src="../js/kdm-header-component.js?v=3.0"></script>
 <!-- Centralized FAQ Accordion Controller -->
 <script src="../js/kdm-faq.js?v=2.0"></script>
+<script src="../js/winter-offer.js?v=1.0" defer></script>
 
 <!-- Centralized Lead Gen Consultation Popup Modal -->
 <div id="kdmLeadGenModal" class="kdm-lead-modal-overlay" style="display: none;" onclick="handleLeadModalBackdropClick(event)">

@@ -1,0 +1,238 @@
+/* ==========================================================================
+   KDM Winter & New Year 2027 Offer Theme (Valid Till 10 Jan 2027)
+   ========================================================================== */
+
+.kdm-winter-bar {
+    position: relative;
+    width: 100%;
+    background: linear-gradient(90deg, #071324 0%, #0f294a 35%, #163d6b 50%, #0f294a 65%, #071324 100%);
+    color: #f8fafc;
+    border-bottom: 1px solid rgba(147, 197, 253, 0.35);
+    box-shadow: 0 4px 18px rgba(7, 19, 36, 0.35);
+    z-index: 1000000;
+    overflow: hidden;
+    font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.kdm-winter-bar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(2px 2px at 12% 28%, rgba(255, 255, 255, 0.55) 50%, transparent 100%),
+        radial-gradient(2.5px 2.5px at 28% 72%, rgba(186, 230, 253, 0.55) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 46% 24%, rgba(255, 255, 255, 0.45) 50%, transparent 100%),
+        radial-gradient(2px 2px at 67% 68%, rgba(186, 230, 253, 0.5) 50%, transparent 100%),
+        radial-gradient(2px 2px at 84% 30%, rgba(255, 255, 255, 0.55) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 94% 75%, rgba(186, 230, 253, 0.45) 50%, transparent 100%);
+    pointer-events: none;
+    opacity: 0.85;
+}
+
+.kdm-winter-bar-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 8px 40px 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    font-size: 13.5px;
+    line-height: 1.35;
+}
+
+.kdm-winter-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #bae6fd 0%, #e0f2fe 100%);
+    color: #082f49;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    box-shadow: 0 2px 8px rgba(186, 230, 253, 0.25);
+    white-space: nowrap;
+}
+
+.kdm-winter-copy {
+    color: #e2e8f0;
+    font-weight: 500;
+    text-align: center;
+}
+
+.kdm-winter-copy strong {
+    color: #fde047;
+    font-weight: 800;
+}
+
+.kdm-winter-copy .kdm-winter-date {
+    color: #bae6fd;
+    font-weight: 700;
+}
+
+.kdm-winter-countdown {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(186, 230, 253, 0.3);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.kdm-winter-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #facc15 0%, #f59e0b 100%);
+    color: #0f172a !important;
+    font-size: 12.5px;
+    font-weight: 800;
+    text-decoration: none !important;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(250, 204, 21, 0.35);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    white-space: nowrap;
+}
+
+.kdm-winter-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 16px rgba(250, 204, 21, 0.5);
+    color: #0f172a !important;
+}
+
+.kdm-winter-close {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.18s ease, color 0.18s ease;
+    z-index: 3;
+}
+
+.kdm-winter-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Subtle Viewport Snowfall */
+.kdm-winter-snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 99990;
+    overflow: hidden;
+}
+
+.kdm-snowflake {
+    position: absolute;
+    top: -24px;
+    color: rgba(186, 230, 253, 0.72);
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
+    user-select: none;
+    will-change: transform;
+    animation: kdmSnowFall linear infinite;
+}
+
+@keyframes kdmSnowFall {
+    0% {
+        transform: translate3d(0, -10px, 0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.85;
+    }
+    90% {
+        opacity: 0.75;
+    }
+    100% {
+        transform: translate3d(var(--kdm-drift, 24px), 105vh, 0) rotate(220deg);
+        opacity: 0;
+    }
+}
+
+/* Package Section Winter Offer Banner */
+.kdm-pkg-winter-ribbon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 auto 18px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0c2340 0%, #163d6b 100%);
+    border: 1px solid rgba(147, 197, 253, 0.45);
+    color: #f8fafc;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(12, 35, 64, 0.16);
+}
+
+.kdm-pkg-winter-ribbon strong {
+    color: #fde047;
+    font-weight: 800;
+}
+
+@media (max-width: 767px) {
+    .kdm-winter-bar-inner {
+        padding: 8px 36px 8px 12px;
+        gap: 6px 10px;
+        font-size: 12px;
+    }
+
+    .kdm-winter-badge {
+        font-size: 10px;
+        padding: 2px 8px;
+    }
+
+    .kdm-winter-countdown {
+        font-size: 11px;
+        padding: 2px 8px;
+    }
+
+    .kdm-winter-cta {
+        font-size: 11.5px;
+        padding: 4px 11px;
+    }
+
+    .kdm-winter-close {
+        right: 6px;
+        top: 8px;
+        transform: none;
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kdm-winter-snow {
+        display: none !important;
+    }
+}
