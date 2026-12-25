@@ -392,9 +392,12 @@
 			}
 
 			.gd-hero h1 {
+				font-size: 46px;
 				font-size: 38px;
 				font-weight: 900;
 				color: #ffffff;
+				margin-bottom: 8px;
+				line-height: 1.15;
 				margin-bottom: 12px;
 				line-height: 1.18;
 				letter-spacing: -0.5px;
@@ -2498,11 +2501,9 @@
 							<span class="gd-hero-badge">
 								<span class="gd-live-dot"></span> #1 DIGITAL MARKETING CONSULTANT SINCE 2013
 							</span>
-							<h1>Digital Marketing Consultant in India &ndash; <span class="gd-vibrant-name-grad">Gaurav Dubey</span></h1>
-							<div class="gd-hero-sub-vibrant">
-								Senior Digital Marketing Consultant &amp; <span class="highlight">Growth
-									Architect</span>
-							</div>
+							<h1>Digital Marketing Consultant in India &ndash; <span class="gd-vibrant-name-grad">Gaurav
+									Dubey</span></h1>
+
 							<p class="gd-hero-desc">
 								Empowering high-growth businesses and entrepreneurs with data-driven SEO architectures,
 								multi-million rupee Google &amp; Meta ad funnels, AI-driven automation, and executive
@@ -2695,7 +2696,8 @@
 									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
 									<div
 										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(0, 136, 204, 0.1); color: #0088cc; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
-										<i class="fa fa-calendar-check"></i></div>
+										<i class="fa fa-calendar-check"></i>
+									</div>
 									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">13+
 											Years</strong><span style="font-size: 11.5px; color: #64748b;">Industry
 											Experience</span></div>
@@ -2704,7 +2706,8 @@
 									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
 									<div
 										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
-										<i class="fa fa-chart-line"></i></div>
+										<i class="fa fa-chart-line"></i>
+									</div>
 									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">900+
 											Projects</strong><span
 											style="font-size: 11.5px; color: #64748b;">Successfully Scaled</span></div>
@@ -2713,7 +2716,8 @@
 									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
 									<div
 										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(245, 158, 11, 0.1); color: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
-										<i class="fa fa-globe"></i></div>
+										<i class="fa fa-globe"></i>
+									</div>
 									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">15+
 											Countries</strong><span style="font-size: 11.5px; color: #64748b;">Global
 											Client Footprint</span></div>
@@ -2722,7 +2726,8 @@
 									style="background: #ffffff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; align-items: center; gap: 10px;">
 									<div
 										style="width: 34px; height: 34px; border-radius: 8px; background: rgba(139, 92, 246, 0.1); color: #8b5cf6; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;">
-										<i class="fa fa-graduation-cap"></i></div>
+										<i class="fa fa-graduation-cap"></i>
+									</div>
 									<div><strong style="font-size: 13.5px; color: #0f172a; display: block;">1,850+
 											Mentored</strong><span style="font-size: 11.5px; color: #64748b;">Students
 											&amp; Leaders</span></div>
