@@ -20,9 +20,12 @@
   "@graph": [
     {
       "@type": "EducationalOrganization",
-      "@id": "https://www.kingofdigitalmarketing.com/#organization",
+      "@id": "https://www.kingofdigitalmarketing.com/digital-marketing-course-review.aspx#institute",
       "name": "King of Digital Marketing Institute",
-      "url": "https://www.kingofdigitalmarketing.com",
+      "url": "https://www.kingofdigitalmarketing.com/digital-marketing-course-review.aspx",
+      "parentOrganization": {
+        "@id": "https://www.kingofdigitalmarketing.com/#organization"
+      },
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.9",
