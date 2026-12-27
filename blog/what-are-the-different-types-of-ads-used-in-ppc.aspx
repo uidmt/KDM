@@ -4,10 +4,10 @@
 <meta name="keywords" content="Social Media Marketing, different types of ads in PPC, Paid Search Marketing, Display Advertising, Remarketing PPC Advertising, Affiliate Marketing, PPC service in delhi">
 <meta name="description" content="There are different types of advertising such as social media advertising, traditional advertising, or pay-per-click advertising which further also includes their type. PPC is an internet advertising strategy that is used to drive traffic towards the website of the business.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="SEO Services in Delhi, http://www.king.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="What are the different types of ads used in PPC?">
@@ -164,7 +164,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

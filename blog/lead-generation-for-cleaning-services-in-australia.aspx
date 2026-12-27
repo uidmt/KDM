@@ -5,10 +5,10 @@
     <meta name="description" content="Discover proven lead generation strategies for cleaning services in Australia. Learn how to generate 100+ daily leads for bond cleaning, commercial, and residential cleaning across Sydney, Melbourne, Brisbane, Perth & Adelaide." />
     <link rel="canonical" href="https://www.kingofdigitalmarketing.com/blog/lead-generation-for-cleaning-services-in-australia.aspx" />
     <link rel="stylesheet" type="text/css" href="css/style.css" />
-    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
     <link rel="stylesheet" type="text/css" href="css/theme.css" />
     <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-    <link href="fontawesome/css/all.css" rel="stylesheet" />
+    <link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
     <meta name="author" content="King of Digital Marketing, Gaurav Dubey" />
     <link rel="stylesheet" type="text/css" href="css/custom.css" />
     
@@ -818,7 +818,7 @@
                     
                     <!-- Top Badge -->
                     <div class="kdm-pill-badge">
-                        <i class="fa fa-broom"></i> Australian Cleaning Business Growth Guide &bull; 2026 Edition
+                        <i class="fa fa-broom"></i> Australian Cleaning Business Growth Guide &bull; 2027 Edition
                     </div>
 
                     <!-- Main H1 Title -->
@@ -1486,7 +1486,7 @@
                     <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
                         <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free Lead Generation Strategy Call
                     </h3>
-                    <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+                    <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
                 </div>
 
                     <!-- YouTube Promo Widget -->

@@ -4,10 +4,10 @@
 <meta name="keywords" content="Bounce Rate, improve Bounce Rate for website, how does Bounce Rate help in website improvement, rank better with improving Bounce Rate for your website">
 <meta name="description" content="Attention is what we all want when we are in the digital world. We want our existence on the internet to be evident so that we can increase our reach. And bounce rate is what we use to analyze the amount of attention your site is getting from its visitors.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="What Is Bounce Rate? How To Improve It For Our Website?">
@@ -168,7 +168,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

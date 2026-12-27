@@ -4,10 +4,10 @@
 <meta name="keywords" content="content strategy for SEO, why does content quality matters for SEO, what is content marketing, how to improve SEO performance with content marketing">
 <meta name="description" content="Creating quality content can help you in getting more and more web traffic and you will also get more leads due to the increased audience on your website. It is your price ticket to capturing your audience's attention and regularly reinforcing a positive whole impression.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="Can A Good Quality Content Marketing Strategy Improve Our SEO Performance?">
@@ -210,7 +210,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

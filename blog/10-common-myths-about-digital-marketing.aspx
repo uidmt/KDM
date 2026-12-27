@@ -5,10 +5,10 @@
 <meta name="keywords" content="digital marketing Myths, myths in digital marketing, digital marketing common myths, digital marketing myths2022, digital marketing company">
 <meta name="description" content="What Are Some Common Digital Marketing Myths? Here are 10 Common Digital Marketing Myths One Should Be Aware Of!">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="SEO Services in Delhi, http://www.king.kingofdigitalmarketing.com">
 <meta property="og:title" content="10 Common Myths About Digital Marketing">
 <meta property="og:image" content="https://www.kingofdigitalmarketing.com/blog/images/10-common-myths-about-digital-marketing.webp">
@@ -231,7 +231,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

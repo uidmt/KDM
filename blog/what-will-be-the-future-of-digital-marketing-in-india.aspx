@@ -5,10 +5,10 @@
 <meta name="keywords" content="digital marketing future, digital marketing future in india, future of digital marketing, digital marketing future 2022">
 <meta name="description" content="What is The Future of Digital Marketing in India? Everything about the Future Of Digital Marketing in India is Discussed Here.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="SEO Services in Delhi, http://www.king.kingofdigitalmarketing.com">
 <meta property="og:title" content="What will be the Future of Digital Marketing in India ?2022">
 <meta property="og:image" content="https://www.kingofdigitalmarketing.com/blog/images/what-will-be-the-future-of-digital-marketing-in-india.webp">
@@ -197,7 +197,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

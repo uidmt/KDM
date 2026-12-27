@@ -4,10 +4,10 @@
 <meta name="keywords" content=" blog ideas for HR consultancy, HR consultancy blog topics, HR consulting content ideas, best HR blogs, HR marketing ideas, HR consultancy content strategy, HR consultant blog ideas, HR blog post ideas, human resource consultancy blogs, HR business growth ideas, HR agency content marketing, content ideas for HR professionals, HR services blog topics, HR consultancy website content, HR firm marketing strategy, HR blog inspiration, HR industry articles, HR recruitment blog ideas, HR consulting firm blogs, HR management blog topics">
 <meta name="description" content="List of 100+ blog ideas for HR consultancy firms. Upload Latest Blogs on HR Consultancy Website to attract clients, share insights, and grow your HR brand.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="Top 100 Blog Ideas for HR Consultancy | Latest Blogs Ideas for HR Consultancy Firm">
@@ -314,7 +314,7 @@ Finally, keep a balance between evergreen topics (like "how to conduct employee 
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

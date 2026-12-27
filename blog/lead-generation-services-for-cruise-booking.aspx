@@ -4,10 +4,10 @@
 <meta name="keywords" content="lead generation services for cruise booking, cruise booking leads, cruise lead generation, travel lead generation, cruise travel marketing, cruise booking marketing, travel agency lead generation, qualified cruise leads, online cruise booking leads, cruise sales leads, digital marketing for cruise agencies, cruise booking services, travel marketing agency, cruise customer acquisition, tourism lead generation">
 <meta name="description" content="Increase cruise bookings with professional lead generation services. Learn proven strategies to attract high-intent travelers, generate qualified leads, and grow your cruise booking business.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="Lead Generation Services for Cruise Booking | Drive More Cruise Reservations">
@@ -206,7 +206,7 @@ Stop relying on gut feel and work with KDM to build a marketing plan for your cr
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

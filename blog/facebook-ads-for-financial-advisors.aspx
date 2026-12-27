@@ -13,7 +13,8 @@
     <link rel="stylesheet" type="text/css" href="css/theme.css" />
     <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
     <link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
+    <noscript><link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript></noscript>
     <meta name="author" content="King of Digital Marketing, Gaurav Dubey" />
     <link rel="stylesheet" type="text/css" href="css/custom.css?v=15.0" />
     <link rel="stylesheet" type="text/css" href="css/kdm-blog.css?v=16.0" />

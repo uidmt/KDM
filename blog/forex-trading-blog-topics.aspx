@@ -4,10 +4,10 @@
 <meta name="keywords" content=" blog ideas for forex trading, forex trading blog topics, forex brokerage blog ideas, forex content ideas, best forex blog topics, forex blog content strategy, forex trading content marketing, how to write forex trading blogs, forex blog examples, forex SEO strategy, forex marketing ideas, forex trading tips for beginners, forex website content ideas, forex brokers marketing, content plan for forex trading, SEO for forex brokers, forex trading content creation, forex broker SEO, forex digital marketing, forex blogging ideas">
 <meta name="description" content="List of Top 100+ blog ideas for forex trading and brokerage businesses. Find engaging Forex blog topics for your website to build trust, and increase your online visibility.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="Top 100 Blog Ideas for Forex Trading & Brokerage | Boost Traffic & Build Trust">
@@ -268,7 +268,7 @@ Lastly, don't just focus on educational blogs. Include opinion-based posts, case
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

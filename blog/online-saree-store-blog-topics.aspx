@@ -4,10 +4,10 @@
 <meta name="keywords" content="  blog ideas for online saree store, saree blog topics, online saree store content ideas, best saree blogs, saree marketing ideas, saree store content strategy, saree fashion blog, saree styling blog, saree tutorials, saree trends blog, saree draping tips, online saree marketing, saree store blog content, saree fashion tips, saree shopping guide, online ethnic wear blog, saree styling ideas, saree festival collection, online saree store blog ideas, saree lookbook">
 <meta name="description" content="Find 100+ blog ideas for your online saree store. Get latest blog topics related to saree to engage customers, showcase products, and boost sales.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="Top 100 Blog Ideas for Online Saree Store | Latest Blogs for Saree Sellers">
@@ -309,7 +309,7 @@ Finally, include content that solves customer problems or inspires them, such as
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

@@ -1,13 +1,13 @@
 <%@ Page Language="C#" MasterPageFile="MasterPage.master" AutoEventWireup="true" CodeFile="blogs.aspx.cs" Inherits="SEO_Services" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
-<title>How To Optimise Content For AI And Discovery in 2026?</title>
+<title>How To Optimise Content For AI And Discovery in 2027?</title>
 <meta name="keywords" content="how to optimise content for AI, AI content optimisation, optimise content for AI search, AI SEO optimisation, content optimisation for AI, AI search optimisation, optimise content for Google AI, Google AI Overviews optimisation, AI discovery optimisation, optimise content for Google discovery, AI powered search optimisation, generative AI SEO, how to optimise content for AI and discovery, how to rank content in AI search results, AI friendly content optimisation, how AI discovers content, optimise website content for AI, how to optimise content for ChatGPT, how to appear in AI search results, entity based SEO, semantic SEO for AI, structured content for AI, topical authority SEO, E-E-A-T for AI search, AI search engines SEO, AI first SEO strategy, future of SEO with AI">
 <meta name="description" content="Learn how to optimise content for AI and discovery using smart SEO, entity-based content, FAQs, and helpful structure to rank in Google AI Overviews and search results.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
 <meta property="og:title" content="AI SEO Explained: How To Optimise Content For AI & Discovery Systems">
@@ -207,7 +207,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

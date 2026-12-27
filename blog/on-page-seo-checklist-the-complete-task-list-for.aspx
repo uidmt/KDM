@@ -1,18 +1,18 @@
 <%@ Page Language="C#" MasterPageFile="MasterPage.master" AutoEventWireup="true" CodeFile="blogs.aspx.cs" Inherits="SEO_Services" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
-<title>On-Page SEO Checklist 2026 - Complete Step-by-Step Optimization Guide</title>
+<title>On-Page SEO Checklist 2027 - Complete Step-by-Step Optimization Guide</title>
 <meta name="keywords" content="on-page seo checklist 2026, on-page seo tasks, seo optimization checklist,
 seo best practices 2026, on-page seo guide, seo content optimization,
 meta tags seo, technical seo checklist, google ranking factors 2026">
 <meta name="description" content="Master on-page SEO in 2026 with this complete checklist. Learn essential optimization tasks, SEO best practices, and actionable steps to boost rankings & traffic.">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/theme.css">
 <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-<link href="fontawesome/css/all.css" rel="stylesheet">
+<link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
 <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
-<meta property="og:title" content="On-Page SEO Checklist 2026 - Complete SEO Task List">
+<meta property="og:title" content="On-Page SEO Checklist 2027 - Complete SEO Task List">
 <meta property="og:image" content="https://www.kingofdigitalmarketing.com/blog/images/How-to-Optimize1.webp">
 <meta property="og:description" content="Discover the ultimate on-page SEO checklist for 2026. A complete task list to optimize content, improve rankings, and increase organic traffic.">
 <meta property="og:url" content="https://www.kingofdigitalmarketing.com/blog/why-digital-marketing-is-Important-for-small-business.aspx">
@@ -39,7 +39,7 @@ meta tags seo, technical seo checklist, google ranking factors 2026">
                 <div class="content">
                     <div class="single-page col-md-8 content-left">
                         <div class="print-main">
-                            <h1 class="blog-heading-css">On-Page SEO Checklist: The Complete Task List for 2026</h1>
+                            <h1 class="blog-heading-css">On-Page SEO Checklist: The Complete Task List for 2027</h1>
                             <div class="posted-by" style="margin-bottom: 22px;">
                         <div class="posted-logo">
                             <img src="../images/logo.webp" onerror="this.src='images/logo.webp'" alt="King of Digital Marketing Logo" />
@@ -211,7 +211,7 @@ meta tags seo, technical seo checklist, google ranking factors 2026">
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->

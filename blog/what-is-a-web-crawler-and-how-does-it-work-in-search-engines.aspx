@@ -5,10 +5,10 @@
         <meta name="keywords" content="web crawler, what is web crawler, web crawler in search engine, how web crawler works, search engine crawler, web crawlers in seo, search engine indexing, crawling and indexing, google web crawler, seo crawler, website crawling, technical seo, search engine bots, web spider, seo agency in Delhi">
         <meta name="description" content="Learn what a web crawler is in search engines, how it works, and why it is important for SEO. Understand crawling, indexing, and how search engines discover web pages.">
         <link rel="stylesheet" type="text/css" href="css/style.css">
-        <link rel="stylesheet" type="text/css" href="css/bootstrap.css">
         <link rel="stylesheet" type="text/css" href="css/theme.css">
         <link rel="shortcut icon" type="image/x-icon" href="../images/fevicon.png" />
-        <link href="fontawesome/css/all.css" rel="stylesheet">
+        <link href="fontawesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="fontawesome/css/all.css" rel="stylesheet" /></noscript>
         <META NAME="Author" CONTENT="King of Digital Marketing, http://www.kingofdigitalmarketing.com">
         <link rel="stylesheet" type="text/css" href="css/custom.css">
         <meta property="og:title" content="What is a Web Crawler and How Does It Work in Search Engines?">
@@ -201,7 +201,7 @@
         <h3 class="sidebar-widget-title" style="padding: 10px 10px 8px; font-size: 17px; font-weight: 800; color: #0f172a; border-bottom: 3px solid #0284c7; margin-bottom: 12px;">
             <i class="fa fa-paper-plane" style="color:#0284c7;"></i> Get Free AI &amp; Digital Marketing Strategy Call
         </h3>
-        <iframe scrolling="no" src="contact.aspx" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
+        <iframe scrolling="no" src="contact.aspx" loading="lazy" style="height: 520px; width: 100%; border-radius: 12px; border: none;" width="100%"></iframe>
     </div>
 
         <!-- YouTube Promo Widget -->
