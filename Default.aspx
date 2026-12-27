@@ -2431,7 +2431,7 @@
                                         <span class="kdm-blog-pill">Social Media</span>
                                         <span class="kdm-blog-date-text"><i class="fa fa-calendar"></i> October 02, 2026</span>
                                     </div>
-                                    <h4 class="kdm-blog-heading">Meta Live Video Ads 2026: How to Run Ads on Instagram and Facebook Live</h4>
+                                    <h4 class="kdm-blog-heading">Meta Live Video Ads 2027: How to Run Ads on Instagram and Facebook Live</h4>
                                 </div>
                                 <div class="kdm-blog-arrow-hub">
                                     <i class="fa fa-chevron-right"></i>

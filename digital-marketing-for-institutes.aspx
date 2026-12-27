@@ -156,7 +156,7 @@
         "name": "How do Google Search Ads generate qualified student admission inquiries?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We target high-intent exact-match keywords like 'best NEET coaching in Delhi', 'digital marketing course with placement', or 'UPSC foundation batch 2026', connecting students directly to free demo class registration pages."
+          "text": "We target high-intent exact-match keywords like 'best NEET coaching in Delhi', 'digital marketing course with placement', or 'UPSC foundation batch 2027', connecting students directly to free demo class registration pages."
         }
       },
       {
@@ -365,7 +365,7 @@
               <h3 class="kdm-funnel-card-title">Course Search &amp; Career Aspirations</h3>
             </div>
             <p class="kdm-funnel-card-desc">
-              Capturing students and parents searching Google for 'best NEET coaching near me', 'digital marketing course with placement', or 'UPSC batch 2026'.
+              Capturing students and parents searching Google for 'best NEET coaching near me', 'digital marketing course with placement', or 'UPSC batch 2027'.
             </p>
           </div>
 
@@ -2200,7 +2200,7 @@
                   </button>
                   <div class="kdm-faq-body">
                     <p class="kdm-faq-answer">
-                      <span class="kdm-ans-badge">Ans</span> We target high-intent exact-match keywords like 'best NEET coaching in Delhi', 'digital marketing course with placement', or 'UPSC foundation batch 2026', connecting students directly to free demo class registration pages.
+                      <span class="kdm-ans-badge">Ans</span> We target high-intent exact-match keywords like 'best NEET coaching in Delhi', 'digital marketing course with placement', or 'UPSC foundation batch 2027', connecting students directly to free demo class registration pages.
                     </p>
                   </div>
                 </div>

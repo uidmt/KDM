@@ -2066,7 +2066,7 @@
 					<div class="salary-breakdown-box">
 						<div class="salary-header">
 							<div class="salary-pill-badge">
-								<i class="fa fa-chart-line"></i> INDUSTRY COMPENSATION BENCHMARK 2026
+								<i class="fa fa-chart-line"></i> INDUSTRY COMPENSATION BENCHMARK 2027
 							</div>
 							<h3 class="salary-main-title">Starting Salary After <span
 									class="salary-title-highlight">SMO Course</span></h3>
@@ -2855,7 +2855,7 @@
 							<div class="kdm-faq-offer-card">
 								<div
 									style="font-size: 11px; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">
-									🎓 ADMISSION OPEN 2026
+									🎓 ADMISSION OPEN 2027
 								</div>
 								<h4>Talk to Course Mentor</h4>
 								<p style="font-size: 13px; color: #cbd5e1; margin-bottom: 12px; line-height: 1.45;">Get

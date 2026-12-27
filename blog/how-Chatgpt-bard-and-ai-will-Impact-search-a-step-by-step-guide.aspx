@@ -83,7 +83,7 @@
 
                         <p class="span"><b>Some of the queries by users using AI include:</b></p>
                         <li>What is the most suitable phone in taking pictures under 20,000?</li>
-                        <li>Will an iPhone be worth purchasing in the year 2026?</li>
+                        <li>Will an iPhone be worth purchasing in the year 2027?</li>
                         <li><b>ChatGPT and Bard </b>are conversational aware and understand context and intent questions and follow-up questions.</li>
 
                         <p class="span"><b>This will force search into natural language processing as opposed to stuffing of keywords.To the creators of content and brands, it implies:</b></p>
@@ -205,7 +205,7 @@
     <!-- 1. Promote AI Oriented Digital Marketing Course in Delhi -->
     <div class="sidebar-widget" style="padding: 20px; text-align: center; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%); color: #ffffff; border-radius: 14px; box-shadow: 0 10px 25px rgba(2, 132, 199, 0.25); border: 1px solid rgba(255,255,255,0.15); margin-bottom: 25px;">
         <span style="background: rgba(255, 255, 255, 0.15); color: #38bdf8; font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 4px 10px; border-radius: 20px; letter-spacing: 0.5px; display: inline-block; margin-bottom: 10px;">
-            <i class="fa fa-bolt"></i> Trending 2026 Program
+            <i class="fa fa-bolt"></i> Trending 2027 Program
         </span>
         <h3 style="color: #ffffff; font-size: 19px; font-weight: 800; line-height: 1.35; margin-bottom: 10px;">
             AI-Oriented Digital Marketing Course in Delhi

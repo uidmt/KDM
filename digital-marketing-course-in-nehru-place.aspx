@@ -92,7 +92,7 @@
       "name": "Does this digital marketing course in Nehru Place include Artificial Intelligence (AI) and GEO?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! Our updated 2026 syllabus is 100% AI-integrated. You will master Generative Engine Optimization (GEO), AI search ranking strategies, prompt engineering, and premium AI tools including ChatGPT-4, Claude, Midjourney, Perplexity AI, Leonardo AI, and marketing automation workflows."
+        "text": "Yes! Our updated 2027 syllabus is 100% AI-integrated. You will master Generative Engine Optimization (GEO), AI search ranking strategies, prompt engineering, and premium AI tools including ChatGPT-4, Claude, Midjourney, Perplexity AI, Leonardo AI, and marketing automation workflows."
       }
     },
     {
@@ -2239,7 +2239,7 @@
 					<div class="salary-breakdown-box">
 						<div class="salary-header">
 							<div class="salary-pill-badge">
-								<i class="fa fa-chart-line"></i> INDUSTRY COMPENSATION BENCHMARK 2026
+								<i class="fa fa-chart-line"></i> INDUSTRY COMPENSATION BENCHMARK 2027
 							</div>
 							<h3 class="salary-main-title">Starting Salary After <span
 									class="salary-title-highlight">Digital Marketing Course</span></h3>
@@ -2965,7 +2965,7 @@
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes! Our updated 2026 syllabus is 100% AI-integrated. You will master Generative Engine Optimization (GEO), AI search ranking strategies, prompt engineering, and premium AI tools including ChatGPT-4, Claude, Midjourney, Perplexity AI, Leonardo AI, and marketing automation workflows.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes! Our updated 2027 syllabus is 100% AI-integrated. You will master Generative Engine Optimization (GEO), AI search ranking strategies, prompt engineering, and premium AI tools including ChatGPT-4, Claude, Midjourney, Perplexity AI, Leonardo AI, and marketing automation workflows.</p>
 									</div>
 								</div>
 
@@ -3052,7 +3052,7 @@
 						<div>
 							<div class="kdm-faq-offer-card">
 								<div style="font-size: 11px; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">
-									🎓 ADMISSION OPEN 2026
+									🎓 ADMISSION OPEN 2027
 								</div>
 								<h4>Talk to Course Mentor</h4>
 								<p style="font-size: 13px; color: #cbd5e1; margin-bottom: 12px; line-height: 1.45;">Get 1-on-1 career guidance and special scholarship offers for upcoming weekday &amp; weekend batches in Nehru Place.</p>

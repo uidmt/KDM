@@ -2891,7 +2891,7 @@
 								</div>
 								<div class="gd-timeline-item">
 									<div class="gd-timeline-card">
-										<span class="gd-timeline-year">2026 &bull; GLOBAL CONSULTING</span>
+										<span class="gd-timeline-year">2027 &bull; GLOBAL CONSULTING</span>
 										<div class="gd-timeline-title">Scaling 900+ Brands Across 15+ Countries</div>
 										<p class="gd-timeline-desc">Advising businesses globally across USA, UK, UAE,
 											Australia, Singapore, and Europe with high-conversion funnels and AI-powered

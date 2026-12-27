@@ -102,7 +102,7 @@
       "name": "Does this SEO course teach Generative Engine Optimization (GEO) & AI Search?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! You will master Generative Engine Optimization (GEO), optimizing content for Google AI Overviews, Perplexity AI, ChatGPT Search, and LLM entity extraction to future-proof your SEO career in 2026."
+        "text": "Yes! You will master Generative Engine Optimization (GEO), optimizing content for Google AI Overviews, Perplexity AI, ChatGPT Search, and LLM entity extraction to future-proof your SEO career in 2027."
       }
     },
     {
@@ -2066,7 +2066,7 @@
 					<div class="salary-breakdown-box">
 						<div class="salary-header">
 							<div class="salary-pill-badge">
-								<i class="fa fa-chart-line"></i> INDUSTRY COMPENSATION BENCHMARK 2026
+								<i class="fa fa-chart-line"></i> INDUSTRY COMPENSATION BENCHMARK 2027
 							</div>
 							<h3 class="salary-main-title">Starting Salary After <span
 									class="salary-title-highlight">SEO Course</span></h3>
@@ -2778,7 +2778,7 @@
 										<span class="kdm-faq-icon">+</span>
 									</button>
 									<div class="kdm-faq-body">
-										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes! You will master Generative Engine Optimization (GEO), optimizing content for Google AI Overviews, Perplexity AI, ChatGPT Search, and LLM entity extraction to future-proof your SEO career in 2026.</p>
+										<p class="kdm-faq-answer"><span class="kdm-ans-badge">Ans</span> Yes! You will master Generative Engine Optimization (GEO), optimizing content for Google AI Overviews, Perplexity AI, ChatGPT Search, and LLM entity extraction to future-proof your SEO career in 2027.</p>
 									</div>
 								</div>
 
@@ -2855,7 +2855,7 @@
 							<div class="kdm-faq-offer-card">
 								<div
 									style="font-size: 11px; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">
-									🎓 ADMISSION OPEN 2026
+									🎓 ADMISSION OPEN 2027
 								</div>
 								<h4>Talk to Course Mentor</h4>
 								<p style="font-size: 13px; color: #cbd5e1; margin-bottom: 12px; line-height: 1.45;">Get

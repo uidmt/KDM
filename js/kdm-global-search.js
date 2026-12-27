@@ -1806,10 +1806,10 @@
     "k": "digital marketing institute in okhla digital marketing institute in okhla, digital marketing course in okhla, seo course in okhla, learn seo in okhla, digital marketing course in okhla ph"
   },
   {
-    "t": "Digital Marketing Internship in Delhi, India 2026",
+    "t": "Digital Marketing Internship in Delhi, India 2027",
     "u": "https://www.kingofdigitalmarketing.com/digital-marketing-internship.aspx",
     "c": "Course",
-    "d": "Digital Marketing Internship 2026 in Delhi - Online and Offline. Join Live Project Digital Marketing Internship in Delhi, India...",
+    "d": "Digital Marketing Internship 2027 in Delhi - Online and Offline. Join Live Project Digital Marketing Internship in Delhi, India...",
     "k": "digital marketing internship digital marketing internship, digital marketing paid internship, seo internship in delhi, smo internship in delhi, ppc internship in delhi."
   },
   {
@@ -2705,15 +2705,15 @@
     "t": "Off Page  Seo Checklist For",
     "u": "https://www.kingofdigitalmarketing.com/blog/Off-Page -seo-checklist-for.aspx",
     "c": "Blog",
-    "d": "Master on-page SEO in 2026 with this complete checklist. Learn essential optimization tasks, SEO best practices, and actionable...",
+    "d": "Master on-page SEO in 2027 with this complete checklist. Learn essential optimization tasks, SEO best practices, and actionable...",
     "k": "off page  seo checklist for "
   },
   {
     "t": "Off Page Seo Checklist For",
     "u": "https://www.kingofdigitalmarketing.com/blog/Off-page-seo-checklist-for.aspx",
     "c": "Blog",
-    "d": "Complete Off-Page SEO checklist for 2026 covering backlinks, brand signals, digital PR, and proven strategies to boost rankings.",
-    "k": "off page seo checklist for off-page seo checklist 2026, off-page seo 2026, off-page seo strategies, link building strategies 2026, high quality backlinks, seo authority building"
+    "d": "Complete Off-Page SEO checklist for 2027 covering backlinks, brand signals, digital PR, and proven strategies to boost rankings.",
+    "k": "off page seo checklist for off-page seo checklist 2027, off-page seo 2027, off-page seo strategies, link building strategies 2027, high quality backlinks, seo authority building"
   },
   {
     "t": "Why Digital Marketing is a good Career choice in India?",
@@ -2989,11 +2989,11 @@
     "k": "day care services blog topics day-care blog ideas, day-care services blog topics, childcare tips, day-care experience, blog topics for day-care centers"
   },
   {
-    "t": "Digital Marketing Latest News 2026, Digital Marketing Blogs, SMO SEM Updates",
+    "t": "Digital Marketing Latest News 2027, Digital Marketing Blogs, SMO SEM Updates",
     "u": "https://www.kingofdigitalmarketing.com/blog/default.aspx",
     "c": "Blog",
-    "d": "Digital Marketing Latest News 2026, Read Latest Digital Marketing and SEO Blog in Trend 2026. SEO Blog provides latest news abo...",
-    "k": "default seo blog 2026, seo news blog, seo updates blog, seo tutorial, learn seo, smo blog, ppc blog, daily seo updates, seo smo ppc news"
+    "d": "Digital Marketing Latest News 2027, Read Latest Digital Marketing and SEO Blog in Trend 2027. SEO Blog provides latest news abo...",
+    "k": "default seo blog 2027, seo news blog, seo updates blog, seo tutorial, learn seo, smo blog, ppc blog, daily seo updates, seo smo ppc news"
   },
   {
     "t": "Delivery Companies Latest Blog Ideas, Delivery Companies Blog Topics",
@@ -3213,7 +3213,7 @@
     "k": "google march 2024 core update know in depth google update, march 2024, core update, website rankings, algorithm changes"
   },
   {
-    "t": "Google March 2026 spam update",
+    "t": "Google March 2027 spam update",
     "u": "https://www.kingofdigitalmarketing.com/blog/google-march-2026-spam-update.aspx",
     "c": "Blog",
     "d": "Learn how the Google March 2026 Spam Update and Core Update affect website rankings, SEO, content quality, and how businesses c...",
@@ -3528,7 +3528,7 @@
     "k": "how to get a higher ranking on amazon for products google maps, google my business listing, verified gmb listing, google maps for business, google my business services"
   },
   {
-    "t": "How to Get Clients for Astrology Consultation: Complete 2026 Guide",
+    "t": "How to Get Clients for Astrology Consultation: Complete 2027 Guide",
     "u": "https://www.kingofdigitalmarketing.com/blog/how-to-get-clients-for-astrology-consultation.aspx",
     "c": "Blog",
     "d": "Discover proven digital marketing strategies on how to get clients for astrology consultation. Learn how working astrologers ge...",
@@ -3584,7 +3584,7 @@
     "k": "how to maximize roi roi, return on investment, profit, risk management"
   },
   {
-    "t": "How To Optimise Content For AI And Discovery in 2026?",
+    "t": "How To Optimise Content For AI And Discovery in 2027?",
     "u": "https://www.kingofdigitalmarketing.com/blog/how-to-optimize-content-for-aI-search-and-discovery.aspx",
     "c": "Blog",
     "d": "Learn how to optimise content for AI and discovery using smart SEO, entity-based content, FAQs, and helpful structure to rank i...",
@@ -3619,11 +3619,11 @@
     "k": "how to optimize website loading speed optimize, website loading speed, improve, performance"
   },
   {
-    "t": "How to Optimize Your Website for AI Search Engines in 2026",
+    "t": "How to Optimize Your Website for AI Search Engines in 2027",
     "u": "https://www.kingofdigitalmarketing.com/blog/how-to-optimize-your-website-for-ai-search-engines.aspx",
     "c": "Blog",
-    "d": "Learn how to optimize your website for AI search engines in 2026. Discover AI SEO strategies, user intent optimization, structu...",
-    "k": "how to optimize your website for ai search engines ai search optimization,ai seo guide,ai search engines,seo for ai search,google ai search optimization,ai-powered search,ai seo 2026,seo services in in"
+    "d": "Learn how to optimize your website for AI search engines in 2027. Discover AI SEO strategies, user intent optimization, structu...",
+    "k": "how to optimize your website for ai search engines ai search optimization,ai seo guide,ai search engines,seo for ai search,google ai search optimization,ai-powered search,ai seo 2027,seo services in in"
   },
   {
     "t": "How to Optimize Your Website for Lead Generation?: A Step",
@@ -3654,7 +3654,7 @@
     "k": "how to represent a website for service based business website designing service, website to represent business, importance of business design, website for service besed business, website and business grow"
   },
   {
-    "t": "How To Start A Blog That Ranks In 2026?",
+    "t": "How To Start A Blog That Ranks In 2027?",
     "u": "https://www.kingofdigitalmarketing.com/blog/how-to-start-a-blog-that-ranks-in-2026.aspx",
     "c": "Blog",
     "d": "Learn how to start a blog that ranks in 2026 with the right niche, SEO, keyword research, AI tools, backlinks, and content stra...",
@@ -3913,7 +3913,7 @@
     "k": "mastering content management for your static website a comprehensive guide static website management, website content guide, content management tips, website content strategies, static site management"
   },
   {
-    "t": "Meta Live Video Ads 2026: How to Run Ads on Instagram and Facebook Live",
+    "t": "Meta Live Video Ads 2027: How to Run Ads on Instagram and Facebook Live",
     "u": "https://www.kingofdigitalmarketing.com/blog/meta-live-video-ads-instagram-facebook.aspx",
     "c": "Blog",
     "d": "Meta now lets advertisers promote livestreams as ads on Facebook and Instagram. Learn how to create Live Video Ads, the benefit...",
@@ -3972,7 +3972,7 @@
     "t": "On Page Seo Checklist The Complete Task List For",
     "u": "https://www.kingofdigitalmarketing.com/blog/on-page-seo-checklist-the-complete-task-list-for.aspx",
     "c": "Blog",
-    "d": "Master on-page SEO in 2026 with this complete checklist. Learn essential optimization tasks, SEO best practices, and actionable...",
+    "d": "Master on-page SEO in 2027 with this complete checklist. Learn essential optimization tasks, SEO best practices, and actionable...",
     "k": "on page seo checklist the complete task list for "
   },
   {
@@ -5061,7 +5061,7 @@
     "k": "why are toxic backlinks harmful for website ranking toxic backlinks, harmful backlinks, website ranking, backlink quality"
   },
   {
-    "t": "Why Digital Marketing Is Important for Small Businesses in  2026?",
+    "t": "Why Digital Marketing Is Important for Small Businesses in  2027?",
     "u": "https://www.kingofdigitalmarketing.com/blog/why-digital-marketing-is-Important-for-small-business.aspx",
     "c": "Blog",
     "d": "Discover why digital marketing is important for small businesses. Learn how SEO, social media, and online ads help small brands...",

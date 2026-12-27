@@ -1,13 +1,13 @@
 <%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="PPC-Services.aspx.cs"
 	Inherits="PPC_Services" %>
 	<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
-		<title>Digital Marketing Internship in Delhi, India 2026 | 100% Placement Support</title>
+		<title>Digital Marketing Internship in Delhi, India 2027 | 100% Placement Support</title>
 		<meta name="keywords"
 			content="Digital Marketing Internship, Digital Marketing paid Internship, SEO Internship in Delhi, SMO Internship in Delhi, PPC internship in Delhi.">
 		<meta name="description"
-			content="Digital Marketing Internship 2026 in Delhi - Online and Offline. Join Live Project Digital Marketing Internship in Delhi, India. Paid and Free SEO, Social Media, Meta Ads, Google Ads, PPC internship.">
+			content="Digital Marketing Internship 2027 in Delhi - Online and Offline. Join Live Project Digital Marketing Internship in Delhi, India. Paid and Free SEO, Social Media, Meta Ads, Google Ads, PPC internship.">
 		<link rel="canonical" href="https://www.kingofdigitalmarketing.com/digital-marketing-internship.aspx" />
-		<meta property="og:title" content="Join 100% Live Project Digital Marketing Internship 2026">
+		<meta property="og:title" content="Join 100% Live Project Digital Marketing Internship 2027">
 		<meta property="og:image"
 			content="https://www.kingofdigitalmarketing.com/images/thumbnail/digital%20marketing%20internship.jpg">
 		<meta property="og:description"
@@ -28,7 +28,7 @@
       "@type": "WebPage",
       "@id": "https://www.kingofdigitalmarketing.com/digital-marketing-internship.aspx#webpage",
       "url": "https://www.kingofdigitalmarketing.com/digital-marketing-internship.aspx",
-      "name": "Digital Marketing Internship in Delhi, India 2026 | 100% Placement Support",
+      "name": "Digital Marketing Internship in Delhi, India 2027 | 100% Placement Support",
       "description": "Join Live Project Digital Marketing Internship in Delhi, India. Agency-based SEO, Social Media, Meta Ads, Google Ads PPC internship with 100% placement support.",
       "isPartOf": {
         "@id": "https://www.kingofdigitalmarketing.com/#website"

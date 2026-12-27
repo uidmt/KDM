@@ -436,7 +436,7 @@
 						</div>
 						<span class="kdm-ppc-process-step-num">06</span>
 					</div>
-					<h3 class="kdm-ppc-process-title">2026+ — AI-Driven Growth Architecture</h3>
+					<h3 class="kdm-ppc-process-title">2027+ — AI-Driven Growth Architecture</h3>
 					<p class="kdm-ppc-process-desc">Incorporating predictive SEO, AI ad-bidding intelligence, generative creative pipelines, and automated lead nurturing systems for 900+ brands.</p>
 				</div>
 			</div>

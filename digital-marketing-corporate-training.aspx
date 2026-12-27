@@ -616,7 +616,7 @@
 					<div style="width: 50px; height: 50px; border-radius: 12px; background: rgba(139, 92, 246, 0.1); color: #8b5cf6; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 18px;">
 						<i class="fa fa-microchip"></i>
 					</div>
-					<h3 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Modern 2026 AI Marketing Integration</h3>
+					<h3 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Modern 2027 AI Marketing Integration</h3>
 					<p style="font-size: 14px; color: #64748b; margin: 0; line-height: 1.6;">
 						Equip your teams with enterprise AI workflows: Generative Engine Optimization (GEO), ChatGPT-4 custom GPTs, Midjourney creative workflows, and automated reporting.
 					</p>

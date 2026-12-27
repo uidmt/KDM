@@ -961,7 +961,7 @@
             <ul class="kdm-list-styled tips">
               <li><strong>Study a few of our existing articles first.</strong> Match our tone: practical, direct, and
                 free of fluff.</li>
-              <li><strong>Bring a unique angle.</strong> If you're pitching something broad like "SEO tips for 2026,"
+              <li><strong>Bring a unique angle.</strong> If you're pitching something broad like "SEO tips for 2027,"
                 narrow it down to something specific &mdash; a strategy you've personally tested, a niche vertical, or a
                 data-backed contrarian take.</li>
               <li><strong>Use real examples.</strong> Case studies, screenshots of results, or even anonymized client

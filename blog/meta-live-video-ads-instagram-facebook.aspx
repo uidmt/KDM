@@ -47,7 +47,7 @@
       "@graph": [
         {
           "@type": "BlogPosting",
-          "headline": "Meta Live Video Ads 2026: How to Run Ads on Instagram and Facebook Live",
+          "headline": "Meta Live Video Ads 2027: How to Run Ads on Instagram and Facebook Live",
           "description": "Meta now lets advertisers promote livestreams as ads on Facebook and Instagram. Learn how to create Live Video Ads, the benefits, costs, best practices and which businesses should use them.",
           "image": "https://www.kingofdigitalmarketing.com/blog/img/meta-live-video-ads-instagram-facebook.webp",
           "author": {
@@ -254,7 +254,7 @@
                              onerror="if (this.src.indexOf('images/') !== -1) { this.src = 'img/meta-live-video-ads-instagram-facebook.webp'; } else if (this.src.indexOf('img/') !== -1) { this.src = '../images/meta-live-video-ads-instagram-facebook.webp'; }"
                              class="img-responsive" 
                              style="width: 100%; height: auto; display: block;" 
-                             alt="Meta Live Video Ads 2026 - Instagram and Facebook Live" />
+                             alt="Meta Live Video Ads 2027 - Instagram and Facebook Live" />
                     </div>
 
                     <!-- Quick Stats Overview -->
@@ -351,12 +351,12 @@
                         <div class="kdm-card-grid">
                             <div class="kdm-feature-card">
                                 <div class="kdm-card-icon blue"><i class="fa fa-calendar-alt"></i></div>
-                                <h4>June 2026: Global Facebook Launch</h4>
+                                <h4>June 2027: Global Facebook Launch</h4>
                                 <p>Meta expanded live video ads globally across Facebook, introducing updated live shopping utilities, virtual card payments, and AI-assisted ad assembly tools.</p>
                             </div>
                             <div class="kdm-feature-card">
                                 <div class="kdm-card-icon purple"><i class="fa fa-instagram"></i></div>
-                                <h4>September 2026: Instagram General Availability</h4>
+                                <h4>September 2027: Instagram General Availability</h4>
                                 <p>Meta opened live video advertising generally on Instagram, allowing brands to convert active livestreams and creator Partnership Ads into high-performing sponsored units.</p>
                             </div>
                         </div>

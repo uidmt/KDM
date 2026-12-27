@@ -78,7 +78,7 @@
 	        "value": "KDM-PPC-02"
 	      },
 	      "datePosted": "2026-01-15T09:00:00+05:30",
-	      "validThrough": "2026-12-31T23:59:59+05:30",
+	      "validThrough": "2027-12-31T23:59:59+05:30",
 	      "employmentType": "FULL_TIME",
 	      "occupationalCategory": "13-1161.00 - Market Research Analysts and Marketing Specialists",
 	      "industry": "Digital Marketing & Advertising",
@@ -125,7 +125,7 @@
 	        "value": "KDM-META-03"
 	      },
 	      "datePosted": "2026-01-15T09:00:00+05:30",
-	      "validThrough": "2026-12-31T23:59:59+05:30",
+	      "validThrough": "2027-12-31T23:59:59+05:30",
 	      "employmentType": "FULL_TIME",
 	      "occupationalCategory": "13-1161.00 - Market Research Analysts and Marketing Specialists",
 	      "industry": "Digital Marketing & Advertising",
@@ -172,7 +172,7 @@
 	        "value": "KDM-VID-06"
 	      },
 	      "datePosted": "2026-01-15T09:00:00+05:30",
-	      "validThrough": "2026-12-31T23:59:59+05:30",
+	      "validThrough": "2027-12-31T23:59:59+05:30",
 	      "employmentType": "FULL_TIME",
 	      "occupationalCategory": "27-4032.00 - Film and Video Editors",
 	      "industry": "Media Production & Digital Marketing",
@@ -209,7 +209,7 @@
 	        "value": "KDM-INT-SEO-01"
 	      },
 	      "datePosted": "2026-01-15T09:00:00+05:30",
-	      "validThrough": "2026-12-31T23:59:59+05:30",
+	      "validThrough": "2027-12-31T23:59:59+05:30",
 	      "employmentType": "INTERN",
 	      "occupationalCategory": "13-1161.00 - Market Research Analysts and Marketing Specialists",
 	      "industry": "Digital Marketing",
@@ -251,7 +251,7 @@
 	        "value": "KDM-INT-PPC-02"
 	      },
 	      "datePosted": "2026-01-15T09:00:00+05:30",
-	      "validThrough": "2026-12-31T23:59:59+05:30",
+	      "validThrough": "2027-12-31T23:59:59+05:30",
 	      "employmentType": "INTERN",
 	      "occupationalCategory": "13-1161.00 - Market Research Analysts and Marketing Specialists",
 	      "industry": "Digital Marketing & Paid Media",
@@ -293,7 +293,7 @@
 	        "value": "KDM-INT-VID-03"
 	      },
 	      "datePosted": "2026-01-15T09:00:00+05:30",
-	      "validThrough": "2026-12-31T23:59:59+05:30",
+	      "validThrough": "2027-12-31T23:59:59+05:30",
 	      "employmentType": "INTERN",
 	      "occupationalCategory": "27-4032.00 - Film and Video Editors",
 	      "industry": "Media Production & Digital Marketing",

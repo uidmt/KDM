@@ -2088,7 +2088,7 @@
 							<div class="kdm-faq-offer-card">
 								<div
 									style="font-size: 11px; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">
-									🎓 ADMISSION OPEN 2026
+									🎓 ADMISSION OPEN 2027
 								</div>
 								<h4>Talk to ORM Mentor</h4>
 								<p style="font-size: 13px; color: #cbd5e1; margin-bottom: 12px; line-height: 1.45;">Get

@@ -495,7 +495,7 @@
 				</div>
 				<div class="kdm-portfolio-filter-tabs">
 					<button type="button" class="kdm-portfolio-tab-btn active" onclick="setPortfolioTab('all', this)"><i class="fa fa-th-large"></i> All Websites (130+)</button>
-					<button type="button" class="kdm-portfolio-tab-btn tab-latest" onclick="setPortfolioTab('latest', this)"><i class="fa fa-star"></i> ✨ Latest Projects (2025-2026)</button>
+					<button type="button" class="kdm-portfolio-tab-btn tab-latest" onclick="setPortfolioTab('latest', this)"><i class="fa fa-star"></i> ✨ Latest Projects (2025-2027)</button>
 					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('healthcare', this)"><i class="fa fa-heartbeat"></i> Healthcare &amp; Clinics</button>
 					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('astrology', this)"><i class="fa fa-gem"></i> Astrology &amp; Spiritual</button>
 					<button type="button" class="kdm-portfolio-tab-btn" onclick="setPortfolioTab('immigration', this)"><i class="fa fa-plane"></i> Visa &amp; Immigration</button>
@@ -527,7 +527,7 @@
 						</div>
 					</div>
 					<div class="kdm-portfolio-card-info">
-						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2027)</span>
 						<h4 class="kdm-portfolio-title">Latest Website Project #1</h4>
 						<div class="kdm-portfolio-meta">
 							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
@@ -554,7 +554,7 @@
 						</div>
 					</div>
 					<div class="kdm-portfolio-card-info">
-						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2027)</span>
 						<h4 class="kdm-portfolio-title">Latest Website Project #2</h4>
 						<div class="kdm-portfolio-meta">
 							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
@@ -581,7 +581,7 @@
 						</div>
 					</div>
 					<div class="kdm-portfolio-card-info">
-						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2027)</span>
 						<h4 class="kdm-portfolio-title">Latest Website Project #3</h4>
 						<div class="kdm-portfolio-meta">
 							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
@@ -608,7 +608,7 @@
 						</div>
 					</div>
 					<div class="kdm-portfolio-card-info">
-						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2027)</span>
 						<h4 class="kdm-portfolio-title">Latest Website Project #4</h4>
 						<div class="kdm-portfolio-meta">
 							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
@@ -635,7 +635,7 @@
 						</div>
 					</div>
 					<div class="kdm-portfolio-card-info">
-						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2027)</span>
 						<h4 class="kdm-portfolio-title">Latest Website Project #5</h4>
 						<div class="kdm-portfolio-meta">
 							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
@@ -662,7 +662,7 @@
 						</div>
 					</div>
 					<div class="kdm-portfolio-card-info">
-						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2026)</span>
+						<span class="kdm-portfolio-badge badge-latest"><i class="fa fa-star"></i> LATEST RELEASE (2025 - 2027)</span>
 						<h4 class="kdm-portfolio-title">Latest Website Project #6</h4>
 						<div class="kdm-portfolio-meta">
 							<span><i class="fa fa-check-circle"></i> Custom UI/UX</span>
