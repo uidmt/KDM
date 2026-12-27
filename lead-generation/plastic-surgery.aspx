@@ -1108,51 +1108,9 @@
               <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
+                    <img src="../images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Logo" loading="lazy" decoding="async" />
                   </div>
-                  <span class="kdm-client-marquee-name">AdGro Hair Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/age-hair-transplant.webp" alt="AGE Plastic Surgery Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">AGE Plastic Surgery</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/aishh.webp" alt="AISHH Hair & Aesthetic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">AISHH Hair & Aesthetic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/auqual-logo.webp" alt="Auqual Hair Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Auqual Hair Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Clinic Mumbai Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Cara Clinic Mumbai</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/chavan-cosmetic-clinic.webp" alt="Chavan Cosmetic Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Chavan Cosmetic Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/city-clinic.webp" alt="City Hair & Skin Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">City Hair & Skin Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/cliniq-hair-transplant.webp" alt="Cliniq Plastic Surgery Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Cliniq Plastic Surgery</span>
+                  <span class="kdm-client-marquee-name">Dr. P.K. Talwar</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
@@ -1162,54 +1120,22 @@
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Seth Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">DNCC - Dr. Nishita Seth</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dr-compass.webp" alt="Dr. Compass Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Dr. Compass Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/drgcgautamchaoudhary.webp" alt="Dr. Gautam Choudhary Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Dr. Gautam Choudhary</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/drgirishsharma%20karnal.webp" alt="Dr. Girish Sharma Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Dr. Girish Sharma</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Dr. P.K. Talwar</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Dr. Sanjay Parashar</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
+                    <img src="../images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Seth Logo" loading="lazy" decoding="async" />
                   </div>
-                  <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
+                  <span class="kdm-client-marquee-name">DNCC - Dr. Nishita Seth</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Aesthetic Clinic Logo" loading="lazy" decoding="async" />
+                    <img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
                   </div>
-                  <span class="kdm-client-marquee-name">Eterna Aesthetic Clinic</span>
+                  <span class="kdm-client-marquee-name">QHT Hair Clinic</span>
                 </div>
-              </div>
-              <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
@@ -1260,18 +1186,6 @@
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/cocoona.webp" alt="Cocoona Aesthetic Centre Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Cocoona Aesthetic Centre</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Seth Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">DNCC - Dr. Nishita Seth</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/dr-compass.webp" alt="Dr. Compass Clinic Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Dr. Compass Clinic</span>
@@ -1290,18 +1204,6 @@
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Dr. P.K. Talwar</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Dr. Sanjay Parashar</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
@@ -1312,10 +1214,6 @@
                   </div>
                   <span class="kdm-client-marquee-name">Eterna Aesthetic Clinic</span>
                 </div>
-              </div>
-						</div>
-						<div class="kdm-client-marquee-track kdm-marquee-right">
-              <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Plastic Surgery Logo" loading="lazy" decoding="async" />
@@ -1328,6 +1226,132 @@
                   </div>
                   <span class="kdm-client-marquee-name">HairTransplant Success Stories</span>
                 </div>
+              </div>
+              <div class="kdm-client-marquee-group">
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Dr. P.K. Talwar</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/cocoona.webp" alt="Cocoona Aesthetic Centre Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Cocoona Aesthetic Centre</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Dr. Sanjay Parashar</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Seth Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">DNCC - Dr. Nishita Seth</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">QHT Hair Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/adgrohair.webp" alt="AdGro Hair Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AdGro Hair Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/age-hair-transplant.webp" alt="AGE Plastic Surgery Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AGE Plastic Surgery</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/aishh.webp" alt="AISHH Hair & Aesthetic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">AISHH Hair & Aesthetic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/auqual-logo.webp" alt="Auqual Hair Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Auqual Hair Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Clinic Mumbai Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Cara Clinic Mumbai</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/chavan-cosmetic-clinic.webp" alt="Chavan Cosmetic Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Chavan Cosmetic Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/city-clinic.webp" alt="City Hair & Skin Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">City Hair & Skin Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/cliniq-hair-transplant.webp" alt="Cliniq Plastic Surgery Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Cliniq Plastic Surgery</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/dr-compass.webp" alt="Dr. Compass Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Dr. Compass Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/drgcgautamchaoudhary.webp" alt="Dr. Gautam Choudhary Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Dr. Gautam Choudhary</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/drgirishsharma%20karnal.webp" alt="Dr. Girish Sharma Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Dr. Girish Sharma</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/enhance-clinic.webp" alt="Enhance Hair Clinics Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Enhance Hair Clinics</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/Eterna%20Aesthetic%20Clinic%20EVA.webp" alt="Eterna Aesthetic Clinic Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Eterna Aesthetic Clinic</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Plastic Surgery Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">Fuse Plastic Surgery</span>
+                </div>
+                <div class="kdm-client-marquee-item">
+                  <div class="kdm-client-marquee-img-wrap">
+                    <img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
+                  </div>
+                  <span class="kdm-client-marquee-name">HairTransplant Success Stories</span>
+                </div>
+              </div>
+						</div>
+						<div class="kdm-client-marquee-track kdm-marquee-right">
+              <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/heal24.webp" alt="Heal24 Hair Clinic Logo" loading="lazy" decoding="async" />
@@ -1375,12 +1399,6 @@
                     <img src="../images/client/hair-cosmetic-surgeon/procerus-clinic.webp" alt="Procerus Clinic Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Procerus Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">QHT Hair Clinic</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
@@ -1428,18 +1446,6 @@
               <div class="kdm-client-marquee-group">
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Fuse Plastic Surgery Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">Fuse Plastic Surgery</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">HairTransplant Success Stories</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
                     <img src="../images/client/hair-cosmetic-surgeon/heal24.webp" alt="Heal24 Hair Clinic Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Heal24 Hair Clinic</span>
@@ -1485,12 +1491,6 @@
                     <img src="../images/client/hair-cosmetic-surgeon/procerus-clinic.webp" alt="Procerus Clinic Logo" loading="lazy" decoding="async" />
                   </div>
                   <span class="kdm-client-marquee-name">Procerus Clinic</span>
-                </div>
-                <div class="kdm-client-marquee-item">
-                  <div class="kdm-client-marquee-img-wrap">
-                    <img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="kdm-client-marquee-name">QHT Hair Clinic</span>
                 </div>
                 <div class="kdm-client-marquee-item">
                   <div class="kdm-client-marquee-img-wrap">
@@ -1590,110 +1590,6 @@
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>QHT Hair Clinic</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads across PAN India &amp; Tier 1/2 cities for Plastic Surgery &amp; Cosmetic &amp; Plastic Surgery
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Refined Meta lead form qualification and Google Search city targeting to filter out low-budget inquiries and boost serious consultations.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+115%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+28%</div>
-											<div class="lg-metric-lbl">Conversion Rate</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/vlcc-hair-build.webp" alt="VLCC Hair Build Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>VLCC Hair Build</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads across PAN India centers for Non-Surgical &amp; Surgical Cosmetic &amp; Plastic Surgery
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Restructured center-wise ad sets with localized radius targeting and weekly lead quality audits across major metro clinics.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+85%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+22%</div>
-											<div class="lg-metric-lbl">Conversion Rate</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Dr. A's Clinic (Fuse Plastic Surgery) Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Dr. A's Clinic (Fuse Plastic Surgery)</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Delhi NCR, Mumbai &amp; UK/USA medical tourists for Plastic Surgery &amp; Corrective Cosmetic &amp; Plastic Surgery
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Focused Google Search on high-intent procedure keywords paired with surgeon explainer videos to improve consultation show-up rates.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-26%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+31%</div>
-											<div class="lg-metric-lbl">Conversion Rate</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>HairTransplant Success Stories</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads across PAN India &amp; Tier 1/2 cities for Plastic Surgery &amp; Cosmetic &amp; Plastic Surgery
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built patient-journey video storytelling and NMC-safe Meta lead funnels with WhatsApp consultation scheduling.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+102%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-29%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
 										<img src="../images/client/hair-cosmetic-surgeon/dr-pk-talwar.webp" alt="Dr. P.K. Talwar Logo" loading="lazy" decoding="async" />
 									</div>
 									<h3>Dr. P.K. Talwar</h3>
@@ -1716,59 +1612,6 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/scala-clinic.webp" alt="Scala Hair Clinic Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Scala Hair Clinic</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Metro &amp; Tier 1 cities of India for Plastic Surgery &amp; Cosmetic &amp; Plastic Surgery
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Replaced broad ad targeting with NMC-compliant educational creatives and WhatsApp callback automation to reduce wasted spend.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+95%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">-28%</div>
-											<div class="lg-metric-lbl">CPL Reduction</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
-							<div class="lg-case-card">
-								<div>
-									<div class="lg-case-logo-wrap">
-										<img src="../images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Clinic Mumbai Logo" loading="lazy" decoding="async" />
-									</div>
-									<h3>Cara Clinic Mumbai</h3>
-									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
-										<strong>Focus:</strong> Patient leads from Mumbai &amp; Western India for Plastic Surgery &amp; Aesthetic Procedures
-									</p>
-									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built hyper-local Google Map Pack visibility and Mumbai-focused Instagram Reels funnels for consistent clinic walk-ins.</p>
-								</div>
-								<div>
-									<div class="lg-case-metrics">
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+88%</div>
-											<div class="lg-metric-lbl">Qualified Leads</div>
-										</div>
-										<div class="lg-metric-pill">
-											<div class="lg-metric-val">+24%</div>
-											<div class="lg-metric-lbl">Conversion Rate</div>
-										</div>
-									</div>
-									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
-								</div>
-							</div>
-
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
@@ -1794,7 +1637,206 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/dr-sanjay-parashar.webp" alt="Dr. Sanjay Parashar Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Dr. Sanjay Parashar</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> International &amp; Dubai plastic surgery leads for Liposuction, Rhinoplasty, Tummy Tuck &amp; Body Contouring
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Scaled high-net-worth patient inquiries across UAE and GCC with policy-compliant Search &amp; Meta video consultation funnels.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+165%</div>
+											<div class="lg-metric-lbl">Surgical Inquiries</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">4.6x</div>
+											<div class="lg-metric-lbl">Campaign ROAS</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/dncc_dr-nishita%20seth-cosmetic%20surgeon.webp" alt="DNCC - Dr. Nishita Seth Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>DNCC - Dr. Nishita Seth</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Cosmetic &amp; plastic surgery consultations for Rhinoplasty, Facelift, Blepharoplasty &amp; Aesthetic Procedures
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built hyper-local Google Ads and Instagram Reels retargeting funnels driving pre-screened surgical bookings.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+140%</div>
+											<div class="lg-metric-lbl">Booked Consults</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-36%</div>
+											<div class="lg-metric-lbl">Cost Per Lead</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/qht.webp" alt="QHT Hair Clinic Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>QHT Hair Clinic</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads across PAN India &amp; Tier 1/2 cities for Plastic Surgery &amp; Cosmetic &amp; Plastic Surgery
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Refined Meta lead form qualification and Google Search city targeting to filter out low-budget inquiries and boost serious consultations.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+115%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+28%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/vlcc-hair-build.webp" alt="VLCC Hair Build Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>VLCC Hair Build</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads across PAN India centers for Non-Surgical &amp; Surgical Cosmetic &amp; Plastic Surgery
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Restructured center-wise ad sets with localized radius targeting and weekly lead quality audits across major metro clinics.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+85%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+22%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/dr_as_logo_fuse-hair-transplantwebp.webp" alt="Dr. A's Clinic (Fuse Plastic Surgery) Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Dr. A's Clinic (Fuse Plastic Surgery)</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads from Delhi NCR, Mumbai &amp; UK/USA medical tourists for Plastic Surgery &amp; Corrective Cosmetic &amp; Plastic Surgery
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Focused Google Search on high-intent procedure keywords paired with surgeon explainer videos to improve consultation show-up rates.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-26%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+31%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/HairTransplant%20Success%20Stories.webp" alt="HairTransplant Success Stories Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>HairTransplant Success Stories</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads across PAN India &amp; Tier 1/2 cities for Plastic Surgery &amp; Cosmetic &amp; Plastic Surgery
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built patient-journey video storytelling and NMC-safe Meta lead funnels with WhatsApp consultation scheduling.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+102%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-29%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/scala-clinic.webp" alt="Scala Hair Clinic Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Scala Hair Clinic</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads from Metro &amp; Tier 1 cities of India for Plastic Surgery &amp; Cosmetic &amp; Plastic Surgery
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Replaced broad ad targeting with NMC-compliant educational creatives and WhatsApp callback automation to reduce wasted spend.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+95%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">-28%</div>
+											<div class="lg-metric-lbl">CPL Reduction</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
+							<div class="lg-case-card">
+								<div>
+									<div class="lg-case-logo-wrap">
+										<img src="../images/client/hair-cosmetic-surgeon/cara_clinic_cosmetic%20surgeon%20mumbai.webp" alt="Cara Clinic Mumbai Logo" loading="lazy" decoding="async" />
+									</div>
+									<h3>Cara Clinic Mumbai</h3>
+									<p style="font-size: 13px; color: #64748b; margin-bottom: 6px;">
+										<strong>Focus:</strong> Patient leads from Mumbai &amp; Western India for Plastic Surgery &amp; Aesthetic Procedures
+									</p>
+									<p style="font-size: 13px; color: #475569; line-height: 1.5;">Built hyper-local Google Map Pack visibility and Mumbai-focused Instagram Reels funnels for consistent clinic walk-ins.</p>
+								</div>
+								<div>
+									<div class="lg-case-metrics">
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+88%</div>
+											<div class="lg-metric-lbl">Qualified Leads</div>
+										</div>
+										<div class="lg-metric-pill">
+											<div class="lg-metric-val">+24%</div>
+											<div class="lg-metric-lbl">Conversion Rate</div>
+										</div>
+									</div>
+									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
+								</div>
+							</div>
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
@@ -1820,7 +1862,6 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
@@ -1846,7 +1887,6 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
@@ -1872,7 +1912,6 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
@@ -1898,7 +1937,6 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-
 							<div class="lg-case-card">
 								<div>
 									<div class="lg-case-logo-wrap">
@@ -1924,7 +1962,7 @@
 									<a href="javascript:void(0);" onclick="openGlobalPopupForm()" class="lg-btn-glow" style="width: 100%; text-align: center; font-size: 13px; padding: 9px;"><i class="fa fa-bolt"></i> Get Similar Results</a>
 								</div>
 							</div>
-                </div>
+						</div>
             </div>
         </div>
     </section>
