@@ -198,11 +198,14 @@
   padding: 0 !important;
   margin: 0 !important;
   font-family: inherit !important;
+  text-align: left !important;
+  direction: ltr !important;
 }
 
 .kdm-search-input::placeholder {
   color: #94a3b8 !important;
   font-weight: 400 !important;
+  text-align: left !important;
 }
 
 .kdm-search-clear-btn {
