@@ -1009,7 +1009,7 @@
                             <h3>Get Your Free Clinic Growth Strategy</h3>
                             <p>Fill the details and our team will get in touch to discuss a patient acquisition plan for your clinic.</p>
                         </div>
-                        <form id="lgHeroForm" method="post" action="hair-transplant.aspx">
+                        <form id="lgHeroForm" method="post" action="plastic-surgery.aspx">
                             <input type="text" name="lg_honey" value="" style="display:none !important;" tabindex="-1" autocomplete="off" />
                             <div class="lg-input-group">
                                 <i class="fa fa-user lg-input-icon"></i>
@@ -2288,7 +2288,7 @@
                     <h3>Get Your Free Clinic Growth Strategy</h3>
                     <p>Fill the details and our team will get in touch to discuss a patient acquisition plan for your clinic.</p>
                 </div>
-                <form id="lgPopupForm" method="post" action="hair-transplant.aspx">
+                <form id="lgPopupForm" method="post" action="plastic-surgery.aspx">
                     <input type="text" name="lg_honey" value="" style="display:none !important;" tabindex="-1" autocomplete="off" />
                     <div class="lg-input-group">
                         <i class="fa fa-user lg-input-icon"></i>
