@@ -4039,13 +4039,6 @@
     "k": "photographers blog topics photographers blogs, latest blog topics for photographers, blog title for photographers"
   },
   {
-    "t": "Plastic Surgery Lead Generation: Proven Strategies to Attract Qualified Patients",
-    "u": "https://www.kingofdigitalmarketing.com/blog/plastic-surgery-lead-generation.aspx",
-    "c": "Blog",
-    "d": "Discover proven plastic surgery lead generation strategies to attract more qualified patients through SEO, Google Ads, Facebook...",
-    "k": "plastic surgery lead generation plastic surgery lead generation, cosmetic surgery lead generation, lead generation for plastic surgeons, plastic surgeon marketing company, plastic su"
-  },
-  {
     "t": "Politicians, Election Campaigns Latest Blog Ideas, Politicians, Election Campaigns Blog Topics",
     "u": "https://www.kingofdigitalmarketing.com/blog/politicians-blog-topics.aspx",
     "c": "Blog",

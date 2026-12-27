@@ -2712,28 +2712,6 @@
 					</div>
 
 					<div class="blog-card" style="display: none;">
-						<a href="plastic-surgery-lead-generation.aspx">
-							<img src="images/plastic-surgery-lead-generation.webp" 
-								onerror="this.onerror=null; this.src='../images/logo.webp';"
-								alt="Plastic Surgery Lead Generation"
-								loading="lazy" decoding="async">
-						</a>
-						<div class="blog-content">
-							<div class="blog-category">Digital Marketing</div>
-							<a href="plastic-surgery-lead-generation.aspx">
-								<div class="blog-title">Plastic Surgery Lead Generation</div>
-							</a>
-							<div class="blog-description">Discover proven plastic surgery lead generation strategies to attract more qualified patients through SEO, Google Ads, Facebook advertising, and lead management. Learn...
-								<a href="plastic-surgery-lead-generation.aspx" class="read-more-btn">Read More</a>
-							</div>
-							<div class="blog-meta">
-								<span>By<a href="https://www.kingofdigitalmarketing.com/"> King of Digital Marketing</a></span>
-								<span>September 10, 2026</span>
-							</div>
-						</div>
-					</div>
-
-					<div class="blog-card" style="display: none;">
 						<a href="ro-repair-agency-blog-topics.aspx">
 							<img src="images/RO%20Repair%20Blog.webp" 
 								onerror="this.onerror=null; this.src='../images/logo.webp';"
