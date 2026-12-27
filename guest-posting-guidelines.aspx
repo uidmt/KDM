@@ -13,12 +13,10 @@
     <meta property="og:image" content="https://www.kingofdigitalmarketing.com/images/SEO-Package.png">
     <meta property="og:description"
       content="Read our guest post rules before submitting. Share your knowledge through quality content and reach a wide audience by getting published on our blog.">
-    <meta property="og:url" content="https://www.kingofdigitalmarketing.com/SEO-Package.aspx">
+    <meta property="og:url" content="https://www.kingofdigitalmarketing.com/guest-posting-guidelines.aspx">
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image">
     <link href="css/main.css" rel="stylesheet">
-        <script src="js/kdm-faq.js"></script>
-</div>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
 <!--Header Ends-->
@@ -1062,5 +1060,5 @@
       <div class="container">
         <hr class="tall">
       </div>
-    <script src="js/kdm-faq.js"></script>
+    </div>
 </asp:Content>
