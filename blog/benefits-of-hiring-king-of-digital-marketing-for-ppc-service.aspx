@@ -16,8 +16,8 @@
 <meta property="og:url" content="https://www.kingofdigitalmarketing.com/blog/Benefits-of-hiring-king-of-digital-marketing-for-ppc-service.aspx">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website" />
-<link rel="canonical" href="https://www.kingofdigitalmarketing.com/blog/Benefits-of-hiring-king-of-digital-marketing-for-ppc-service.aspx" />
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.kingofdigitalmarketing.com/blog/benefits-of-hiring-king-of-digital-marketing-for-ppc-service.aspx" />
+<meta name="robots" content="index, follow" />
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
 <div role="main" class="main">
