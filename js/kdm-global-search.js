@@ -2457,6 +2457,13 @@
     "k": "astrology lead generation, astrologer marketing, numerology lead generation, tarot card reader leads, vastu consultant leads, kundali consultation leads"
   },
   {
+    "t": "Plastic Surgery Lead Generation Services",
+    "u": "https://www.kingofdigitalmarketing.com/lead-generation/plastic-surgery.aspx",
+    "c": "Service",
+    "d": "Generate high-intent plastic surgery & cosmetic procedure consultations for Rhinoplasty, Liposuction, Gynecomastia & Body Contouring.",
+    "k": "plastic surgery lead generation, cosmetic surgery lead generation, plastic surgeon marketing, rhinoplasty leads, liposuction leads, gynecomastia leads"
+  },
+  {
     "t": "Our Team",
     "u": "https://www.kingofdigitalmarketing.com/team.aspx",
     "c": "Resource",
