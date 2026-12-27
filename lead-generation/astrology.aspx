@@ -1,4 +1,4 @@
-<%@ Page Language="C#" MasterPageFile="~/lead-generation/LandingMaster.master" AutoEventWireup="true" CodeFile="astrology.aspx.cs" Inherits="AstrologyLeadGen" %>
+<%@ Page Language="C#" MasterPageFile="~/lead-generation/LandingMaster.master" AutoEventWireup="true" CodeFile="LeadGenCommon.aspx.cs" Inherits="LeadGenCommon" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
     <title>Astrology, Numerology, Tarot &amp; Vastu Lead Generation Services | Paid Consultations</title>

@@ -1,4 +1,4 @@
-<%@ Page Language="C#" MasterPageFile="~/lead-generation/LandingMaster.master" AutoEventWireup="true" CodeFile="hair-transplant.aspx.cs" Inherits="HairTransplantLeadGen" %>
+<%@ Page Language="C#" MasterPageFile="~/lead-generation/LandingMaster.master" AutoEventWireup="true" CodeFile="LeadGenCommon.aspx.cs" Inherits="LeadGenCommon" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
     <title>Hair Transplant Lead Generation Services | High-Intent Patient Bookings</title>
