@@ -897,7 +897,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 02</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="Search-Engine-Optimization.aspx">Local SEO for Pet Shops & Vet Clinics</a></h3>
+              <h3 class="kdm-yg-card-title">Local SEO for Pet Shops & Vet Clinics</h3>
               <p class="kdm-yg-card-desc">Rank in Google Local 3-Pack for high-intent searches like 'pet store near me', 'dog grooming in [locality]', and 'emergency vet clinic'.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Google Local 3-Pack Optimization</div>
@@ -908,7 +908,6 @@
                 <i class="fa fa-search"></i> <strong>What We Deliver:</strong> Local Audit &rarr; Local Schema &rarr; Top 3 Maps &bull; +480% Local Search
               </div>
             </div>
-            <a href="Search-Engine-Optimization.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 3: Google Local & Search PPC Ads -->
@@ -922,7 +921,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 03</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="google-adwords-ppc-services.aspx">Google Local & Search PPC Ads</a></h3>
+              <h3 class="kdm-yg-card-title">Google Local & Search PPC Ads</h3>
               <p class="kdm-yg-card-desc">High-intent Google Ads targeting pet parents actively looking for specialty veterinary care, prescription food, and grooming packages.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Exact-Match Pet Care Keywords</div>
@@ -933,7 +932,6 @@
                 <i class="fa fa-bullseye"></i> <strong>What We Deliver:</strong> Local Intent &rarr; Booking Landing &rarr; Clinic Visit &bull; 5.6x Marketing ROAS
               </div>
             </div>
-            <a href="google-adwords-ppc-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 4: Instagram Pet Transformation Reels & Social Media -->
@@ -947,7 +945,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 04</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="social-media-optimization.aspx">Instagram Pet Transformation Reels & Social Media</a></h3>
+              <h3 class="kdm-yg-card-title">Instagram Pet Transformation Reels & Social Media</h3>
               <p class="kdm-yg-card-desc">Heartwarming pet grooming before-and-after video Reels and adorable pet parent community posts that go viral locally.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Viral Pet Grooming Transformation Reels</div>
@@ -958,7 +956,6 @@
                 <i class="fa fa-heart"></i> <strong>What We Deliver:</strong> Reel Production &rarr; Targeted Meta &rarr; Booked Slots &bull; 500+ Monthly Bookings
               </div>
             </div>
-            <a href="social-media-optimization.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 5: Content Marketing & Pet Care Guides -->
@@ -972,7 +969,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 05</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="content-writing-services.aspx">Content Marketing & Pet Care Guides</a></h3>
+              <h3 class="kdm-yg-card-title">Content Marketing & Pet Care Guides</h3>
               <p class="kdm-yg-card-desc">Veterinarian-approved pet health guides, breed nutrition articles, and puppy training tips that establish your clinic as a trusted authority.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Breed-Specific Nutritional Guides</div>
@@ -983,7 +980,6 @@
                 <i class="fa fa-file-text"></i> <strong>What We Deliver:</strong> Pet Health Topic &rarr; Expert Copy &rarr; Organic Traffic &bull; 75k+ Pet Parents
               </div>
             </div>
-            <a href="content-writing-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 6: Grooming Appointment & Food Refill Lead Gen -->
@@ -1022,7 +1018,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 07</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="ai-search-optimization-services.aspx">Generative AI Search Optimization (GEO)</a></h3>
+              <h3 class="kdm-yg-card-title">Generative AI Search Optimization (GEO)</h3>
               <p class="kdm-yg-card-desc">Optimize your pet clinic and retail store entity for ChatGPT and Gemini to be recommended as the top pet care provider in your city.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Pet Care Entity Knowledge Graph</div>
@@ -1033,7 +1029,6 @@
                 <i class="fa fa-microchip"></i> <strong>What We Deliver:</strong> Entity Graph &rarr; AI Citation &rarr; AI Recommended &bull; Top AI Recommendation
               </div>
             </div>
-            <a href="ai-search-optimization-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 8: Analytics, LTV Tracking & Reorder Dashboards -->
@@ -1047,7 +1042,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 08</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="digital-marketing-consulting-services.aspx">Analytics, LTV Tracking & Reorder Dashboards</a></h3>
+              <h3 class="kdm-yg-card-title">Analytics, LTV Tracking & Reorder Dashboards</h3>
               <p class="kdm-yg-card-desc">Live tracking dashboards showing exact customer acquisition cost (CAC), customer lifetime value (LTV), and repeat monthly supply orders.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Server-Side Meta CAPI & GA4</div>
@@ -1058,7 +1053,6 @@
                 <i class="fa fa-pie-chart"></i> <strong>What We Deliver:</strong> Pixel Tracking &rarr; Data Dashboard &rarr; Scale Orders &bull; 100% Transparent ROI
               </div>
             </div>
-            <a href="digital-marketing-consulting-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 9: ORM & Google 5-Star Review Management -->
@@ -1072,7 +1066,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 09</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="online-reputation-management.aspx">ORM & Google 5-Star Review Management</a></h3>
+              <h3 class="kdm-yg-card-title">ORM & Google 5-Star Review Management</h3>
               <p class="kdm-yg-card-desc">Build unbreakable trust with automated 5-star Google review collection flows sent to pet parents following successful spa or clinic visits.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Automated Post-Visit Review Prompts</div>
@@ -1083,7 +1077,6 @@
                 <i class="fa fa-star"></i> <strong>What We Deliver:</strong> Review Bot &rarr; 5★ Google Maps &rarr; Loving Trust &bull; 4.9★ Store Rating
               </div>
             </div>
-            <a href="online-reputation-management.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
         </div>
       </div>

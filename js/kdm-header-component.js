@@ -267,7 +267,6 @@
                       <a href="${rootUrl}Our-Portfolio.aspx" class="kdm-v2-btn-link">PORTFOLIO</a>
                       <a href="${rootUrl}industries-we-serve.aspx" class="kdm-v2-btn-link">INDUSTRIES SERVED</a>
                       <a href="${rootUrl}seo-case-study.aspx" class="kdm-v2-btn-link">CASE STUDY</a>
-                      <a href="${rootUrl}award-and-recognition.aspx" class="kdm-v2-btn-link">AWARDS &amp; RECOGNITION</a>
                     </div>
                   </div>
                 </div>

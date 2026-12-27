@@ -897,7 +897,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 02</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="Search-Engine-Optimization.aspx">Local SEO & Google Maps Nightlife Optimization</a></h3>
+              <h3 class="kdm-yg-card-title">Local SEO & Google Maps Nightlife Optimization</h3>
               <p class="kdm-yg-card-desc">Rank #1 for high-volume local searches like 'best nightclubs in [city]', 'rooftop lounges with DJ', and 'weekend party spots'.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Google Local 3-Pack Dominance</div>
@@ -908,7 +908,6 @@
                 <i class="fa fa-search"></i> <strong>What We Deliver:</strong> Local Audit &rarr; Event Schema &rarr; Top 3 Maps &bull; +520% Local Traffic
               </div>
             </div>
-            <a href="Search-Engine-Optimization.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 3: Google Local Ads & Weekend Search PPC -->
@@ -922,7 +921,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 03</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="google-adwords-ppc-services.aspx">Google Local Ads & Weekend Search PPC</a></h3>
+              <h3 class="kdm-yg-card-title">Google Local Ads & Weekend Search PPC</h3>
               <p class="kdm-yg-card-desc">Geo-targeted Google Local Ads running Thursday through Sunday targeting partygoers and tourists searching for clubs nearby.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Radius Geo-Fencing (15km)</div>
@@ -933,7 +932,6 @@
                 <i class="fa fa-bullseye"></i> <strong>What We Deliver:</strong> Weekend Intent &rarr; Event Landing &rarr; Packed Floor &bull; 6.2x Bar & Table ROAS
               </div>
             </div>
-            <a href="google-adwords-ppc-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 4: Instagram Viral Reels & Nightlife Marketing -->
@@ -947,7 +945,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 04</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="social-media-optimization.aspx">Instagram Viral Reels & Nightlife Marketing</a></h3>
+              <h3 class="kdm-yg-card-title">Instagram Viral Reels & Nightlife Marketing</h3>
               <p class="kdm-yg-card-desc">Electrifying video Reels featuring packed dance floors, DJ drops, signature cocktails, and VIP sparklers creating unstoppable local FOMO.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Viral 4K DJ Drop & Crowd Reels</div>
@@ -958,7 +956,6 @@
                 <i class="fa fa-heart"></i> <strong>What We Deliver:</strong> Reel Production &rarr; Targeted Meta &rarr; Direct RSVP &bull; 800+ RSVPs / Week
               </div>
             </div>
-            <a href="social-media-optimization.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 5: Content Marketing & DJ Event Promo -->
@@ -972,7 +969,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 05</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="content-writing-services.aspx">Content Marketing & DJ Event Promo</a></h3>
+              <h3 class="kdm-yg-card-title">Content Marketing & DJ Event Promo</h3>
               <p class="kdm-yg-card-desc">Artist interview features, weekend party guides, and cocktail mixology blogs that build sustained buzz for upcoming festival nights.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Artist Spotlight Stories</div>
@@ -983,7 +980,6 @@
                 <i class="fa fa-file-text"></i> <strong>What We Deliver:</strong> Artist Feature &rarr; Viral Promo &rarr; Sold Out Night &bull; 120k+ Impressions
               </div>
             </div>
-            <a href="content-writing-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 6: VIP Table Booking & Direct Ticketing Funnels -->
@@ -1022,7 +1018,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 07</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="ai-search-optimization-services.aspx">Generative AI Search Optimization (GEO)</a></h3>
+              <h3 class="kdm-yg-card-title">Generative AI Search Optimization (GEO)</h3>
               <p class="kdm-yg-card-desc">Optimize your club and lounge entity for ChatGPT and Gemini to be recommended as the #1 nightlife and party destination in your city.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Nightlife Entity Knowledge Graph</div>
@@ -1033,7 +1029,6 @@
                 <i class="fa fa-microchip"></i> <strong>What We Deliver:</strong> Entity Graph &rarr; AI Citation &rarr; AI Recommended &bull; Top AI Recommendation
               </div>
             </div>
-            <a href="ai-search-optimization-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 8: Analytics, Guest List & Bar Spend Tracking -->
@@ -1047,7 +1042,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 08</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="digital-marketing-consulting-services.aspx">Analytics, Guest List & Bar Spend Tracking</a></h3>
+              <h3 class="kdm-yg-card-title">Analytics, Guest List & Bar Spend Tracking</h3>
               <p class="kdm-yg-card-desc">Real-time analytics tracking cost per guest RSVP, VIP table acquisition cost, weekend covers, and return on entertainment ad spend.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Server-Side Meta CAPI & GA4</div>
@@ -1058,7 +1053,6 @@
                 <i class="fa fa-pie-chart"></i> <strong>What We Deliver:</strong> Pixel Tracking &rarr; Data Dashboard &rarr; Scale Capacity &bull; 100% Transparent ROI
               </div>
             </div>
-            <a href="digital-marketing-consulting-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 9: ORM & Google 5-Star Review Management -->
@@ -1072,7 +1066,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 09</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="online-reputation-management.aspx">ORM & Google 5-Star Review Management</a></h3>
+              <h3 class="kdm-yg-card-title">ORM & Google 5-Star Review Management</h3>
               <p class="kdm-yg-card-desc">Maintain an exceptional 4.9-star rating on Google Maps with automated review prompts for VIP patrons while mitigating door disputes.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Automated Post-Visit Review Prompts</div>
@@ -1083,7 +1077,6 @@
                 <i class="fa fa-star"></i> <strong>What We Deliver:</strong> Review Bot &rarr; 5★ Google Maps &rarr; VIP Reputation &bull; 4.9★ Venue Rating
               </div>
             </div>
-            <a href="online-reputation-management.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
         </div>
       </div>

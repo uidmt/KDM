@@ -235,7 +235,6 @@
 				<ul>
 					<li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
 					<li class="breadcrumb-sep">/</li>
-					<li><a href="services.aspx">Services</a></li>
 					<li class="breadcrumb-sep">/</li>
 					<li class="breadcrumb-current">Java Software Development Services</li>
 				</ul>

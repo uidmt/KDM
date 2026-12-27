@@ -897,7 +897,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 02</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="Search-Engine-Optimization.aspx">SEO for Insurance Brokers & Agencies</a></h3>
+              <h3 class="kdm-yg-card-title">SEO for Insurance Brokers & Agencies</h3>
               <p class="kdm-yg-card-desc">Dominate organic search results for high-intent queries like 'family health insurance with cashless OPD' and 'commercial vehicle fleet cover'.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> IRDAI-Compliant Schema Markup</div>
@@ -908,7 +908,6 @@
                 <i class="fa fa-search"></i> <strong>What We Deliver:</strong> Keyword Audit &rarr; Financial Schema &rarr; Top 3 SERPs &bull; +450% Organic Leads
               </div>
             </div>
-            <a href="Search-Engine-Optimization.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 3: Google Ads & Policy Buyer PPC -->
@@ -922,7 +921,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 03</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="google-adwords-ppc-services.aspx">Google Ads & Policy Buyer PPC</a></h3>
+              <h3 class="kdm-yg-card-title">Google Ads & Policy Buyer PPC</h3>
               <p class="kdm-yg-card-desc">Target active policy seekers with high Quality Score search ads and negative keyword lists that eliminate non-commercial traffic.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Exact-Match Term & Health Keywords</div>
@@ -933,7 +932,6 @@
                 <i class="fa fa-bullseye"></i> <strong>What We Deliver:</strong> Search Intent &rarr; Quote Landing &rarr; Policy Issued &bull; 5.5x Policy ROAS
               </div>
             </div>
-            <a href="google-adwords-ppc-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 4: Social Media Ads & Protection Awareness -->
@@ -947,7 +945,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 04</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="social-media-optimization.aspx">Social Media Ads & Protection Awareness</a></h3>
+              <h3 class="kdm-yg-card-title">Social Media Ads & Protection Awareness</h3>
               <p class="kdm-yg-card-desc">Relatable family financial security video ads and educational Meta Lead campaigns that convert social browsers into policy inquiries.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Relatable Family Protection Reels</div>
@@ -958,7 +956,6 @@
                 <i class="fa fa-heart"></i> <strong>What We Deliver:</strong> Video Ad &rarr; Lead Form &rarr; Advisor Ping &bull; 600+ Monthly Leads
               </div>
             </div>
-            <a href="social-media-optimization.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 5: Content Marketing & Policy Comparison Guides -->
@@ -972,7 +969,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 05</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="content-writing-services.aspx">Content Marketing & Policy Comparison Guides</a></h3>
+              <h3 class="kdm-yg-card-title">Content Marketing & Policy Comparison Guides</h3>
               <p class="kdm-yg-card-desc">Transparent policy breakdown articles, tax savings explainers, and claim process guides that demystify insurance for consumers.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Comprehensive Plan Comparisons</div>
@@ -983,7 +980,6 @@
                 <i class="fa fa-file-text"></i> <strong>What We Deliver:</strong> Topic Research &rarr; Compliant Copy &rarr; Organic Traffic &bull; 80k+ Monthly Readers
               </div>
             </div>
-            <a href="content-writing-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 6: Lead Gen & Instant WhatsApp Quote Bots -->
@@ -1022,7 +1018,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 07</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="ai-search-optimization-services.aspx">Generative AI Search Optimization (GEO)</a></h3>
+              <h3 class="kdm-yg-card-title">Generative AI Search Optimization (GEO)</h3>
               <p class="kdm-yg-card-desc">Optimize your insurance brokerage entity for generative AI answers so ChatGPT and Gemini recommend your advisory services.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> BFSI Knowledge Graph Integration</div>
@@ -1033,7 +1029,6 @@
                 <i class="fa fa-microchip"></i> <strong>What We Deliver:</strong> Entity Graph &rarr; AI Citation &rarr; AI Recommended &bull; Top AI Recommendation
               </div>
             </div>
-            <a href="ai-search-optimization-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 8: Analytics, Tracking & Premium Pipeline Dashboards -->
@@ -1047,7 +1042,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 08</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="digital-marketing-consulting-services.aspx">Analytics, Tracking & Premium Pipeline Dashboards</a></h3>
+              <h3 class="kdm-yg-card-title">Analytics, Tracking & Premium Pipeline Dashboards</h3>
               <p class="kdm-yg-card-desc">Track cost per lead (CPL), quote-to-conversion rate, annualized premium pipeline value, and marketing ROAS in live dashboards.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Server-Side Meta CAPI & GA4</div>
@@ -1058,7 +1053,6 @@
                 <i class="fa fa-pie-chart"></i> <strong>What We Deliver:</strong> Pixel Tracking &rarr; Data Dashboard &rarr; Scale Premiums &bull; 100% Transparent ROI
               </div>
             </div>
-            <a href="digital-marketing-consulting-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 9: ORM, Trust Building & Review Management -->
@@ -1072,7 +1066,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 09</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="online-reputation-management.aspx">ORM, Trust Building & Review Management</a></h3>
+              <h3 class="kdm-yg-card-title">ORM, Trust Building & Review Management</h3>
               <p class="kdm-yg-card-desc">Build trust with automated 5-star review collection flows after successful claim settlements and fast policy issuances.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Automated Post-Claim Review Flow</div>
@@ -1083,7 +1077,6 @@
                 <i class="fa fa-star"></i> <strong>What We Deliver:</strong> Review Bot &rarr; 5★ Google Maps &rarr; Consumer Trust &bull; 4.9★ Agency Rating
               </div>
             </div>
-            <a href="online-reputation-management.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
         </div>
       </div>

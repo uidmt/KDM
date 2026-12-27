@@ -595,7 +595,7 @@
                             </div>
                             <div class="kdm-feature-box">
                                 <h4>14. Online Reputation Management (ORM)</h4>
-                                <p><a href="https://www.kingofdigitalmarketing.com/Online-Reputation-Management-Services.aspx">Online reputation management</a> to collect authentic 5-star reviews, manage responses, and build online trust.</p>
+                                <p>Online reputation management to collect authentic 5-star reviews, manage responses, and build online trust.</p>
                             </div>
                             <div class="kdm-feature-box">
                                 <h4>15. SEO Reporting &amp; Analytics</h4>

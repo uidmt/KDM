@@ -44,12 +44,6 @@
           },
           {
             "@type": "ListItem",
-            "position": 2,
-            "name": "Services",
-            "item": "https://www.kingofdigitalmarketing.com/services.aspx"
-          },
-          {
-            "@type": "ListItem",
             "position": 3,
             "name": "Landing Page Design Company",
             "item": "https://www.kingofdigitalmarketing.com/landing-page-design-company.aspx"
@@ -245,7 +239,6 @@
 				<ul>
 					<li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
 					<li class="breadcrumb-sep">/</li>
-					<li><a href="services.aspx">Services</a></li>
 					<li class="breadcrumb-sep">/</li>
 					<li class="breadcrumb-current">Landing Page Design Company</li>
 				</ul>

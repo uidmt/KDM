@@ -818,7 +818,7 @@
                   </div>
                   <span class="kdm-yg-step-number">SERVICE 04</span>
                 </div>
-                <h3 class="kdm-yg-card-title"><a href="web-design-services.aspx">High-Converting B2B Web Portals</a></h3>
+                <h3 class="kdm-yg-card-title">High-Converting B2B Web Portals</h3>
                 <p class="kdm-yg-card-desc">Building lightning-fast corporate websites with interactive product selectors, downloadable CAD files, SLA documentation, and RFP forms.</p>
                 <div class="kdm-yg-features">
                   <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Interactive Product Configurators &amp; RFQ Forms</div>
@@ -828,7 +828,6 @@
                   <i class="fa fa-video-camera"></i> <strong>Social Engagement:</strong> Video Reels &rarr; Visual Trust &rarr; Retargeting &rarr; Leads
                 </div>
               </div>
-              <a href="web-design-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
             </div>
 
             <!-- Service 5 -->

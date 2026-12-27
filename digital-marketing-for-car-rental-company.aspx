@@ -291,7 +291,7 @@
                 Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering car rental agencies, tour operators, and fleet leasing companies worldwide. Our expert team crafts high-converting booking landing pages, hyper-local Google Ads, viral Instagram Reels, and automated WhatsApp CRM bots that turn casual inquiries into confirmed, prepaid reservations.
               </p>
               <p>
-                Vehicle rental choices depend on vehicle condition, transparent pricing, zero hidden charges, and swift verification. Through transparent fleet video showcases, verified customer reviews, transparent km/fuel policies, and educational <a href="blog/car-rental-blog-topics.aspx" class="kdm-brand-link">car rental blog guides</a>, we build immense traveler trust and establish your brand as the leading mobility provider in your region.
+                Vehicle rental choices depend on vehicle condition, transparent pricing, zero hidden charges, and swift verification. Through transparent fleet video showcases, verified customer reviews, transparent km/fuel policies, and educational car rental blog guides, we build immense traveler trust and establish your brand as the leading mobility provider in your region.
               </p>
             </div>
           </div>

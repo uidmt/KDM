@@ -962,7 +962,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 05</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="Landing-Page-Design.aspx">International Courier &amp; Customs Landing Pages</a></h3>
+              <h3 class="kdm-yg-card-title">International Courier &amp; Customs Landing Pages</h3>
               <p class="kdm-yg-card-desc">Dedicated country-specific funnels (USA, UK, Canada, Australia, UAE) featuring discounted per-kg rates, packaging support, and customs documentation guides.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Country-Specific International Shipping Funnels</div>
@@ -972,7 +972,6 @@
                 <i class="fa fa-globe"></i> <strong>Cross-Border:</strong> Country Funnel &rarr; KYC / Customs Guide &rarr; Doorstep Packaging &rarr; Global Dispatch
               </div>
             </div>
-            <a href="Landing-Page-Design.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 6: B2B Corporate Outreach -->
@@ -988,7 +987,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 06</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="digital-marketing-services.aspx">B2B Corporate &amp; E-Commerce Account Outreach</a></h3>
+              <h3 class="kdm-yg-card-title">B2B Corporate &amp; E-Commerce Account Outreach</h3>
               <p class="kdm-yg-card-desc">Target corporate admin heads, law firms, CA offices, and Shopify D2C founders on LinkedIn and Google to sign high-volume recurring monthly billing contracts.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Corporate Account Acquisition Funnels &amp; ABM</div>
@@ -998,7 +997,6 @@
                 <i class="fa fa-briefcase"></i> <strong>B2B Retainer:</strong> LinkedIn Target &rarr; Enterprise Rate Deck &rarr; SLA Proposal &rarr; Monthly Billing Account
               </div>
             </div>
-            <a href="digital-marketing-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 7: WhatsApp Shipping Bot -->
@@ -1012,7 +1010,7 @@
                 </div>
                 <span class="kdm-yg-step-number">SERVICE 07</span>
               </div>
-              <h3 class="kdm-yg-card-title"><a href="digital-marketing-services.aspx">WhatsApp Shipping Bot, Waybill &amp; CRM</a></h3>
+              <h3 class="kdm-yg-card-title">WhatsApp Shipping Bot, Waybill &amp; CRM</h3>
               <p class="kdm-yg-card-desc">Automated WhatsApp workflows delivering instant PIN-code and international rate calculations, consignment booking, and automated live milestone tracking.</p>
               <div class="kdm-yg-features">
                 <div class="kdm-yg-feature-item"><i class="fa fa-check-circle"></i> Instant 30-Second PIN-Code &amp; Weight Rate Bot</div>
@@ -1022,7 +1020,6 @@
                 <i class="fa fa-comments"></i> <strong>WhatsApp Bot:</strong> Hi on WhatsApp &rarr; PIN &amp; Weight &rarr; Rate Quote &rarr; Live AWB Tracking Link
               </div>
             </div>
-            <a href="digital-marketing-services.aspx" class="kdm-yg-btn">Explore Service <i class="fa fa-arrow-right"></i></a>
           </div>
 
           <!-- Service 8: GA4 Analytics -->

@@ -1048,7 +1048,7 @@
                                 <div class="kdm-card-icon orange"><i class="fa fa-star"></i></div>
                                 <h4>6. Automated Review &amp; Reputation Management</h4>
                                 <p>
-                                    Australians rely heavily on Google reviews. Implementing proactive <a href="https://www.kingofdigitalmarketing.com/Online-Reputation-Management-Services.aspx">online reputation management</a> via SMS review requests rapidly builds a 4.9+ star fortress on Google Maps, boosting ad conversions and organic click-through rates.
+                                    Australians rely heavily on Google reviews. Implementing proactive online reputation management via SMS review requests rapidly builds a 4.9+ star fortress on Google Maps, boosting ad conversions and organic click-through rates.
                                 </p>
                             </div>
                             <!-- Channel 7 -->

@@ -291,7 +291,7 @@
                 Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering NGOs, non-profits, religious trusts, and social welfare foundations worldwide. Our specialized team crafts high-conversion donation landing pages, manages Google $10,000/month Ad Grants, executes viral social media campaigns, and builds automated donor retention workflows.
               </p>
               <p>
-                Donation decisions are rooted in trust, emotional resonance, and accountability. Through verified beneficiary stories, audited financial impact dashboards, 80G tax exemption highlights, and educational <a href="blog/ngo-blog-topics.aspx" class="kdm-brand-link">NGO digital marketing blog insights</a>, we position your organization as a credible, world-changing charitable leader.
+                Donation decisions are rooted in trust, emotional resonance, and accountability. Through verified beneficiary stories, audited financial impact dashboards, 80G tax exemption highlights, and educational NGO digital marketing blog insights, we position your organization as a credible, world-changing charitable leader.
               </p>
             </div>
           </div>
