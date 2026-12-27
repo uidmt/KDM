@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale direct food delivery orders, slash aggregator commissions, dominate Swiggy/Zomato visibility, and build viral multi-brand food empires with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale direct food delivery orders, slash aggregator commissions, dominate Swiggy/Zomato visibility, and build viral multi-brand food empires with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, with zero physical foot traffic, a cloud kitchen lives or dies entirely by digital algorithms. Relying solely on third-party food aggregators like Swiggy and Zomato exposes kitchen owners to brutal 25% to 35% commission fees, intense in-app competition, and complete lack of customer ownership. Without a direct customer acquisition strategy, profitability remains chronically squeezed.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 140+ cloud kitchens, dark kitchens, and virtual multi-brand food enterprises across India, the UAE, the UK, and international markets, generating more than 3.5 Million online food orders.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 140+ cloud kitchens, dark kitchens, and virtual multi-brand food enterprises across India, the UAE, the UK, and international markets, generating more than 3.5 Million online food orders.
             </p>
             <p>
               Our end-to-end food delivery growth system combines high-converting direct WhatsApp 1-click ordering bots, Swiggy/Zomato in-app CPC campaign management, hyper-local 5km radius peak-mealtime video ads, and automated WhatsApp re-order loyalty CRMs. We help you take back your margins and build an enduring food brand.
@@ -1732,7 +1732,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> FOOD INDUSTRY LEADERSHIP &amp; ROI</span>
-          <h2 class="kdm-why-title">Why Cloud Kitchens Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Cloud Kitchens Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand cloud kitchen unit economics, aggregator algorithms, peak-hour hunger triggers, and WhatsApp D2C monetization.
           </p>
@@ -2092,7 +2092,7 @@
         <div class="kdm-faq-header-wrapper">
           <div class="kdm-faq-badge-pill"><i class="fa fa-question-circle"></i> FREQUENTLY ASKED QUESTIONS</div>
           <h2 class="kdm-faq-main-title">Frequently Asked Questions About <span>Digital Marketing for Cloud Kitchens</span></h2>
-          <p class="kdm-faq-main-subtitle">Clear answers to common questions about our food delivery marketing strategies, Swiggy/Zomato optimization, WhatsApp D2C ordering, and ROI with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.</p>
+          <p class="kdm-faq-main-subtitle">Clear answers to common questions about our food delivery marketing strategies, Swiggy/Zomato optimization, WhatsApp D2C ordering, and ROI with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="row">

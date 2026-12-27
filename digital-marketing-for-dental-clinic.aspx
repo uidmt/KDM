@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Attract high-ticket dental implant cases, Invisalign clear aligner inquiries, smile makeovers, and recurring family patient appointments with high-intent Google Search PPC, local Google Map pack dominance, and video testimonial funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Attract high-ticket dental implant cases, Invisalign clear aligner inquiries, smile makeovers, and recurring family patient appointments with high-intent Google Search PPC, local Google Map pack dominance, and video testimonial funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, many skilled dentists remain trapped in low-revenue cycles: heavily reliant on low-margin general cleanings, experiencing painful 30%+ patient no-show rates, and struggling to attract high-ticket cosmetic dentistry cases like All-on-4 dental implants, veneers, and clear aligners. Relying solely on street signage or word-of-mouth creates volatile monthly clinic revenues.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered compliant, high-ROI growth engines for over 110+ dental clinics, orthodontists, pediatric dental practices, and multi-specialty dental chains across India and international markets.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered compliant, high-ROI growth engines for over 110+ dental clinics, orthodontists, pediatric dental practices, and multi-specialty dental chains across India and international markets.
               </p>
               <p>
                 Our proven framework integrates hyper-targeted Google Search PPC for high-value procedures, top 3 Google Maps pack ranking, viral smile transformation video reels on Instagram, and automated WhatsApp patient recall funnels. We ensure your dental chairs stay consistently booked with high-ticket implant and aligner patients while building lifelong community trust.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> DENTAL PRACTICE GROWTH LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why Dentists Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Dentists Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering dental clinics, implant centers, and orthodontic practices with predictable high-value patient acquisition, top Google Map rankings, and high-retention recall systems.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Dental Clinics</h2>
             <p class="kdm-yoga-process-subtitle">
-              From clinic positioning audit to local Google Maps dominance, viral smile reels, and fully booked surgical chairs, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your dental practice.
+              From clinic positioning audit to local Google Maps dominance, viral smile reels, and fully booked surgical chairs, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your dental practice.
             </p>
           </div>
 
@@ -2157,7 +2157,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your dental clinic patient acquisition, implant search ads, and viral smile reels are driven by 32+ certified healthcare marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your dental clinic patient acquisition, implant search ads, and viral smile reels are driven by 32+ certified healthcare marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2222,7 +2222,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Dental Clinics</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about attracting high-ticket implant patients, ranking on Google Maps, and scaling your practice with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about attracting high-ticket implant patients, ranking on Google Maps, and scaling your practice with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

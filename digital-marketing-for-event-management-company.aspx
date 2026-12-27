@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Book high-budget weddings, luxury corporate galas, and destination events for your event management agency with targeted Meta Lead Ads, Google Search PPC, and Instagram Reels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Book high-budget weddings, luxury corporate galas, and destination events for your event management agency with targeted Meta Lead Ads, Google Search PPC, and Instagram Reels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 If your event company does not showcase an alluring digital presence, high-margin wedding contracts and corporate event retainers go directly to competing agencies. Strategic Event SEO, Instagram Reel Lookbooks, and Google Search PPC ensure your agency appears #1 when high-net-worth clients search for event planners.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted digital marketing partner empowering event management companies, wedding planning boutiques, and corporate exhibition firms worldwide. Our expert team crafts high-ROI Meta Lead Ads, Google Search PPC, and automated WhatsApp nurturing funnels designed to deliver pre-qualified client inquiries.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted digital marketing partner empowering event management companies, wedding planning boutiques, and corporate exhibition firms worldwide. Our expert team crafts high-ROI Meta Lead Ads, Google Search PPC, and automated WhatsApp nurturing funnels designed to deliver pre-qualified client inquiries.
               </p>
               <p>
                 Through pre-screened budget filters, breathtaking decor video Reels, and verified customer review showcases, we turn casual social media scrollers into signed high-value event contracts.
@@ -1798,7 +1798,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Event Management Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Event Management Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering event management companies, wedding planners, and corporate organizers with data-driven lead generation strategies designed specifically for the event industry.
             </p>
@@ -1930,7 +1930,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Event Companies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From portfolio auditing to predictable high-budget contract bookings, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your event business.
+              From portfolio auditing to predictable high-budget contract bookings, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your event business.
             </p>
           </div>
 
@@ -2156,7 +2156,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your event booking pipelines are driven by 32+ certified digital marketing specialists, Meta ad buyers, SEO strategists, and event video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your event booking pipelines are driven by 32+ certified digital marketing specialists, Meta ad buyers, SEO strategists, and event video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2221,7 +2221,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Event Companies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your event bookings, optimizing ad spend, and building brand trust with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your event bookings, optimizing ad spend, and building brand trust with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

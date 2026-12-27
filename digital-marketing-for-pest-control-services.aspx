@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Generate emergency pest control calls, dominate Google Maps 3-pack for 'pest control near me', win high-value commercial AMC contracts, and scale residential treatments with <a href="Default.aspx">King of Digital Marketing</a>.
+          Generate emergency pest control calls, dominate Google Maps 3-pack for 'pest control near me', win high-value commercial AMC contracts, and scale residential treatments with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, pest control company owners face brutal marketing challenges. Shared third-party lead aggregators (such as Urban Company, Justdial, and Sulekha) sell the exact same customer inquiry to 5-10 competing vendors, triggering destructive price wars that decimate profit margins. Furthermore, high customer churn rates and seasonal winter dips leave field technicians underutilized if your business lacks proactive commercial B2B acquisition systems.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity direct customer acquisition systems for over 110+ pest control companies, termite eradication specialists, and commercial disinfection providers across India, the US, the UK, and the UAE.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity direct customer acquisition systems for over 110+ pest control companies, termite eradication specialists, and commercial disinfection providers across India, the US, the UK, and the UAE.
             </p>
             <p>
               Our battle-tested pest marketing framework integrates hyper-local Google Maps 3-pack SEO, high-intent Google Call Ads capturing urgent same-day treatments, B2B LinkedIn funnels for commercial annual maintenance contracts (AMCs), and automated WhatsApp quote and technician dispatch systems. We deliver 100% exclusive customer leads that build long-term business equity.
@@ -1727,7 +1727,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Pest Control Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Pest Control Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand emergency call dynamics, pest seasonality, high-ticket AMC pitching, and direct customer lead independence.
           </p>
@@ -2044,7 +2044,7 @@
         <div class="kdm-yoga-experts-header">
           <span class="kdm-yoga-experts-badge"><i class="fa fa-users"></i> LEADERSHIP &amp; EXPERT TEAM</span>
           <h2 class="kdm-yoga-experts-title">About the Experts <span>Behind Your Campaigns</span></h2>
-          <p class="kdm-yoga-experts-subtitle">Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
+          <p class="kdm-yoga-experts-subtitle">Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="kdm-yoga-experts-grid">
@@ -2115,7 +2115,7 @@
             Frequently Asked Questions About <span>Digital Marketing for Pest Control Companies</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Get clear, transparent answers to common questions about generating emergency residential extermination calls, landing high-value commercial AMCs, and scaling your service fleet with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Get clear, transparent answers to common questions about generating emergency residential extermination calls, landing high-value commercial AMCs, and scaling your service fleet with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

@@ -350,7 +350,7 @@
 					<!-- Centered Breadcrumb Navigation -->
 					<div class="kdm-audit-breadcrumb-wrap">
 						<ul class="kdm-audit-breadcrumb-list">
-							<li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+							<li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
 							<li>/</li>
 							<li style="color: #ffffff; font-weight: 600;">Free SEO Audit Tool</li>
 						</ul>

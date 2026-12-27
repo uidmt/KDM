@@ -74,7 +74,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+          "item": "https://www.kingofdigitalmarketing.com/"
         },
         {
           "@type": "ListItem",
@@ -230,7 +230,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -247,7 +247,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale self-drive rentals, outstation cab bookings, luxury wedding car hire, and corporate fleet contracts with high-converting Google Ads, local SEO, and WhatsApp booking funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale self-drive rentals, outstation cab bookings, luxury wedding car hire, and corporate fleet contracts with high-converting Google Ads, local SEO, and WhatsApp booking funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -288,7 +288,7 @@
                 The primary superpower of digital marketing for car rentals is capturing high-intent traveler demand at the exact moment of need. When someone searches for "self drive car rental near me", "innovacrysta on rent in [city]", "airport pickup cab", or "luxury wedding car hire", your fleet must dominate the top of search results. Strategic SEO, Google Search PPC, and optimized Google Business Profiles ensure your vehicles are consistently booked.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering car rental agencies, tour operators, and fleet leasing companies worldwide. Our expert team crafts high-converting booking landing pages, hyper-local Google Ads, viral Instagram Reels, and automated WhatsApp CRM bots that turn casual inquiries into confirmed, prepaid reservations.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering car rental agencies, tour operators, and fleet leasing companies worldwide. Our expert team crafts high-converting booking landing pages, hyper-local Google Ads, viral Instagram Reels, and automated WhatsApp CRM bots that turn casual inquiries into confirmed, prepaid reservations.
               </p>
               <p>
                 Vehicle rental choices depend on vehicle condition, transparent pricing, zero hidden charges, and swift verification. Through transparent fleet video showcases, verified customer reviews, transparent km/fuel policies, and educational car rental blog guides, we build immense traveler trust and establish your brand as the leading mobility provider in your region.
@@ -1985,7 +1985,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Car Rental Operators Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Car Rental Operators Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering self-drive car rental companies, outstation cab operators, and luxury fleets with proven growth frameworks engineered for maximum vehicle utilization.
             </p>
@@ -2119,7 +2119,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Car Rental Companies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From in-depth fleet audits to predictable direct reservations, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically maximizes your vehicle fleet utilization.
+              From in-depth fleet audits to predictable direct reservations, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically maximizes your vehicle fleet utilization.
             </p>
           </div>
 
@@ -2407,7 +2407,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Car Rental Companies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about filling your rental vehicle schedule, dominating Google Maps, and scaling direct bookings with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about filling your rental vehicle schedule, dominating Google Maps, and scaling direct bookings with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

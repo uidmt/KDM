@@ -206,7 +206,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -226,7 +226,7 @@
           <p class="kdm-service-hero-subtitle">
             Scale your footwear brand, leather shoe label, sneaker store, or D2C footwear enterprise with
             high-converting Meta Catalog Ads, Instagram Reels, Google Shopping PPC, and E-Commerce SEO from <a
-              href="Default.aspx">King of Digital Marketing</a>.
+              href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -280,7 +280,7 @@
                 and social feeds.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong>
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong>
                 has been the trusted digital growth partner empowering footwear brands, shoe manufacturers, and fashion
                 labels nationwide. Our expert media team crafts high-ROI Meta D2C campaigns, Google Merchant Center
                 optimizations, and automated WhatsApp abandoned cart recovery sequences designed to maximize direct
@@ -2072,7 +2072,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Footwear Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King
+            <h2 class="kdm-why-title">Why Footwear Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King
                 of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering footwear brands, shoe companies, leather shoe labels, sneaker stores, and D2C footwear
@@ -2231,7 +2231,7 @@
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Footwear Brands</h2>
             <p class="kdm-yoga-process-subtitle">
               From product catalog audit to predictable daily e-commerce shoe sales and repeat buyer retention, discover
-              how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically expands
+              how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically expands
               your footwear brand.
             </p>
           </div>
@@ -2481,7 +2481,7 @@
             </h2>
             <p class="kdm-yoga-experts-subtitle">
               Your footwear brand's sales pipelines are driven by 32+ certified digital marketing specialists, D2C media
-              buyers, SEO strategists, and video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of
+              buyers, SEO strategists, and video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of
                 Digital Marketing</a>.
             </p>
           </div>
@@ -2558,7 +2558,7 @@
             </h2>
             <p class="kdm-faq-main-subtitle">
               Get clear, transparent answers to common questions about scaling your online shoe sales, optimizing ad
-              spend, and building customer loyalty with <a href="Default.aspx" class="kdm-brand-link">King of Digital
+              spend, and building customer loyalty with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital
                 Marketing</a>.
             </p>
           </div>

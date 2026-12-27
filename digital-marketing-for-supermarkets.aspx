@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Drive massive walk-in footfall, scale online grocery delivery orders, and dominate local neighborhood searches with hyper-local Google Maps 3-pack SEO, weekend promo Meta Ads, and automated WhatsApp catalog funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Drive massive walk-in footfall, scale online grocery delivery orders, and dominate local neighborhood searches with hyper-local Google Maps 3-pack SEO, weekend promo Meta Ads, and automated WhatsApp catalog funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 At the same time, supermarket owners face intense competition from aggressive quick-commerce delivery apps (such as Blinkit, Zepto, and Instamart) and large multinational retail chains. Relying solely on printed newspaper inserts and traditional roadside banners results in shrinking footfall, high customer churn, and margin erosion.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-impact customer acquisition systems for over 140+ supermarkets, hypermarkets, organic food markets, and multi-outlet grocery chains across India and international cities.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-impact customer acquisition systems for over 140+ supermarkets, hypermarkets, organic food markets, and multi-outlet grocery chains across India and international cities.
               </p>
               <p>
                 Our specialized retail growth blueprint combines hyper-local Google Maps 3-pack dominance across residential sectors, eye-catching weekend sale video reels on Instagram and Facebook, Google Local Inventory Ads, and automated WhatsApp catalog reordering systems. We help your store maximize foot traffic every weekend while building a loyal base of recurring monthly delivery customers.
@@ -1797,7 +1797,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> RETAIL MARKETING MASTERY</span>
-            <h2 class="kdm-why-title">Why Supermarkets Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Supermarkets Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering standalone supermarkets, hypermarkets, and regional grocery chains with hyper-local footfall dominance, WhatsApp grocery ordering, and automated customer loyalty systems.
             </p>
@@ -1927,7 +1927,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Supermarkets</h2>
             <p class="kdm-yoga-process-subtitle">
-              From radius catchment mapping and Google Maps 3-pack SEO to weekend discount social campaigns and automated WhatsApp reorders, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> scales supermarket revenue.
+              From radius catchment mapping and Google Maps 3-pack SEO to weekend discount social campaigns and automated WhatsApp reorders, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> scales supermarket revenue.
             </p>
           </div>
 
@@ -2150,7 +2150,7 @@
               About the Experts <span>Behind Your Supermarket Growth</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your supermarket's footfall expansion, Google Map pack optimization, and WhatsApp delivery campaigns are directed by 32+ certified retail marketing specialists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your supermarket's footfall expansion, Google Map pack optimization, and WhatsApp delivery campaigns are directed by 32+ certified retail marketing specialists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2215,7 +2215,7 @@
               Frequently Asked Questions About <span>Supermarket Marketing</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about driving walk-in store footfall, running weekend social promotions, and scaling online grocery delivery with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about driving walk-in store footfall, running weekend social promotions, and scaling online grocery delivery with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

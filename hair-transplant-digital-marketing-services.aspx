@@ -78,7 +78,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -246,7 +246,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -264,7 +264,7 @@
 
           <p class="kdm-service-hero-subtitle">
             Scale your hair restoration clinic, FUE/FUT practice, and scalp treatment center with high-converting SEO,
-            Google Ads, Meta Lead Ads, and patient acquisition funnels from <a href="Default.aspx">King of Digital
+            Google Ads, Meta Lead Ads, and patient acquisition funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital
               Marketing</a>.
           </p>
 
@@ -306,7 +306,7 @@
               Hair Transplant Clients <span class="kdm-blue-gradient">We Have Worked With</span>
             </h2>
             <p class="kdm-client-subtitle">
-              From premier hair restoration centers, FUE/FUT clinics, and trichologists to top hair restoration surgeons — explore verified clients scaling patient inquiries with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              From premier hair restoration centers, FUE/FUT clinics, and trichologists to top hair restoration surgeons — explore verified clients scaling patient inquiries with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -1160,7 +1160,7 @@
                 steady, high-value patient consultations for your clinic.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong>
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong>
                 has been the premier digital marketing agency empowering hair transplant clinics, trichologists, and
                 hair restoration centers worldwide. Our expert team crafts high-ROI SEO, Google Ads, Meta Lead Ads, and
                 reputation management campaigns designed to generate consistent, qualified patient consultation
@@ -3517,7 +3517,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Hair Transplant Clinics Choose <a href="Default.aspx"
+            <h2 class="kdm-why-title">Why Hair Transplant Clinics Choose <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering hair restoration clinics, trichologists, and surgical centers with data-driven growth
@@ -3684,7 +3684,7 @@
               Clinics</h2>
             <p class="kdm-yoga-process-subtitle">
               From in-depth clinic audits to predictable patient consultation generation, discover how <a
-                href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your
+                href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your
               surgical schedule.
             </p>
           </div>
@@ -3934,7 +3934,7 @@
             </h2>
             <p class="kdm-yoga-experts-subtitle">
               Your patient acquisition pipelines are driven by 32+ certified digital marketing specialists, media
-              buyers, SEO strategists, and healthcare video creators at <a href="Default.aspx"
+              buyers, SEO strategists, and healthcare video creators at <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
@@ -4010,7 +4010,7 @@
             </h2>
             <p class="kdm-faq-main-subtitle">
               Get clear, transparent answers to common questions about filling your surgical clinic schedule, optimizing
-              Google &amp; Meta ad budgets, and scaling patient consultations with <a href="Default.aspx"
+              Google &amp; Meta ad budgets, and scaling patient consultations with <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>

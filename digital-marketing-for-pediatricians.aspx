@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale patient OPD bookings, newborn care inquiries, and vaccination schedules with high-converting Google Search PPC, GMB Top 3 Map Pack rankings, and Medical SEO from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale patient OPD bookings, newborn care inquiries, and vaccination schedules with high-converting Google Search PPC, GMB Top 3 Map Pack rankings, and Medical SEO from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 More than 90% of millennial and Gen-Z mothers turn to Google Search and Google Maps when seeking child care doctors. If your clinic does not appear on Page 1 or inside the Top 3 Google Map Pack for search queries like 'best pediatrician near me' or 'child specialist clinic in [neighborhood]', anxious parents consult competing neighborhood practices or commercial hospital chains. Specialized pediatric local SEO, targeted Google Ads, and reassuring educational content ensure your practice stands out as the most trusted child care destination in your community.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has spearheaded patient acquisition and practice growth campaigns for leading pediatricians, child care clinics, and pediatric hospitals across India and internationally. Our specialized healthcare media team builds high-converting Google Search PPC campaigns, GMB Map Pack ranking engines, parenting video Reels on Instagram, and automated WhatsApp appointment systems designed to keep your OPD clinics and vaccination slots consistently booked.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has spearheaded patient acquisition and practice growth campaigns for leading pediatricians, child care clinics, and pediatric hospitals across India and internationally. Our specialized healthcare media team builds high-converting Google Search PPC campaigns, GMB Map Pack ranking engines, parenting video Reels on Instagram, and automated WhatsApp appointment systems designed to keep your OPD clinics and vaccination slots consistently booked.
               </p>
               <p>
                 Through educational parenting guides, doctor trust-building profiles, and 5-star Google review management, we help pediatric practices achieve sustained patient loyalty and thriving clinical growth.
@@ -1801,7 +1801,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> CLINICAL LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Pediatricians Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Pediatricians Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering pediatricians, neonatologists, and child care clinics with compliant, data-driven patient acquisition and vaccination retention strategies.
             </p>
@@ -1934,7 +1934,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Pediatricians</h2>
             <p class="kdm-yoga-process-subtitle">
-              From clinic practice audit to verified daily patient consultations and recurring vaccination bookings, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your pediatric practice.
+              From clinic practice audit to verified daily patient consultations and recurring vaccination bookings, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your pediatric practice.
             </p>
           </div>
 
@@ -2156,7 +2156,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your pediatric clinic's patient acquisition campaigns are driven by 32+ certified healthcare marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your pediatric clinic's patient acquisition campaigns are driven by 32+ certified healthcare marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2221,7 +2221,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Pediatricians</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your patient OPD appointments, optimizing Google PPC ads, and building child clinic authority with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your patient OPD appointments, optimizing Google PPC ads, and building child clinic authority with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

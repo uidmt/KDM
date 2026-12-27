@@ -917,7 +917,7 @@
                             The readers who grow are not always the most famous. They are the most visible, the most credible, and the most consistent. If you are tired of guessing, <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>, led by <a href="https://www.gauravdubey.in/" target="_blank" rel="noopener">Gaurav Dubey</a> with <strong>13+ years of experience and 900+ clients worldwide</strong>, is the best choice for tarot card reader lead generation in India and abroad.
                         </p>
                         <p>
-                            Ready to turn your skill into a steady stream of paying clients? <a href="https://www.kingofdigitalmarketing.com/contact-us.aspx">Contact King of Digital Marketing today</a> and take the first step toward a fully booked consultation calendar.
+                            Ready to turn your skill into a steady stream of paying clients? <a href="https://www.kingofdigitalmarketing.com/Contact-Us.aspx">Contact King of Digital Marketing today</a> and take the first step toward a fully booked consultation calendar.
                         </p>
                     </div>
 
@@ -961,7 +961,7 @@
                         <p>
                             Get a personalized tarot lead generation audit and multi-channel client acquisition blueprint from Gaurav Dubey and the King of Digital Marketing team.
                         </p>
-                        <a href="https://www.kingofdigitalmarketing.com/contact-us.aspx" class="kdm-cta-btn">
+                        <a href="https://www.kingofdigitalmarketing.com/Contact-Us.aspx" class="kdm-cta-btn">
                             <i class="fa fa-paper-plane"></i> Book Free Lead Gen Strategy Call
                         </a>
                     </div>

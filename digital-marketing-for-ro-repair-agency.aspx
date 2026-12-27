@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Generate high-intent emergency water purifier repair calls, annual maintenance contract (AMC) subscriptions, and commercial RO service bookings with top Google Call Ads, local Google Maps 3-pack rankings, and automated WhatsApp technician booking funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Generate high-intent emergency water purifier repair calls, annual maintenance contract (AMC) subscriptions, and commercial RO service bookings with top Google Call Ads, local Google Maps 3-pack rankings, and automated WhatsApp technician booking funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, water purifier service agencies encounter tough digital obstacles: intense local competition from uncertified mechanics using counterfeit filters, high Google Ads click costs driven up by competitor click spam, and severe revenue loss caused by failing to convert one-off emergency repair visits into recurring Annual Maintenance Contracts (AMCs).
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-conversion lead generation systems for over 110+ RO repair agencies, multi-brand water purifier service franchises, and commercial water treatment companies across India and international cities.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-conversion lead generation systems for over 110+ RO repair agencies, multi-brand water purifier service franchises, and commercial water treatment companies across India and international cities.
               </p>
               <p>
                 Our specialized blueprint combines mobile-first Google Call Ads with real-time click fraud defense, multi-pin-code Google Maps 3-pack dominance, transparent repair cost rate card landing pages, and automated WhatsApp AMC renewal bots. We help your technicians stay fully booked every single day while building a solid recurring annual service revenue stream.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> APPLIANCE SERVICE MARKETING LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why RO Agencies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why RO Agencies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering RO repair agencies, multi-brand service centers, and commercial water treatment companies with predictable high-volume doorstep calls, click fraud protection, and recurring AMC growth.
             </p>
@@ -1932,7 +1932,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For RO Repair Agencies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From local market audit to Google Call Ads, click fraud defense, and high-margin AMC subscriptions, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your water purifier service business.
+              From local market audit to Google Call Ads, click fraud defense, and high-margin AMC subscriptions, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your water purifier service business.
             </p>
           </div>
 
@@ -2155,7 +2155,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your water purifier service lead generation, Google Call ads, click fraud shielding, and WhatsApp AMC funnels are driven by 32+ certified performance marketers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your water purifier service lead generation, Google Call ads, click fraud shielding, and WhatsApp AMC funnels are driven by 32+ certified performance marketers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2220,7 +2220,7 @@
               Frequently Asked Questions About <span>Digital Marketing for RO Repair Agencies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating direct RO repair calls, protecting ad spend against click fraud, and scaling AMC subscriptions with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating direct RO repair calls, protecting ad spend against click fraud, and scaling AMC subscriptions with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

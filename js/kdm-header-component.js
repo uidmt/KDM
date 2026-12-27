@@ -227,7 +227,7 @@
                     <div class="kdm-v2-link-list">
                       <a href="${rootUrl}international-seo-packages.aspx" class="kdm-v2-btn-link">SEO PACKAGES</a>
                       <a href="${rootUrl}international-social-media-packages.aspx" class="kdm-v2-btn-link">SOCIAL MEDIA</a>
-                      <a href="${rootUrl}international-PPC-packages.aspx" class="kdm-v2-btn-link">PPC PACKAGES</a>
+                      <a href="${rootUrl}international-ppc-packages.aspx" class="kdm-v2-btn-link">PPC PACKAGES</a>
                       <a href="${rootUrl}international-smm-package.aspx" class="kdm-v2-btn-link">SMM PACKAGES</a>
                       <a href="${rootUrl}international-youtube-marketing-packages.aspx" class="kdm-v2-btn-link">YOUTUBE MARKETING</a>
                       <a href="${rootUrl}international-digital-marketing-packages.aspx" class="kdm-v2-btn-link">DIGITAL MARKETING</a>

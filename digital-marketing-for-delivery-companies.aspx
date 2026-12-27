@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale commercial B2B corporate shipping contracts, capture high-intent same-day delivery bookings, recruit delivery fleet riders, and build dominant market authority with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale commercial B2B corporate shipping contracts, capture high-intent same-day delivery bookings, recruit delivery fleet riders, and build dominant market authority with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, independent delivery companies and regional courier operators face intense competition from global multi-billion-dollar aggregators. Winning requires capturing high-urgency Google search queries for local express deliveries while systematically signing lucrative, recurring B2B corporate shipping contracts with D2C brands, manufacturing units, and commercial enterprises.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered performance marketing architectures for over 125+ delivery companies, courier networks, and last-mile logistics startups worldwide, generating more than 4.8 Million booked deliveries.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered performance marketing architectures for over 125+ delivery companies, courier networks, and last-mile logistics startups worldwide, generating more than 4.8 Million booked deliveries.
             </p>
             <p>
               Our comprehensive logistics growth system combines high-intent Google Search PPC, B2B LinkedIn enterprise funnels, automated WhatsApp shipping rate calculators and live tracking bots, and geo-targeted fleet driver recruitment campaigns. We empower your delivery brand to scale shipments and protect profit margins.
@@ -1774,7 +1774,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> LOGISTICS LEADERSHIP &amp; B2B TRUST</span>
-          <h2 class="kdm-why-title">Why Delivery Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Delivery Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand last-mile delivery economics, B2B corporate shipping funnels, fleet recruitment, and WhatsApp tracking automation.
           </p>
@@ -2134,7 +2134,7 @@
         <div class="kdm-faq-header-wrapper">
           <div class="kdm-faq-badge-pill"><i class="fa fa-question-circle"></i> FREQUENTLY ASKED QUESTIONS</div>
           <h2 class="kdm-faq-main-title">Frequently Asked Questions About <span>Digital Marketing for Delivery Companies</span></h2>
-          <p class="kdm-faq-main-subtitle">Clear answers to common questions about our courier marketing strategies, B2B e-commerce funnels, driver recruitment, WhatsApp rate bots, and ROI with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.</p>
+          <p class="kdm-faq-main-subtitle">Clear answers to common questions about our courier marketing strategies, B2B e-commerce funnels, driver recruitment, WhatsApp rate bots, and ROI with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="row">

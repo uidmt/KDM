@@ -30,7 +30,7 @@
           <div class="row">
             <div class="col-md-12">
               <ul class="breadcrumb">
-                <li><a href="Default.aspx">Home</a></li>
+                <li><a href="https://www.kingofdigitalmarketing.com/">Home</a></li>
                 <li class="active">Guest Post Guidelines</li>
               </ul>
             </div>

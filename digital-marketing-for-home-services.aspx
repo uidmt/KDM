@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Generate exclusive emergency service calls, dominate Google Maps Local 3-Pack, capture high-intent Google Search PPC leads, and build 5-star local trust with <a href="Default.aspx">King of Digital Marketing</a>.
+          Generate exclusive emergency service calls, dominate Google Maps Local 3-Pack, capture high-intent Google Search PPC leads, and build 5-star local trust with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               Unfortunately, many skilled home service contractors remain trapped buying overpriced, non-exclusive shared leads from third-party aggregator portals where 5 to 10 competitors race to the bottom on price. Achieving sustainable contractor profitability requires owning your direct local digital presence—ranking #1 on Google Maps Local 3-Pack, launching high-intent Google Call-Only Ads, and retaining customers through automated WhatsApp Annual Maintenance Contracts (AMCs).
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 320+ home service businesses, plumbing contractors, HVAC companies, electrical repair specialists, and cleaning service franchises across India, the US, the UK, and the UAE, generating over 3.8 Million direct inbound service phone calls.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 320+ home service businesses, plumbing contractors, HVAC companies, electrical repair specialists, and cleaning service franchises across India, the US, the UK, and the UAE, generating over 3.8 Million direct inbound service phone calls.
             </p>
             <p>
               Our complete home service marketing framework pairs sub-second mobile booking landing pages with Google Local Services Ads (LSA), 5-star Google review automation, geo-targeted neighborhood Meta video ads, and closed-loop call tracking. We keep your technicians' schedules fully booked with high-margin jobs every day of the week.
@@ -1804,7 +1804,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> CONTRACTOR MARKETING LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Home Service Contractors Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Home Service Contractors Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand technician dispatch economics, emergency search intent, call tracking, and local SEO.
           </p>

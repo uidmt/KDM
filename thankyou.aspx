@@ -275,7 +275,7 @@
 
 						<!-- Back to Home -->
 						<div style="margin-top: 25px;">
-							<a href="Default.aspx" class="kdm-home-link">
+							<a href="https://www.kingofdigitalmarketing.com/" class="kdm-home-link">
 								<i class="fa fa-arrow-left"></i> Return to Homepage
 							</a>
 						</div>

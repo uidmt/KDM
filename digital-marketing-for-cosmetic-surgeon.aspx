@@ -74,7 +74,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+          "item": "https://www.kingofdigitalmarketing.com/"
         },
         {
           "@type": "ListItem",
@@ -230,7 +230,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -247,7 +247,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale your cosmetic clinic, plastic surgery practice, and aesthetic center with high-converting SEO, Google Ads, Meta Lead Ads, and patient acquisition funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale your cosmetic clinic, plastic surgery practice, and aesthetic center with high-converting SEO, Google Ads, Meta Lead Ads, and patient acquisition funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -284,7 +284,7 @@
               Cosmetic Surgery Clients <span class="kdm-blue-gradient">We Have Worked With</span>
             </h2>
             <p class="kdm-client-subtitle">
-              From premier aesthetic clinics, plastic surgeons, and rhinoplasty specialists to top hair restoration centres — explore verified clients scaling patient inquiries with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              From premier aesthetic clinics, plastic surgeons, and rhinoplasty specialists to top hair restoration centres — explore verified clients scaling patient inquiries with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -1130,7 +1130,7 @@
                 The primary benefit of digital marketing for cosmetic surgeons is top search visibility. When someone searches for "hair transplant", "nose job", "tummy tuck", "liposuction", or "cosmetic surgeon near me", your clinic must appear at the top. Strategic SEO, Google Search Ads, and optimized Google Business Profiles ensure your practice dominates these high-intent searches.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering cosmetic surgeons, plastic surgery clinics, and aesthetic centers worldwide. Our expert team crafts high-ROI SEO, Google Ads, Meta Lead Ads, and reputation management campaigns designed to generate consistent, qualified patient consultation inquiries.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering cosmetic surgeons, plastic surgery clinics, and aesthetic centers worldwide. Our expert team crafts high-ROI SEO, Google Ads, Meta Lead Ads, and reputation management campaigns designed to generate consistent, qualified patient consultation inquiries.
               </p>
               <p>
                 Cosmetic procedures represent sensitive, high-trust life decisions. Through transparent video testimonials, before-and-after procedure showcases, doctor credential highlights, and educational <a href="blog/cosmetic-surgeon-blog-topics.aspx" class="kdm-brand-link">cosmetic surgery blog topics</a>, we build immense trust and position your clinic as the most reputable choice in your region.
@@ -3328,7 +3328,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Cosmetic Surgeons Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Cosmetic Surgeons Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering plastic surgeons, aesthetic clinics, and cosmetic centers with data-driven growth strategies designed specifically for the healthcare industry.
             </p>
@@ -3462,7 +3462,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Cosmetic Surgeons</h2>
             <p class="kdm-yoga-process-subtitle">
-              From in-depth clinic audits to predictable patient consultation generation, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your surgical schedule.
+              From in-depth clinic audits to predictable patient consultation generation, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your surgical schedule.
             </p>
           </div>
 
@@ -3688,7 +3688,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your patient acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and healthcare video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your patient acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and healthcare video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -3753,7 +3753,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Cosmetic Surgeons</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about filling your surgical clinic schedule, optimizing Google &amp; Meta ad budgets, and scaling patient consultations with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about filling your surgical clinic schedule, optimizing Google &amp; Meta ad budgets, and scaling patient consultations with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

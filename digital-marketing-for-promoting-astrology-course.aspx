@@ -75,7 +75,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+          "item": "https://www.kingofdigitalmarketing.com/"
         },
         {
           "@type": "ListItem",
@@ -231,7 +231,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -248,7 +248,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Fill your live masterclasses, Vedic astrology certification batches, Tarot academies, and Numerology workshops with high-paying students worldwide through high-ROI Meta ads, Google Search, and automated webinar funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Fill your live masterclasses, Vedic astrology certification batches, Tarot academies, and Numerology workshops with high-paying students worldwide through high-ROI Meta ads, Google Search, and automated webinar funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -289,7 +289,7 @@
                 Promoting an astrology course requires a specialized marketing approach distinct from regular edtech or e-commerce products. Spiritual education involves deep trust, authentic guru authority, and strict compliance with advertising policies on Meta and Google. A high-converting student acquisition system combines compelling video ads, low-friction workshop landing pages, automated WhatsApp community onboarding, and high-impact live masterclasses that turn curious seekers into committed certification students.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the undisputed leader in digital marketing for astrology courses, Vedic institutes, Tarot certification academies, and occult science educators across India, USA, UK, Canada, Australia, and the Middle East. Our dedicated growth team builds end-to-end enrollment engines that maximize webinar attendance, lower cost per lead, and drive high-ticket diploma sales.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the undisputed leader in digital marketing for astrology courses, Vedic institutes, Tarot certification academies, and occult science educators across India, USA, UK, Canada, Australia, and the Middle East. Our dedicated growth team builds end-to-end enrollment engines that maximize webinar attendance, lower cost per lead, and drive high-ticket diploma sales.
               </p>
               <p>
                 Whether you offer beginner Kundli reading workshops, professional KP Astrology diplomas, advanced Nadi crash courses, or Tarot masterclasses, our proven marketing blueprint ensures consistent batch enrollments every single month. Through strategic video content, Google Search PPC, YouTube channel optimization, and educational <a href="blog/astrology-blog-topics.aspx" class="kdm-brand-link">astrology course blog guides</a>, we position your academy as the preeminent authority in sacred astrological education.
@@ -2401,7 +2401,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your student acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and spiritual branding creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your student acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and spiritual branding creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2468,7 +2468,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Astrology Courses</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about filling your live masterclasses, optimizing Google &amp; Meta ad budgets, and scaling student enrollments with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about filling your live masterclasses, optimizing Google &amp; Meta ad budgets, and scaling student enrollments with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

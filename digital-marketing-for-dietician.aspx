@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Attract high-paying weight loss clients, PCOS/diabetes diet consultations, and online customized meal plan subscriptions with hyper-targeted Google Search PPC, local Google Map pack dominance, and viral Instagram nutrition reels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Attract high-paying weight loss clients, PCOS/diabetes diet consultations, and online customized meal plan subscriptions with hyper-targeted Google Search PPC, local Google Map pack dominance, and viral Instagram nutrition reels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 For a certified dietician, standard social posting is no longer enough to build a thriving practice. Without a clear patient acquisition funnel, clinics waste valuable hours dealing with low-commitment price-shoppers asking for 'free diet charts' or suffer from high client drop-off rates after the first two weeks of enrollment.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered compliant, high-ROAS patient growth systems for individual dietician clinics, clinical nutrition practices, weight management centers, and global online nutrition consultancies across India and international NRI markets.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered compliant, high-ROAS patient growth systems for individual dietician clinics, clinical nutrition practices, weight management centers, and global online nutrition consultancies across India and international NRI markets.
               </p>
               <p>
                 Our comprehensive framework combines high-intent Google Search PPC for specific medical conditions, local Google Map pack dominance for clinic walk-ins, science-backed Instagram Reels, and automated WhatsApp patient check-in funnels. We help you establish undeniable clinical authority, attract committed clients for 3- to 6-month programs, and scale your revenue predictably.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> CLINICAL HEALTHCARE &amp; NUTRITION LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why Dieticians Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Dieticians Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering Dieticians, Clinical Nutritionists, and Weight Loss Clinics with predictable high-value patient acquisition, dominant local search presence, and high retention rates.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Dieticians</h2>
             <p class="kdm-yoga-process-subtitle">
-              From clinical audit to local Google Maps dominance, viral reels, and fully enrolled 6-month programs, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your practice.
+              From clinical audit to local Google Maps dominance, viral reels, and fully enrolled 6-month programs, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your practice.
             </p>
           </div>
 
@@ -2158,7 +2158,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your dietician patient acquisition, clinical search ads, and viral nutrition reels are driven by 32+ certified healthcare marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your dietician patient acquisition, clinical search ads, and viral nutrition reels are driven by 32+ certified healthcare marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2223,7 +2223,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Dieticians</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about attracting high-paying clients, ranking on Google Maps, and scaling your clinical practice with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about attracting high-paying clients, ranking on Google Maps, and scaling your clinical practice with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

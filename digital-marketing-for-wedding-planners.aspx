@@ -232,7 +232,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -249,7 +249,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Capture high-budget luxury weddings, royal destination celebrations, and glamorous corporate galas with King of Digital Marketing. Expert Instagram video lookbooks, high-intent Google Search PPC, and Top 3 Google Maps local SEO engineered for wedding planning agencies from <a href="Default.aspx">King of Digital Marketing</a>.
+            Capture high-budget luxury weddings, royal destination celebrations, and glamorous corporate galas with King of Digital Marketing. Expert Instagram video lookbooks, high-intent Google Search PPC, and Top 3 Google Maps local SEO engineered for wedding planning agencies from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -295,7 +295,7 @@
                 If your wedding planning company lacks an alluring digital presence with high-definition video portfolios, active Google Maps 5-star reviews, and targeted ad campaigns, high-margin destination wedding contracts and luxury celebration bookings go directly to competing agencies. Professional wedding SEO, aesthetic social storytelling, and high-intent Google Search PPC ensure your brand stands out as the premier choice in your market.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted growth partner for wedding planners, banquet organizers, and luxury event management companies across India and internationally. Our bespoke campaigns combine cinematic Instagram Reels, Google Search ads targeting high-budget wedding searches, and automated WhatsApp nurturing funnels designed to fill your event calendar year-round.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted growth partner for wedding planners, banquet organizers, and luxury event management companies across India and internationally. Our bespoke campaigns combine cinematic Instagram Reels, Google Search ads targeting high-budget wedding searches, and automated WhatsApp nurturing funnels designed to fill your event calendar year-round.
               </p>
             </div>
           </div>
@@ -2261,7 +2261,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Wedding Planners Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Wedding Planners Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               We understand luxury wedding aesthetics, high-ticket bride-groom psychology, seasonal event rhythms, and high-converting acquisition funnels.
             </p>
@@ -2395,7 +2395,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Wedding Planners</h2>
             <p class="kdm-yoga-process-subtitle">
-              From in-depth portfolio audits to predictable luxury wedding consultations, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your event calendar.
+              From in-depth portfolio audits to predictable luxury wedding consultations, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your event calendar.
             </p>
           </div>
 
@@ -2620,7 +2620,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your client acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and creative video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your client acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and creative video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 

@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Generate high-intent local house shifting inquiries, intercity relocation bookings, and corporate office moving contracts with top Google Search PPC, local Google Map 3-pack rankings, and automated WhatsApp quotation funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Generate high-intent local house shifting inquiries, intercity relocation bookings, and corporate office moving contracts with top Google Search PPC, local Google Map 3-pack rankings, and automated WhatsApp quotation funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Yet, moving company owners face persistent operational challenges: runaway Google Ads costs due to aggressive competitor click spam, high volumes of low-quality leads seeking unrealistically cheap rates, and massive lead leakage caused by slow quotation turnaround times. Relying solely on third-party lead aggregator portals forces moving companies into margin-eroding price wars.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered direct-booking digital marketing ecosystems for over 130+ packers and movers, vehicle transport companies, and commercial logistics firms across India and international hubs.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered direct-booking digital marketing ecosystems for over 130+ packers and movers, vehicle transport companies, and commercial logistics firms across India and international hubs.
               </p>
               <p>
                 Our proven framework combines high-intent Google Search PPC with automated click fraud shielding, top 3 Google Maps pack ranking, high-converting interactive cost estimator landing pages, and automated WhatsApp quotation follow-up bots. We help you secure profitable 2BHK/3BHK moves, lucrative intercity routes, and corporate office shifting contracts predictably.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> LOGISTICS &amp; RELOCATION GROWTH LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why Moving Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Moving Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering Packers and Movers, intercity transport fleets, and commercial relocation firms with predictable high-value bookings, click-fraud defense, and top Google Map pack rankings.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Packers &amp; Movers</h2>
             <p class="kdm-yoga-process-subtitle">
-              From route audit to local Google Maps dominance, click fraud defense, and fully booked moving fleets, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your moving business.
+              From route audit to local Google Maps dominance, click fraud defense, and fully booked moving fleets, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your moving business.
             </p>
           </div>
 
@@ -2157,7 +2157,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your moving company lead generation, Google Search ads, click fraud shielding, and WhatsApp quotation bots are driven by 32+ certified performance marketers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your moving company lead generation, Google Search ads, click fraud shielding, and WhatsApp quotation bots are driven by 32+ certified performance marketers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2222,7 +2222,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Packers &amp; Movers</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating direct moving leads, protecting ad spend against click fraud, and scaling your fleet with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating direct moving leads, protecting ad spend against click fraud, and scaling your fleet with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

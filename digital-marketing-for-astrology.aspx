@@ -50,7 +50,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+          "item": "https://www.kingofdigitalmarketing.com/"
         },
         {
           "@type": "ListItem",
@@ -111,7 +111,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -129,7 +129,7 @@
 
           <p class="kdm-service-hero-subtitle">
             Scale your astrology practice, horoscope app, tarot consultancy, and Vastu center with high-converting SEO,
-            Google Ads, Meta Lead Ads, and client acquisition funnels from <a href="Default.aspx">King of Digital
+            Google Ads, Meta Lead Ads, and client acquisition funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital
               Marketing</a>.
           </p>
 
@@ -172,7 +172,7 @@
               100+ Astrology Clients <span class="kdm-blue-gradient">We Have Worked With</span>
             </h2>
             <p class="kdm-client-subtitle">
-              From top celebrity astrologers, horoscope app companies, and numerologists to premier Vedic Jyotish Sansthans — explore the 100+ astrology clients scaling their consultations and digital growth with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              From top celebrity astrologers, horoscope app companies, and numerologists to premier Vedic Jyotish Sansthans — explore the 100+ astrology clients scaling their consultations and digital growth with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -1404,7 +1404,7 @@
                 Google Business Profiles ensure your brand dominates these high-intent searches.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong>
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong>
                 has been the premier digital marketing agency empowering astrologers, horoscope app platforms, and
                 spiritual consultants worldwide. Our expert team crafts high-ROI SEO, Google Ads, Meta Lead Ads, and
                 reputation management campaigns designed to generate consistent, qualified consultation inquiries.
@@ -3117,7 +3117,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Astrologers Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of
+            <h2 class="kdm-why-title">Why Astrologers Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of
                 Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering astrologers, horoscope app platforms, tarot readers, and Vastu experts with data-driven growth
@@ -3274,7 +3274,7 @@
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Astrologers</h2>
             <p class="kdm-yoga-process-subtitle">
               From in-depth practice audits to predictable client consultation generation, discover how <a
-                href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your
+                href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your
               schedule.
             </p>
           </div>
@@ -3524,7 +3524,7 @@
             </h2>
             <p class="kdm-yoga-experts-subtitle">
               Your client acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers,
-              SEO strategists, and video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital
+              SEO strategists, and video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital
                 Marketing</a>.
             </p>
           </div>
@@ -3600,7 +3600,7 @@
             </h2>
             <p class="kdm-faq-main-subtitle">
               Get clear, transparent answers to common questions about filling your consultation schedule, optimizing
-              Google &amp; Meta ad budgets, and scaling client inquiries with <a href="Default.aspx"
+              Google &amp; Meta ad budgets, and scaling client inquiries with <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>

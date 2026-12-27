@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Sell original artworks to high-net-worth collectors, pack your art exhibition openings, dominate Google Maps for 'art galleries near me', and scale art eCommerce sales with <a href="Default.aspx">King of Digital Marketing</a>.
+          Sell original artworks to high-net-worth collectors, pack your art exhibition openings, dominate Google Maps for 'art galleries near me', and scale art eCommerce sales with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, traditional art galleries and independent artists face steep growth barriers. Relying solely on physical exhibition footfall limits reach to local passersby, while participating in high-fee art fairs and third-party broker platforms takes 30-50% commission cuts. Furthermore, general digital advertising rarely works because selling fine art requires connecting with high-net-worth buyers through refined aesthetic storytelling and trust.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered dedicated high-ticket art marketing systems for over 95+ art galleries, contemporary studios, master painters, sculptors, and heritage art collections across India, the US, the UK, Europe, and the Middle East.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered dedicated high-ticket art marketing systems for over 95+ art galleries, contemporary studios, master painters, sculptors, and heritage art collections across India, the US, the UK, Europe, and the Middle East.
             </p>
             <p>
               Our multi-channel art acquisition framework integrates precision High-Net-Worth (HNW) demographic targeting on Meta and Pinterest, Google Search Ads capturing active art buyers, 360° virtual exhibition rooms with interactive zoom, and automated WhatsApp VIP lookbook funnels. We empower your gallery to sell original artworks directly to global collectors with total brand independence.
@@ -1723,7 +1723,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Art Galleries &amp; Artists Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Art Galleries &amp; Artists Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand fine art curation aesthetics, high-net-worth collector psychology, artwork provenance storytelling, and direct online selling independence.
           </p>
@@ -2060,7 +2060,7 @@
         <div class="kdm-yoga-experts-header">
           <span class="kdm-yoga-experts-badge"><i class="fa fa-users"></i> LEADERSHIP &amp; EXPERT TEAM</span>
           <h2 class="kdm-yoga-experts-title">About the Experts <span>Behind Your Campaigns</span></h2>
-          <p class="kdm-yoga-experts-subtitle">Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
+          <p class="kdm-yoga-experts-subtitle">Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="kdm-yoga-experts-grid">

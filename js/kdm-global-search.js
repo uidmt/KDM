@@ -50,7 +50,7 @@
   },
   {
     "t": "King of Digital Marketing",
-    "u": "https://www.kingofdigitalmarketing.com/Default.aspx",
+    "u": "https://www.kingofdigitalmarketing.com/",
     "c": "Service",
     "d": "India's Best Digital Marketing Services Company in Delhi. 900+ Domestic &amp; International Projects Delivered Across 15+ Count...",
     "k": "default digital marketing company, digital marketing services, digital marketing agency, digital marketing firm, digital marketing in delhi, digital marketing"
@@ -589,7 +589,7 @@
   },
   {
     "t": "Digital Marketing for Auto Repair & Dealerships",
-    "u": "https://www.kingofdigitalmarketing.com/digital-marketing-for-automobile-Repair-dealerships.aspx",
+    "u": "https://www.kingofdigitalmarketing.com/digital-marketing-for-automobile-repair-dealerships.aspx",
     "c": "Industry",
     "d": "Scale your auto repair & dealerships business with high-converting Google Ads, Local SEO, social media marketing, and verified ...",
     "k": "digital marketing for automobile repair dealerships digital marketing for auto repair, auto repair marketing agency, seo for auto repair, auto repair lead generation, google ads for auto repair"

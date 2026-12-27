@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Accelerate product-market fit, lower Customer Acquisition Cost (CAC), and scale user traction with data-driven performance ads, product SEO, growth hacking funnels, and high-converting landing pages from <a href="Default.aspx">King of Digital Marketing</a>.
+            Accelerate product-market fit, lower Customer Acquisition Cost (CAC), and scale user traction with data-driven performance ads, product SEO, growth hacking funnels, and high-converting landing pages from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Too many promising startups fail not because their technology lacks innovation, but because their go-to-market execution is flawed. Unfocused ad spend on broad audiences, complex landing pages that confuse early adopters, high churn rates during onboarding, and zero organic search visibility drain valuable capital before product-market fit can be achieved.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has acted as an agile growth engine for early-stage founders, angel-backed startups, and Series-A scale-ups across India, the US, UK, and global tech hubs. Our specialized startup growth framework integrates rapid persona testing, high-intent Google Search PPC, viral Meta/LinkedIn ad creatives, and high-converting landing page optimization that systematically lowers CAC.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has acted as an agile growth engine for early-stage founders, angel-backed startups, and Series-A scale-ups across India, the US, UK, and global tech hubs. Our specialized startup growth framework integrates rapid persona testing, high-intent Google Search PPC, viral Meta/LinkedIn ad creatives, and high-converting landing page optimization that systematically lowers CAC.
               </p>
               <p>
                 Through programmatic SEO, founder personal branding, and multi-touch automated WhatsApp/email nurturing, we help tech ventures prove scalable traction, boost Monthly Recurring Revenue (MRR), and build clean growth metrics that excite top-tier venture capital investors.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> CAPITAL-EFFICIENT STARTUP GROWTH MASTERY</span>
-            <h2 class="kdm-why-title">Why Startups Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Startups Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering founders, SaaS innovators, and scale-ups with data-driven user acquisition, agile go-to-market execution, and investor-ready unit economics.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Startups</h2>
             <p class="kdm-yoga-process-subtitle">
-              From product-market fit audit to rapid persona testing, CAC reduction, and scalable user acquisition, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your startup.
+              From product-market fit audit to rapid persona testing, CAC reduction, and scalable user acquisition, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your startup.
             </p>
           </div>
 
@@ -2156,7 +2156,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your startup growth, customer acquisition, and performance marketing campaigns are driven by 32+ certified startup growth marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your startup growth, customer acquisition, and performance marketing campaigns are driven by 32+ certified startup growth marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2221,7 +2221,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Startups</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about lowering Customer Acquisition Cost (CAC), scaling product trials, and building investor-ready traction with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about lowering Customer Acquisition Cost (CAC), scaling product trials, and building investor-ready traction with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

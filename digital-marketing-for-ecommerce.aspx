@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Accelerate online store orders, cut customer acquisition costs (CAC), and maximize ROAS with high-converting Google Shopping Ads, Meta Advantage+ catalog campaigns, eCommerce SEO, and retention funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Accelerate online store orders, cut customer acquisition costs (CAC), and maximize ROAS with high-converting Google Shopping Ads, Meta Advantage+ catalog campaigns, eCommerce SEO, and retention funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Rising customer acquisition costs (CAC), sudden Meta ad algorithm fluctuations, and steep marketplace commissions on Amazon and Flipkart often compress online retailer margins. Simply running generic ads is no longer viable. Achieving sustained profitability requires an end-to-end growth machine: high-intent Google Shopping capture, viral Instagram Reels creative rotation, conversion-rate-optimized product pages (CRO), and automated post-purchase retention systems that boost customer lifetime value (LTV).
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered revenue acceleration strategies for hundreds of e-commerce brands, multi-category online stores, Shopify merchants, and D2C startups across India, the USA, the UK, the UAE, and global markets. Our data-driven team synchronizes Google Performance Max, Meta catalog sales, technical product schema SEO, and automated WhatsApp/Klaviyo flows to maximize revenue per visitor.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered revenue acceleration strategies for hundreds of e-commerce brands, multi-category online stores, Shopify merchants, and D2C startups across India, the USA, the UK, the UAE, and global markets. Our data-driven team synchronizes Google Performance Max, Meta catalog sales, technical product schema SEO, and automated WhatsApp/Klaviyo flows to maximize revenue per visitor.
               </p>
               <p>
                 From launching emerging D2C challenger brands to scaling mature e-commerce operations past eight-figure monthly revenues, we transform online stores into dominant market leaders with predictable, profitable returns.
@@ -1803,7 +1803,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> E-COMMERCE PROFITABILITY MASTERY</span>
-            <h2 class="kdm-why-title">Why E-Commerce Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why E-Commerce Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering Shopify stores, WooCommerce merchants, and D2C brands with predictable revenue scale, industry-leading ROAS, and zero-CAC customer retention.
             </p>
@@ -1935,7 +1935,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For E-Commerce</h2>
             <p class="kdm-yoga-process-subtitle">
-              From store UX and feed audit to profitable multi-channel ad scaling and automated customer retention, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your e-commerce revenue.
+              From store UX and feed audit to profitable multi-channel ad scaling and automated customer retention, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your e-commerce revenue.
             </p>
           </div>
 
@@ -2159,7 +2159,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your e-commerce growth and performance marketing campaigns are driven by 32+ certified e-commerce specialists, media buyers, and CRO engineers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your e-commerce growth and performance marketing campaigns are driven by 32+ certified e-commerce specialists, media buyers, and CRO engineers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2224,7 +2224,7 @@
               Frequently Asked Questions About <span>Digital Marketing for E-Commerce</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your online store, maximizing ROAS, and reducing cart abandonment with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your online store, maximizing ROAS, and reducing cart abandonment with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

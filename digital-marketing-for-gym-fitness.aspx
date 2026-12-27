@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Drive recurring monthly memberships, pack group workout classes, and acquire high-paying personal training clients with high-converting Meta transformation ads, local Google Map pack SEO, and automated WhatsApp retention funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Drive recurring monthly memberships, pack group workout classes, and acquire high-paying personal training clients with high-converting Meta transformation ads, local Google Map pack SEO, and automated WhatsApp retention funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Yet, most gym owners and fitness entrepreneurs battle high member churn, seasonal enrollment slumps after the New Year rush, and wasted ad spend on generic social media ads that yield inquiries from non-committal visitors who never show up for tours. Without an aggressive local SEO strategy and automated lead-nurturing funnels, fitness centers struggle to sustain predictable recurring monthly revenue.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered customer acquisition and brand scaling frameworks for premium gyms, CrossFit boxes, functional fitness studios, and personal training studios across India and international markets. Our specialized fitness marketing engine integrates hyper-local Google Business Profile dominance, viral Instagram Reels showcasing genuine member transformations, and instant WhatsApp booking workflows that convert casual online clicks into enthusiastic, paid gym members.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered customer acquisition and brand scaling frameworks for premium gyms, CrossFit boxes, functional fitness studios, and personal training studios across India and international markets. Our specialized fitness marketing engine integrates hyper-local Google Business Profile dominance, viral Instagram Reels showcasing genuine member transformations, and instant WhatsApp booking workflows that convert casual online clicks into enthusiastic, paid gym members.
               </p>
               <p>
                 By positioning your fitness center as an elite community hub rather than just a room full of iron, we empower gym owners to sell high-margin annual memberships and personal training packages consistently year-round.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> GYM MEMBERSHIP ACCELERATION MASTERY</span>
-            <h2 class="kdm-why-title">Why Fitness Centers Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Fitness Centers Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering health clubs, boutique fitness studios, and personal training businesses with full-capacity memberships, dominant local rankings, and high member retention.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Gyms &amp; Fitness Centers</h2>
             <p class="kdm-yoga-process-subtitle">
-              From competitor radius audit to transformation ad funnels and paid recurring memberships, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your fitness club.
+              From competitor radius audit to transformation ad funnels and paid recurring memberships, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your fitness club.
             </p>
           </div>
 
@@ -2157,7 +2157,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your gym membership lead generation and local search marketing campaigns are driven by 32+ certified fitness marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your gym membership lead generation and local search marketing campaigns are driven by 32+ certified fitness marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2222,7 +2222,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Gyms &amp; Fitness Centers</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating gym memberships, dominating local search, and maximizing member retention with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating gym memberships, dominating local search, and maximizing member retention with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

@@ -77,7 +77,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -233,7 +233,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -250,7 +250,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Attract loyal pet parents, dominate Google Maps 3-Pack, capture 24/7 emergency calls, and scale veterinary clinic appointments with <a href="Default.aspx">King of Digital Marketing</a>.
+          Attract loyal pet parents, dominate Google Maps 3-Pack, capture 24/7 emergency calls, and scale veterinary clinic appointments with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -291,7 +291,7 @@
               Veterinary marketing requires a careful balance of high-intent search visibility and compassionate, trust-building communication. Pet parents look for verified veterinarian credentials, hygienic clinic facilities, transparent pricing, and reassuring 5-star Google reviews before entrusting you with their pets. A strategic digital footprint ensures your clinic is the most credible and accessible veterinary care provider in your community.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has partnered with over 180+ veterinary hospitals, 24/7 emergency pet care centers, and specialty animal clinics across India, the UAE, the UK, and the USA. Our performance-driven marketing frameworks consistently increase appointment volume, emergency phone calls, and recurring patient lifetime value.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has partnered with over 180+ veterinary hospitals, 24/7 emergency pet care centers, and specialty animal clinics across India, the UAE, the UK, and the USA. Our performance-driven marketing frameworks consistently increase appointment volume, emergency phone calls, and recurring patient lifetime value.
             </p>
             <p>
               Our end-to-end veterinary growth architecture combines fast mobile booking websites with local Google Maps 3-pack optimization, emergency call-only search ads, engaging pet care educational videos, automated WhatsApp vaccination follow-ups, and proactive 5-star online reputation management.
@@ -1797,7 +1797,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> VETERINARY PRACTICE LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Veterinary Hospitals Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Veterinary Hospitals Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand emergency search psychology, patient trust economics, and veterinary clinical marketing.
           </p>
@@ -1930,7 +1930,7 @@
           <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
           <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Veterinarians</h2>
           <p class="kdm-yoga-process-subtitle">
-            From in-depth clinic audits to predictable patient consultation generation, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your clinic schedule.
+            From in-depth clinic audits to predictable patient consultation generation, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your clinic schedule.
           </p>
         </div>
 
@@ -2153,7 +2153,7 @@
         <div class="kdm-yoga-experts-header">
           <span class="kdm-yoga-experts-badge"><i class="fa fa-users"></i> LEADERSHIP &amp; EXPERT TEAM</span>
           <h2 class="kdm-yoga-experts-title">About the Experts <span>Behind Your Campaigns</span></h2>
-          <p class="kdm-yoga-experts-subtitle">Your patient acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and healthcare video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
+          <p class="kdm-yoga-experts-subtitle">Your patient acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and healthcare video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="kdm-yoga-experts-grid">
@@ -2208,7 +2208,7 @@
             Frequently Asked Questions About <span>Digital Marketing for Veterinarians</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Get clear, transparent answers to common questions about filling your veterinary clinic schedule, optimizing Google &amp; Meta ad budgets, and scaling patient consultations with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Get clear, transparent answers to common questions about filling your veterinary clinic schedule, optimizing Google &amp; Meta ad budgets, and scaling patient consultations with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

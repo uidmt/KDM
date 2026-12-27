@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Generate verified residential rooftop solar inquiries, high-value commercial EPC contracts, and PM Surya Ghar subsidy bookings with precision Google Search Ads, hyper-local SEO, Meta lead funnels, and ROI solar calculator landing pages from <a href="Default.aspx">King of Digital Marketing</a>.
+            Generate verified residential rooftop solar inquiries, high-value commercial EPC contracts, and PM Surya Ghar subsidy bookings with precision Google Search Ads, hyper-local SEO, Meta lead funnels, and ROI solar calculator landing pages from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, solar EPC contractors and installation agencies face steep digital marketing obstacles: flooded ad channels with unqualified leads from tenants who do not own their roofs, competitor click fraud draining daily ad spend, and long customer sales cycles where prospects stall due to technical confusion over net metering, DCR cell subsidies, and inverter warranties.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-conversion customer acquisition systems for over 85+ solar EPC contractors, rooftop panel installers, and commercial solar power providers across India and international markets.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-conversion customer acquisition systems for over 85+ solar EPC contractors, rooftop panel installers, and commercial solar power providers across India and international markets.
               </p>
               <p>
                 Our specialized solar growth engine combines high-intent Google Search campaigns, qualification-focused rooftop savings calculator landing pages, real before-and-after electricity bill video reels, multi-pin-code Google Maps SEO, and automated WhatsApp nurturing funnels. We ensure your sales team receives verified, pre-qualified rooftop site survey appointments that close consistently.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> CLEAN ENERGY MARKETING LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why Solar Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Solar Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering solar EPC contractors, rooftop panel installers, and commercial clean energy companies with qualified site surveys, click-fraud defense, and predictable kW capacity scaling.
             </p>
@@ -1932,7 +1932,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Solar Companies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From solar market audit to Google Search Ads, interactive savings calculators, and automated WhatsApp nurturing, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your clean energy business.
+              From solar market audit to Google Search Ads, interactive savings calculators, and automated WhatsApp nurturing, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your clean energy business.
             </p>
           </div>
 
@@ -2156,7 +2156,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your clean energy lead generation, Google Search ads, click fraud shielding, and WhatsApp solar calculator funnels are driven by 32+ certified performance marketers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your clean energy lead generation, Google Search ads, click fraud shielding, and WhatsApp solar calculator funnels are driven by 32+ certified performance marketers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2221,7 +2221,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Solar Companies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating qualified rooftop site surveys, protecting ad spend against click fraud, and scaling commissioned capacity with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating qualified rooftop site surveys, protecting ad spend against click fraud, and scaling commissioned capacity with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

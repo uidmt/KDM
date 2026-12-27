@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Attract high-value corporate clients, GST/ITR filing retainers, statutory audit engagements, and virtual CFO contracts with ethical B2B search ads, local Google Map pack dominance, and LinkedIn thought leadership from <a href="Default.aspx">King of Digital Marketing</a>.
+            Attract high-value corporate clients, GST/ITR filing retainers, statutory audit engagements, and virtual CFO contracts with ethical B2B search ads, local Google Map pack dominance, and LinkedIn thought leadership from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, chartered accountancy practices face distinct hurdles. Strict regulatory norms set by professional bodies like the Institute of Chartered Accountants of India (ICAI) restrict overt solicitation, necessitating strictly educational, pull-based digital marketing strategies. Furthermore, many CA firms waste time sifting through low-margin individual ITR queries rather than capturing lucrative annual corporate compliance retainers.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has provided compliant, high-ROAS digital growth strategies for boutique CA firms, multi-partner audit practices, and financial advisory agencies across India and international business hubs. Our framework integrates high-intent Google Search PPC, local Google Map pack dominance, technical LinkedIn thought leadership, and corporate lead pre-qualification funnels.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has provided compliant, high-ROAS digital growth strategies for boutique CA firms, multi-partner audit practices, and financial advisory agencies across India and international business hubs. Our framework integrates high-intent Google Search PPC, local Google Map pack dominance, technical LinkedIn thought leadership, and corporate lead pre-qualification funnels.
               </p>
               <p>
                 Through educational tax update videos, financial schema implementation, and automated consultation scheduling, we help CA firms establish unimpeachable professional authority, smooth out post-tax-deadline seasonal revenue dips, and acquire predictable high-ticket corporate retainers.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> COMPLIANT FINANCIAL GROWTH LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why CA Firms Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why CA Firms Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering Chartered Accountants, CPA firms, and corporate auditors with compliant B2B client acquisition, dominant local search presence, and high-value retainer growth.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For CA Firms</h2>
             <p class="kdm-yoga-process-subtitle">
-              From regulatory compliance audit to high-intent search ads and signed corporate retainers, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your accounting practice.
+              From regulatory compliance audit to high-intent search ads and signed corporate retainers, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your accounting practice.
             </p>
           </div>
 
@@ -2158,7 +2158,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your CA firm client acquisition, B2B search ads, and local SEO campaigns are driven by 32+ certified professional services marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your CA firm client acquisition, B2B search ads, and local SEO campaigns are driven by 32+ certified professional services marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2223,7 +2223,7 @@
               Frequently Asked Questions About <span>Digital Marketing for CA Firms</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating corporate retainers, ethical advertising compliance, and scaling your CA practice with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating corporate retainers, ethical advertising compliance, and scaling your CA practice with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

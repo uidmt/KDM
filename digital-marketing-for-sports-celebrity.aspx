@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Build massive global fan followings, secure lucrative corporate brand sponsorships, and scale sports academy admissions with high-impact Instagram Reels, personal brand SEO, and YouTube media campaigns from <a href="Default.aspx">King of Digital Marketing</a>.
+            Build massive global fan followings, secure lucrative corporate brand sponsorships, and scale sports academy admissions with high-impact Instagram Reels, personal brand SEO, and YouTube media campaigns from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Corporate sponsors and marketing directors no longer invest solely based on trophies—they scrutinize audience engagement rates, fan demographics, social sentiment, and digital reach before signing multi-million rupee sponsorship contracts. Without an optimized digital ecosystem comprising verified social handles, an authoritative press kit, and high-production training videos, athletes forfeit lucrative commercial sponsorships to digital-savvy competitors.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has managed digital growth, public relations, and revenue acceleration for professional sports personalities, competitive athletes, martial arts academies, and sporting clubs across India and international markets. Our specialized sports branding team crafts viral social media content, manages crisis communication, secures high-value brand partnerships, and drives thousands of new student admissions for sports coaching academies.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has managed digital growth, public relations, and revenue acceleration for professional sports personalities, competitive athletes, martial arts academies, and sporting clubs across India and international markets. Our specialized sports branding team crafts viral social media content, manages crisis communication, secures high-value brand partnerships, and drives thousands of new student admissions for sports coaching academies.
               </p>
               <p>
                 Through authentic visual storytelling, Google Knowledge Panel authority, and 24/7 reputation protection, we transform sporting talent into enduring commercial empires that inspire fans and sponsors alike.
@@ -1801,7 +1801,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> SPORTS LEADERSHIP &amp; PR MASTERY</span>
-            <h2 class="kdm-why-title">Why Sports Celebrities Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Sports Celebrities Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering athletes, sports celebrities, and training academies with high-engagement fan growth, lucrative corporate brand sponsorships, and bulletproof reputation management.
             </p>
@@ -1935,7 +1935,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Sports Celebrities</h2>
             <p class="kdm-yoga-process-subtitle">
-              From personal brand audit to viral matchday engagement and multimillion-rupee corporate endorsements, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically elevates your sporting career.
+              From personal brand audit to viral matchday engagement and multimillion-rupee corporate endorsements, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically elevates your sporting career.
             </p>
           </div>
 
@@ -2160,7 +2160,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your sports personal branding and academy marketing campaigns are driven by 32+ certified sports media specialists, celebrity PR managers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your sports personal branding and academy marketing campaigns are driven by 32+ certified sports media specialists, celebrity PR managers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2225,7 +2225,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Sports Celebrities</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about growing your athletic brand, securing brand endorsements, and scaling sports academies with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about growing your athletic brand, securing brand endorsements, and scaling sports academies with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

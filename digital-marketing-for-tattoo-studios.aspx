@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Fill your studio chairs with high-value custom ink appointments, build a world-class Instagram portfolio, and dominate local Google Maps searches with data-driven creative marketing from <a href="Default.aspx">King of Digital Marketing</a>.
+            Fill your studio chairs with high-value custom ink appointments, build a world-class Instagram portfolio, and dominate local Google Maps searches with data-driven creative marketing from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 In an increasingly crowded market, tattoo studios face fierce competition from unlicensed home scratchers, price-undercutting competitors, and lack of visual brand consistency. Many talented artists struggle with empty appointment slots on weekdays, no-show clients, and difficulty attracting high-budget custom full-sleeve projects.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered visual growth funnels and high-intent acquisition campaigns for over 95+ tattoo studios, piercing parlors, and independent custom ink artists across major metropolitan cities.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered visual growth funnels and high-intent acquisition campaigns for over 95+ tattoo studios, piercing parlors, and independent custom ink artists across major metropolitan cities.
               </p>
               <p>
                 Our specialized tattoo studio marketing blueprint blends viral Instagram time-lapse reels, Google Maps 3-pack dominance for local search terms, Google PPC campaigns capturing cover-up and custom tattoo intent, and automated WhatsApp appointment confirmation workflows. We help your studio command premium rates, eliminate empty booking slots, and build lasting artistic authority.
@@ -1795,7 +1795,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> TATTOO MARKETING MASTERY</span>
-            <h2 class="kdm-why-title">Why Tattoo Studios Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Tattoo Studios Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering custom tattoo artists, piercing parlors, and multi-chair studios with visual Instagram mastery, Google Maps 3-pack dominance, and automated deposit funnels.
             </p>
@@ -1926,7 +1926,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Tattoo Studios</h2>
             <p class="kdm-yoga-process-subtitle">
-              From artist portfolio structuring and Google Maps 3-pack SEO to viral inking reels and automated WhatsApp deposit funnels, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> scales tattoo studio revenue.
+              From artist portfolio structuring and Google Maps 3-pack SEO to viral inking reels and automated WhatsApp deposit funnels, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> scales tattoo studio revenue.
             </p>
           </div>
 
@@ -2150,7 +2150,7 @@
               About the Experts <span>Behind Your Tattoo Studio Growth</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your tattoo studio's chair occupancy, visual Instagram growth, and Google Map pack optimization are directed by 32+ creative marketing specialists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your tattoo studio's chair occupancy, visual Instagram growth, and Google Map pack optimization are directed by 32+ creative marketing specialists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2215,7 +2215,7 @@
               Frequently Asked Questions About <span>Tattoo Studio Marketing</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling tattoo appointment bookings, building viral Instagram reels, and dominating local Google searches with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling tattoo appointment bookings, building viral Instagram reels, and dominating local Google searches with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

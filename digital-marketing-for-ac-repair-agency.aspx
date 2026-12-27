@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Get instant emergency service calls, high-value commercial AMC contracts, and local Google Map Pack rankings for your AC repair agency with proven PPC, SEO &amp; Meta Ads from <a href="Default.aspx">King of Digital Marketing</a>.
+            Get instant emergency service calls, high-value commercial AMC contracts, and local Google Map Pack rankings for your AC repair agency with proven PPC, SEO &amp; Meta Ads from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 If your AC repair agency does not rank on top of Google Search and Google Maps, those high-paying service calls go directly to competing agencies. Strategic local Google SEO, Call-Only PPC Ads, and Google Business Profile (GMB) map pack optimization ensure your service number is the first one distressed property owners call.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the industry leader in empowering AC repair agencies, HVAC contractors, and commercial chiller service centers worldwide. Our specialized digital marketing strategies focus on generating immediate phone call inquiries, high-margin gas refilling jobs, and lucrative corporate Annual Maintenance Contracts (AMC).
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the industry leader in empowering AC repair agencies, HVAC contractors, and commercial chiller service centers worldwide. Our specialized digital marketing strategies focus on generating immediate phone call inquiries, high-margin gas refilling jobs, and lucrative corporate Annual Maintenance Contracts (AMC).
               </p>
               <p>
                 Through transparent call tracking, geo-targeted ad campaigns, and automated Google review generation, we build maximum local trust and keep your technicians fully booked throughout peak and off-peak seasons alike.
@@ -1798,7 +1798,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why AC Repair Agencies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why AC Repair Agencies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering AC repair agencies, HVAC contractors, and commercial servicing centers with data-driven local lead generation strategies designed specifically for the HVAC industry.
             </p>
@@ -1930,7 +1930,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For AC Repair Agencies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From service area auditing to predictable daily phone call generation, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your HVAC business.
+              From service area auditing to predictable daily phone call generation, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your HVAC business.
             </p>
           </div>
 
@@ -2154,7 +2154,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your service call pipelines are driven by 32+ certified digital marketing specialists, Google Call-Only PPC strategists, and local SEO engineers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your service call pipelines are driven by 32+ certified digital marketing specialists, Google Call-Only PPC strategists, and local SEO engineers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2219,7 +2219,7 @@
               Frequently Asked Questions About <span>Digital Marketing for AC Repair Agencies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your AC repair service calls, optimizing ad spend, and building local trust with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your AC repair service calls, optimizing ad spend, and building local trust with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

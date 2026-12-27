@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale your food testing lab, NABL-accredited quality testing facility, or food safety consultancy with high-converting B2B SEO, Google Search PPC, LinkedIn Lead Ads, and Local Map SEO from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale your food testing lab, NABL-accredited quality testing facility, or food safety consultancy with high-converting B2B SEO, Google Search PPC, LinkedIn Lead Ads, and Local Map SEO from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 If your testing laboratory does not maintain a commanding online presence, lucrative annual testing retainers and commercial batch testing orders go directly to competing national laboratory chains. Strategic Lab SEO, Google Search PPC, B2B LinkedIn Lead Ads, and Local GMB Map Pack Optimization ensure your laboratory ranks #1 when corporate procurement managers search for testing services.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted digital growth partner empowering commercial testing laboratories, NABL facilities, and environmental testing firms worldwide. Our expert media team crafts high-ROI Google PPC campaigns, LinkedIn B2B funnels, and automated RFQ quote workflows designed to deliver pre-screened commercial testing leads.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted digital growth partner empowering commercial testing laboratories, NABL facilities, and environmental testing firms worldwide. Our expert media team crafts high-ROI Google PPC campaigns, LinkedIn B2B funnels, and automated RFQ quote workflows designed to deliver pre-screened commercial testing leads.
               </p>
               <p>
                 Through clear accreditation badges, equipment capability showcases, and automated sample collection logistics funnels, we turn online inquiries into long-term commercial testing contracts.
@@ -1804,7 +1804,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Food Testing Labs Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Food Testing Labs Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering food testing laboratories, NABL quality facilities, water testing labs, and food safety consultancies with data-driven B2B lead generation strategies designed specifically for testing industries.
             </p>
@@ -1937,7 +1937,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Food Testing Labs</h2>
             <p class="kdm-yoga-process-subtitle">
-              From testing scope audit to predictable commercial RFQs and annual testing retainers, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your testing laboratory.
+              From testing scope audit to predictable commercial RFQs and annual testing retainers, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your testing laboratory.
             </p>
           </div>
 
@@ -2162,7 +2162,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your laboratory's B2B inquiry pipelines are driven by 32+ certified digital marketing specialists, B2B media buyers, SEO strategists, and technical writers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your laboratory's B2B inquiry pipelines are driven by 32+ certified digital marketing specialists, B2B media buyers, SEO strategists, and technical writers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2227,7 +2227,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Food Testing Labs</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your lab's commercial RFQs, optimizing B2B ad spend, and building industry trust with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your lab's commercial RFQs, optimizing B2B ad spend, and building industry trust with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

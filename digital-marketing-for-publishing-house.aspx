@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Launch national bestsellers, attract high-caliber author manuscript submissions, scale direct book &amp; e-book sales, and build dominant literary authority with <a href="Default.aspx">King of Digital Marketing</a>.
+          Launch national bestsellers, attract high-caliber author manuscript submissions, scale direct book &amp; e-book sales, and build dominant literary authority with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, publishing houses face a complex dual challenge. On one hand, launching a successful title requires orchestrating massive pre-launch hype, securing verified reviews, and managing algorithmic Amazon PPC to hit the #1 Best Seller rank. On the other hand, publishers must attract a continuous stream of profitable author manuscript submissions and corporate publishing projects to grow their publishing pipeline.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered digital growth architectures for over 95+ commercial publishing houses, academic presses, hybrid publishers, and bestselling authors, driving more than 1.2 Million book sales worldwide.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered digital growth architectures for over 95+ commercial publishing houses, academic presses, hybrid publishers, and bestselling authors, driving more than 1.2 Million book sales worldwide.
             </p>
             <p>
               Our comprehensive literary marketing framework integrates Amazon KDP A9/Cosmo SEO, high-impact BookTok and Bookstagram influencer campaigns, high-intent author manuscript acquisition PPC, and automated WhatsApp reader chapter delivery funnels. We turn new book releases into runaway national bestsellers.
@@ -1730,7 +1730,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Publishing Houses Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Publishing Houses Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand Amazon KDP algorithms, BookTok creator virality, reader genre psychology, and high-value author acquisition.
           </p>
@@ -2090,7 +2090,7 @@
         <div class="kdm-faq-header-wrapper">
           <div class="kdm-faq-badge-pill"><i class="fa fa-question-circle"></i> FREQUENTLY ASKED QUESTIONS</div>
           <h2 class="kdm-faq-main-title">Frequently Asked Questions About <span>Digital Marketing for Publishing Houses</span></h2>
-          <p class="kdm-faq-main-subtitle">Get clear, transparent answers to common questions about book launches, Amazon Best Seller SEO, BookTok marketing, and ROI with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.</p>
+          <p class="kdm-faq-main-subtitle">Get clear, transparent answers to common questions about book launches, Amazon Best Seller SEO, BookTok marketing, and ROI with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="row">

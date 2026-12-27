@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Fill empty tables, drive weekend reservations, dominate local Google Maps, and boost direct online food orders with mouth-watering Instagram Reels, hyper-local search PPC, and automated WhatsApp loyalty funnels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Fill empty tables, drive weekend reservations, dominate local Google Maps, and boost direct online food orders with mouth-watering Instagram Reels, hyper-local search PPC, and automated WhatsApp loyalty funnels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, many restaurateurs remain caught in a painful squeeze: paying crippling 25% to 35% commission fees to third-party delivery aggregators, suffering through empty dining rooms during slow weekday shifts, and struggling with inconsistent word-of-mouth footfall. Without a dominating Google Map pack ranking and a direct digital customer relationship, sustaining profit margins becomes increasingly difficult.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-impact growth frameworks for over 120+ restaurants, cafes, luxury dining lounges, and food chains across India and international dining capitals. Our framework integrates local Google Maps SEO, hyper-targeted Google Search PPC for reservations and private banquet halls, viral Instagram food reels, and direct commission-free online ordering funnels.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-impact growth frameworks for over 120+ restaurants, cafes, luxury dining lounges, and food chains across India and international dining capitals. Our framework integrates local Google Maps SEO, hyper-targeted Google Search PPC for reservations and private banquet halls, viral Instagram food reels, and direct commission-free online ordering funnels.
               </p>
               <p>
                 Through automated WhatsApp VIP loyalty drips, post-dining review generation, and structured menu schema markup, we help restaurateurs fill seats every day of the week, build enduring brand loyalty, and maximize lifetime customer value.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> HOSPITALITY &amp; RESTAURANT GROWTH LEADERSHIP</span>
-            <h2 class="kdm-why-title">Why Restaurants Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Restaurants Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering restaurateurs, cafes, lounges, and cloud kitchens with predictable weekend table bookings, local Google Map pack dominance, and high-margin direct orders.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Restaurants</h2>
             <p class="kdm-yoga-process-subtitle">
-              From menu positioning audit to local Google Maps domination, viral food reels, and packed weekend tables, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> accelerates your dining venue.
+              From menu positioning audit to local Google Maps domination, viral food reels, and packed weekend tables, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> accelerates your dining venue.
             </p>
           </div>
 
@@ -2158,7 +2158,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your restaurant table bookings, local map rankings, and viral food reels are driven by 32+ certified hospitality marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your restaurant table bookings, local map rankings, and viral food reels are driven by 32+ certified hospitality marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2223,7 +2223,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Restaurants</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about filling tables, ranking on Google Maps, and increasing direct food orders with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about filling tables, ranking on Google Maps, and increasing direct food orders with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

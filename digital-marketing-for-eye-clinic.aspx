@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Generate high-intent patient appointments for LASIK, Cataract, Contoura Vision, Retina &amp; Glaucoma surgeries, dominate local Google Maps, and build clinical trust with <a href="Default.aspx">King of Digital Marketing</a>.
+          Generate high-intent patient appointments for LASIK, Cataract, Contoura Vision, Retina &amp; Glaucoma surgeries, dominate local Google Maps, and build clinical trust with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, because eye surgery involves precious visual clarity, prospective patients conduct rigorous digital research before choosing a clinic. Winning patients requires answering deep safety concerns, presenting transparent procedure pricing with zero-cost EMI financing, showcasing surgeon credentials, and dominating high-urgency local search rankings on Google.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 180+ eye clinics, super-specialty eye hospitals, and laser vision correction centers across India, the UAE, the UK, and international markets, booking more than 450,000 patient consultations.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 180+ eye clinics, super-specialty eye hospitals, and laser vision correction centers across India, the UAE, the UK, and international markets, booking more than 450,000 patient consultations.
             </p>
             <p>
               Our specialized ophthalmic digital marketing architecture combines high-converting patient booking web portals, precision exact-match Google Search PPC, multi-branch Google Maps 3-pack SEO, and automated WhatsApp appointment scheduling and cost estimation bots. We help you increase surgical OT utilization and establish healthcare market leadership.
@@ -1804,7 +1804,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> OPHTHALMIC HEALTHCARE LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Eye Clinics Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Eye Clinics Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand ophthalmic clinical terminology, patient safety psychology, insurance TPA messaging, and healthcare ad compliance.
           </p>

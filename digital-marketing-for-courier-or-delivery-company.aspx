@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale domestic &amp; international courier bookings, sign recurring B2B corporate shipping contracts, dominate local Google Search rankings, and streamline WhatsApp booking with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale domestic &amp; international courier bookings, sign recurring B2B corporate shipping contracts, dominate local Google Search rankings, and streamline WhatsApp booking with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, independent courier agencies and regional franchise operators struggle against giant global delivery conglomerates. To thrive, courier businesses must capture urgent high-intent Google Search queries for same-day and international shipping while systematically signing lucrative corporate monthly billing accounts across local commercial zones.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 130+ courier services, parcel dispatch networks, and international freight agencies across India, the UK, the UAE, and international markets, generating more than 5.2 Million parcel bookings.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 130+ courier services, parcel dispatch networks, and international freight agencies across India, the UK, the UAE, and international markets, generating more than 5.2 Million parcel bookings.
             </p>
             <p>
               Our end-to-end courier marketing ecosystem combines high-converting international shipping landing pages, precision exact-match Google Search PPC, multi-branch Google Maps 3-pack SEO, and automated WhatsApp rate calculation and live tracking bots. We help you increase consignment volumes and expand profit margins.
@@ -1769,7 +1769,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> COURIER SECTOR LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Courier Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Courier Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand international volumetric pricing, customs clearance funnels, B2B corporate shipping, and WhatsApp tracking automation.
           </p>
@@ -2129,7 +2129,7 @@
         <div class="kdm-faq-header-wrapper">
           <div class="kdm-faq-badge-pill"><i class="fa fa-question-circle"></i> FREQUENTLY ASKED QUESTIONS</div>
           <h2 class="kdm-faq-main-title">Everything You Need to Know About <span>Courier Marketing</span></h2>
-          <p class="kdm-faq-main-subtitle">Clear answers to common questions about our courier marketing strategies, international parcel funnels, WhatsApp rate bots, and ROI with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.</p>
+          <p class="kdm-faq-main-subtitle">Clear answers to common questions about our courier marketing strategies, international parcel funnels, WhatsApp rate bots, and ROI with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="row">

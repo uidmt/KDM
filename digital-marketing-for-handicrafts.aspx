@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale D2C eCommerce store sales, generate high-ticket global B2B export buyer inquiries, dominate Google Shopping PPC, and build artisanal brand heritage with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale D2C eCommerce store sales, generate high-ticket global B2B export buyer inquiries, dominate Google Shopping PPC, and build artisanal brand heritage with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, traditional handicraft manufacturers and artisan D2C brands struggle against cheap machine-made plastic replicas, high D2C ad costs, and seasonal Diwali-only purchasing cycles. Unlocking true profitability requires communicating raw artisan heritage through cinematic video storytelling, building high-speed global multi-currency eCommerce web apps, and systematically acquiring high-ticket B2B export wholesale buyers.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 175+ handicraft exporters, artisan D2C brands, and cultural heritage enterprises across India, the USA, the UK, Europe, and the UAE, generating more than ₹95 Crores in direct online sales and wholesale export contracts.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 175+ handicraft exporters, artisan D2C brands, and cultural heritage enterprises across India, the USA, the UK, Europe, and the UAE, generating more than ₹95 Crores in direct online sales and wholesale export contracts.
             </p>
             <p>
               Our end-to-end handicraft growth framework combines high-converting Shopify/WooCommerce store architecture, precision Google Shopping and Performance Max (PMax) ads, viral craftsmanship reels on Instagram &amp; Pinterest, international export SEO, and automated WhatsApp cart recovery. We help you showcase your sacred craft and build a globally celebrated artisanal brand.
@@ -1804,7 +1804,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> ARTISANAL ECOMMERCE LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Handicraft Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Handicraft Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand artisan heritage storytelling, global export economics, multi-currency D2C funnels, and Google Shopping algorithms.
           </p>

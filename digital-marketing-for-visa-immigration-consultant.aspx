@@ -207,7 +207,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -227,7 +227,7 @@
           <p class="kdm-service-hero-subtitle">
             Generate high-intent PR visa leads, study permit inquiries, and verified investor immigration consultations
             with high-converting Google Ads, local SEO, Meta funnels, and automated CRM pipelines from <a
-              href="Default.aspx">King of Digital Marketing</a>.
+              href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -271,7 +271,7 @@
             <p class="kdm-client-subtitle">
               From leading Canada PR specialists, licensed immigration lawyers, and overseas study visa agencies to
               global migration advisors — explore verified clients scaling qualified visa inquiries and case approvals
-              with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -1144,7 +1144,7 @@
                 sophisticated lead filtering mechanisms.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong>
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong>
                 has designed and executed high-performance patient and client acquisition campaigns for premier
                 immigration consultancies, registered migration agents (MARA/RCIC), and study abroad firms across India,
                 Canada, Australia, the UK, and the UAE. Our specialized immigration marketing framework combines
@@ -2965,7 +2965,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> IMMIGRATION PR &amp; LEAD GEN MASTERY</span>
-            <h2 class="kdm-why-title">Why Immigration Consultants Choose <a href="Default.aspx"
+            <h2 class="kdm-why-title">Why Immigration Consultants Choose <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering registered migration agents, visa consultants, and overseas study agencies with pre-qualified
@@ -3122,7 +3122,7 @@
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Visa Consultants</h2>
             <p class="kdm-yoga-process-subtitle">
               From market assessment to multi-step qualification quizzes and paid retainer onboarding, discover how <a
-                href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your
+                href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your
               immigration practice.
             </p>
           </div>
@@ -3370,7 +3370,7 @@
             </h2>
             <p class="kdm-yoga-experts-subtitle">
               Your immigration lead generation and local search campaigns are driven by 32+ certified immigration
-              digital marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx"
+              digital marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
@@ -3445,7 +3445,7 @@
             </h2>
             <p class="kdm-faq-main-subtitle">
               Get clear, transparent answers to common questions about generating pre-qualified visa leads, dominating
-              local search, and scaling your immigration practice with <a href="Default.aspx"
+              local search, and scaling your immigration practice with <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>

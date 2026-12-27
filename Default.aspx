@@ -557,7 +557,7 @@
                             Featured Clients &amp; Brands <span class="kdm-blue-gradient">We Have Worked With</span>
                         </h2>
                         <p class="kdm-client-subtitle">
-                            What makes King of Digital Marketing different from other digital marketing agencies is our genuine partnership with ambitious brands. From global enterprises and healthcare leaders to fast-growing startups — explore verified clients scaling with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+                            What makes King of Digital Marketing different from other digital marketing agencies is our genuine partnership with ambitious brands. From global enterprises and healthcare leaders to fast-growing startups — explore verified clients scaling with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
                         </p>
                     </div>
 

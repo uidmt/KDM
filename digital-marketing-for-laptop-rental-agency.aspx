@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale your laptop &amp; desktop rental business with high-converting Google Search PPC, local GMB Map Pack rankings, B2B corporate lead funnels, and performance marketing from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale your laptop &amp; desktop rental business with high-converting Google Search PPC, local GMB Map Pack rankings, B2B corporate lead funnels, and performance marketing from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 More than 85% of corporate IT procurement managers, HR heads, and event organizers search Google and Google Maps when seeking bulk computer rentals. If your agency does not appear on Page 1 or inside the Top 3 Google Map Pack for search terms like 'laptop rental near me' or 'MacBook on rent in [city]', lucrative corporate contracts go directly to competing providers. Targeted B2B search ads and local SEO ensure your agency captures high-intent commercial buyers at the exact moment they need hardware.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has spearheaded high-impact digital marketing campaigns for IT hardware leasing agencies and corporate equipment providers. Our dedicated team develops high-converting Google Search PPC campaigns, B2B LinkedIn outreach funnels, fast-loading digital rental catalogs, and automated WhatsApp quotation systems designed to convert clicks into confirmed multi-month rental contracts.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has spearheaded high-impact digital marketing campaigns for IT hardware leasing agencies and corporate equipment providers. Our dedicated team develops high-converting Google Search PPC campaigns, B2B LinkedIn outreach funnels, fast-loading digital rental catalogs, and automated WhatsApp quotation systems designed to convert clicks into confirmed multi-month rental contracts.
               </p>
               <p>
                 Through strategic keyword optimization, corporate credibility showcases, and 5-star Google review management, we help your laptop rental agency achieve predictable client acquisition and sustained business growth.
@@ -1801,7 +1801,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Laptop Rental Agencies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Laptop Rental Agencies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering laptop &amp; computer rental agencies, IT equipment leasing companies, and hardware vendors with data-driven B2B client acquisition strategies.
             </p>
@@ -1934,7 +1934,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Laptop Rental Agencies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From hardware inventory audit to qualified daily corporate quotes and long-term lease renewals, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your rental agency.
+              From hardware inventory audit to qualified daily corporate quotes and long-term lease renewals, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your rental agency.
             </p>
           </div>
 
@@ -2158,7 +2158,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your laptop rental agency's growth campaigns are spearheaded by 32+ certified B2B digital marketing specialists, Google Ads strategists, and SEO engineers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your laptop rental agency's growth campaigns are spearheaded by 32+ certified B2B digital marketing specialists, Google Ads strategists, and SEO engineers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2223,7 +2223,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Laptop Rental Agencies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your laptop rental business, optimizing Google PPC ads, and attracting corporate contracts with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your laptop rental business, optimizing Google PPC ads, and attracting corporate contracts with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

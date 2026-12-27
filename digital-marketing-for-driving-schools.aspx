@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Fill your driving batches, dominate Google Maps 3-pack for 'driving school near me', generate high-converting student admissions for 4-wheeler and 2-wheeler courses with <a href="Default.aspx">King of Digital Marketing</a>.
+          Fill your driving batches, dominate Google Maps 3-pack for 'driving school near me', generate high-converting student admissions for 4-wheeler and 2-wheeler courses with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, driving school owners face severe competition from unregistered roadside tutors who under-cut prices, leaving certified academies with under-utilized cars and empty mid-day batch slots. Furthermore, without an organized digital marketing system, driving schools suffer from seasonal admission dips outside summer vacation peaks and miss out on high-margin automatic car training inquiries.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered dedicated student acquisition systems for over 125+ driving schools, motor training academies, and multi-branch commercial driving institutes across India, the US, the UK, and the UAE.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered dedicated student acquisition systems for over 125+ driving schools, motor training academies, and multi-branch commercial driving institutes across India, the US, the UK, and the UAE.
             </p>
             <p>
               Our multi-channel driving school growth framework combines hyper-local Google Maps 3-pack SEO within a 5-10km radius, high-intent Google Search PPC capturing immediate learner enrollments, viral Instagram driving tips reels, and automated WhatsApp batch timetable and fee delivery funnels. We ensure your training vehicles remain on the road with fully booked student batches 365 days a year.
@@ -1733,7 +1733,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Driving Academies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Driving Academies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand learner driver psychology, seasonal vacation enrollment spikes, female instructor positioning, and local catchment radius marketing.
           </p>
@@ -2097,7 +2097,7 @@
             Frequently Asked Questions About <span>Digital Marketing for Driving Schools</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Get clear, transparent answers to common questions about filling student training batches, dominating Google Maps, and scaling your driving academy with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Get clear, transparent answers to common questions about filling student training batches, dominating Google Maps, and scaling your driving academy with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

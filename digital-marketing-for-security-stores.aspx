@@ -40,7 +40,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -196,7 +196,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -213,7 +213,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Attract high-intent clients and verified inquiries for your security stores business with precision Local SEO, Meta Ads, and Google PPC from <a href="Default.aspx">King of Digital Marketing</a>.
+          Attract high-intent clients and verified inquiries for your security stores business with precision Local SEO, Meta Ads, and Google PPC from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -1648,7 +1648,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Security Stores Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Security Stores Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             Empowering businesses with data-driven growth strategies designed specifically for security stores.
           </p>
@@ -1773,7 +1773,7 @@
           <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
           <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Security Stores</h2>
           <p class="kdm-yoga-process-subtitle">
-            From in-depth audits to predictable client acquisition, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your business.
+            From in-depth audits to predictable client acquisition, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your business.
           </p>
         </div>
 
@@ -1988,7 +1988,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your security stores client acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and growth engineers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your security stores client acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and growth engineers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2053,7 +2053,7 @@
             Frequently Asked Questions About <span>Digital Marketing for Security Stores</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Get clear, transparent answers to common questions about scaling your client pipelines, optimizing Google &amp; Meta ad budgets, and growing with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Get clear, transparent answers to common questions about scaling your client pipelines, optimizing Google &amp; Meta ad budgets, and growing with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

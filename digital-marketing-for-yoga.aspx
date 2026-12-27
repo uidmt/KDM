@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -218,7 +218,7 @@
 
           <p class="kdm-service-hero-subtitle">
             Empower your Yoga studio, teacher training school, or online wellness portal with high-converting SEO,
-            Google Ads, Meta Ads, and Student Lead Generation from <a href="Default.aspx">King of Digital Marketing</a>.
+            Google Ads, Meta Ads, and Student Lead Generation from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -259,7 +259,7 @@
               Yoga Studios & Wellness Clients <span class="kdm-blue-gradient">We Have Worked With</span>
             </h2>
             <p class="kdm-client-subtitle">
-              Explore leading yoga studios, Yoga Teacher Training (TTC) schools, holistic retreat centers, and wellness practitioners scaling class enrollments with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Explore leading yoga studios, Yoga Teacher Training (TTC) schools, holistic retreat centers, and wellness practitioners scaling class enrollments with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -647,7 +647,7 @@
                 found where your prospective students search online.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong>
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong>
                 has been the leading digital marketing agency empowering yoga studios, teacher training schools, and
                 wellness centers for all their online marketing needs. Our expert team crafts high-ROI SEO, Google Ads,
                 Meta Lead Ads, and social media campaigns designed to generate consistent, qualified student inquiries
@@ -2576,7 +2576,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Yoga Studios Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of
+            <h2 class="kdm-why-title">Why Yoga Studios Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of
                 Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering wellness brands, studio owners, and teacher training schools with data-driven growth strategies
@@ -2751,7 +2751,7 @@
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Yoga Trainers That
               Delivers Real Results</h2>
             <p class="kdm-yoga-process-subtitle">
-              From in-depth studio audits to predictable student inquiry generation, discover how <a href="Default.aspx"
+              From in-depth studio audits to predictable student inquiry generation, discover how <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link">King of Digital Marketing</a> systematically fills your classes.
             </p>
           </div>
@@ -3001,7 +3001,7 @@
             </h2>
             <p class="kdm-yoga-experts-subtitle">
               Your organic growth and lead pipelines are driven by 32+ certified digital marketing specialists, media
-              buyers, SEO strategists, and video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of
+              buyers, SEO strategists, and video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of
                 Digital Marketing</a> dedicated to scaling your studio.
             </p>
           </div>
@@ -3078,7 +3078,7 @@
             </h2>
             <p class="kdm-faq-main-subtitle">
               Get clear, transparent answers to common questions about filling your yoga classes, optimizing Google
-              &amp; Meta ad budgets, and scaling student enrollments with <a href="Default.aspx"
+              &amp; Meta ad budgets, and scaling student enrollments with <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>

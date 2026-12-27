@@ -927,7 +927,7 @@
                         <p>
                             Get a personalized growth audit and multi-channel marketing blueprint from Gaurav Dubey and the King of Digital Marketing team.
                         </p>
-                        <a href="https://www.kingofdigitalmarketing.com/contact-us.aspx" class="kdm-cta-btn">
+                        <a href="https://www.kingofdigitalmarketing.com/Contact-Us.aspx" class="kdm-cta-btn">
                             <i class="fa fa-paper-plane"></i> Get Free Growth Strategy Call
                         </a>
                     </div>

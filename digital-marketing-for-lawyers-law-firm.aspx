@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale your legal practice, advocate chambers, or corporate law firm with high-converting Google Search PPC, GMB Top 3 Map Ranks, Bar Council compliant lead funnels, and legal SEO from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale your legal practice, advocate chambers, or corporate law firm with high-converting Google Search PPC, GMB Top 3 Map Ranks, Bar Council compliant lead funnels, and legal SEO from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 More than 80% of individuals and corporate procurement executives turn to Google Search and Google Maps when seeking trusted legal counsel. If your firm does not appear on Page 1 or inside the Top 3 Google Map Pack for high-intent search queries such as 'best corporate lawyer near me' or 'criminal defense law firm in [city]', prospective clients retain competing firms. Ethical Legal SEO, targeted search ads, and thought-leadership publishing ensure your practice stands out as the foremost legal authority in your jurisdiction.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has served as the trusted digital growth ally for prominent lawyers, senior counsels, and multi-partner law firms across India and internationally. Our specialized legal media team crafts high-ROI Google Search PPC campaigns, Bar Council compliant practice area pages, encrypted case intake funnels, and automated WhatsApp appointment booking workflows designed to generate qualified, high-ticket legal retainers.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has served as the trusted digital growth ally for prominent lawyers, senior counsels, and multi-partner law firms across India and internationally. Our specialized legal media team crafts high-ROI Google Search PPC campaigns, Bar Council compliant practice area pages, encrypted case intake funnels, and automated WhatsApp appointment booking workflows designed to generate qualified, high-ticket legal retainers.
               </p>
               <p>
                 Through authoritative legal content, landmark case summaries, and 5-star Google review management, we build lasting client trust and sustainable practice expansion.
@@ -1843,7 +1843,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Law Firms Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Law Firms Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering advocates, legal chambers, and corporate law firms with ethical, data-driven client acquisition strategies designed specifically for the legal sector.
             </p>
@@ -1974,7 +1974,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Law Firms</h2>
             <p class="kdm-yoga-process-subtitle">
-              From practice area audit to qualified daily client inquiries and long-term corporate retainers, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your legal practice.
+              From practice area audit to qualified daily client inquiries and long-term corporate retainers, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your legal practice.
             </p>
           </div>
 
@@ -2198,7 +2198,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your law firm's client acquisition campaigns are driven by 32+ certified legal marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your law firm's client acquisition campaigns are driven by 32+ certified legal marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2263,7 +2263,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Lawyers &amp; Law Firms</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your client retainers, optimizing Google PPC ads, and building legal practice authority with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your client retainers, optimizing Google PPC ads, and building legal practice authority with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

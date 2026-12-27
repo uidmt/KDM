@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale Direct-to-Consumer (D2C) appliance sales, win high-volume B2B dealer &amp; distributor inquiries, dominate Google Shopping PPC, and drive multi-crore appliance revenue with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale Direct-to-Consumer (D2C) appliance sales, win high-volume B2B dealer &amp; distributor inquiries, dominate Google Shopping PPC, and drive multi-crore appliance revenue with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, electrical appliance manufacturers and distributors face an intense dual-front battle. On one side, third-party marketplaces like Amazon and Flipkart take hefty 15-25% commissions and hide vital customer data. On the other side, expanding regional dealer networks and signed distributors requires consistent B2B wholesale inquiries that traditional offline trade shows fail to generate cost-effectively.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity digital sales architectures for over 140+ electrical appliance brands, kitchen equipment manufacturers, and smart home electrical enterprises across India, the US, the UK, and the Middle East.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity digital sales architectures for over 140+ electrical appliance brands, kitchen equipment manufacturers, and smart home electrical enterprises across India, the US, the UK, and the Middle East.
             </p>
             <p>
               Our battle-tested growth framework unifies high-ROAS Google Shopping and Performance Max ads, brand-owned D2C e-commerce funnels, Amazon marketplace optimization, viral 4K video unboxings, and automated WhatsApp warranty registration and dealership onboarding CRMs. We turn your electrical brand into an undisputed market powerhouse.
@@ -1731,7 +1731,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Electrical Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Electrical Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand consumer electronics unit economics, D2C store conversion architecture, Amazon marketplace PPC, and B2B dealer network recruitment.
           </p>
@@ -2096,7 +2096,7 @@
             Frequently Asked Questions About <span>Electrical Appliances Marketing</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Get clear, transparent answers to common questions about our electrical appliances marketing strategies, D2C stores, marketplaces, B2B dealer funnels, and ROI with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Get clear, transparent answers to common questions about our electrical appliances marketing strategies, D2C stores, marketplaces, B2B dealer funnels, and ROI with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

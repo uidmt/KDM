@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale patient OPD bookings, robotic knee/hip replacement inquiries, and sports injury consultations with high-converting Google Search PPC, GMB Top 3 Map Pack rankings, and Medical SEO from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale patient OPD bookings, robotic knee/hip replacement inquiries, and sports injury consultations with high-converting Google Search PPC, GMB Top 3 Map Pack rankings, and Medical SEO from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Over 85% of orthopedic patients search Google and Google Maps when seeking bone and joint specialists. If your practice or hospital does not rank prominently in the Top 3 Google Map Pack or Page 1 search results for queries like 'best orthopedic doctor near me' or 'knee replacement specialist in [city]', patients schedule consultations with competing multi-specialty hospitals. Specialized healthcare SEO, targeted local search ads, and video education establish your authority as a trusted orthopedic specialist in your region.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered patient acquisition and medical marketing systems for leading orthopedic surgeons, joint replacement centers, and spine care hospitals across India and internationally. Our specialized healthcare marketing team builds high-converting Google Search PPC campaigns, GMB Map Pack optimization, patient recovery video Reels, and automated WhatsApp appointment workflows designed to fill your OPD clinic and surgical pipeline.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered patient acquisition and medical marketing systems for leading orthopedic surgeons, joint replacement centers, and spine care hospitals across India and internationally. Our specialized healthcare marketing team builds high-converting Google Search PPC campaigns, GMB Map Pack optimization, patient recovery video Reels, and automated WhatsApp appointment workflows designed to fill your OPD clinic and surgical pipeline.
               </p>
               <p>
                 Through ethical medical content, procedure walk-throughs, and 5-star Google review management, we help orthopedic practices achieve sustainable clinical growth and dominant local reputation.
@@ -1801,7 +1801,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> CLINICAL LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Orthopedic Surgeons Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Orthopedic Surgeons Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering orthopedic surgeons, joint replacement specialists, and bone care hospitals with compliant, data-driven patient acquisition strategies.
             </p>
@@ -1934,7 +1934,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Orthopedic Surgeons</h2>
             <p class="kdm-yoga-process-subtitle">
-              From clinic practice audit to verified daily patient consultations and robotic joint replacement bookings, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your practice.
+              From clinic practice audit to verified daily patient consultations and robotic joint replacement bookings, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically grows your practice.
             </p>
           </div>
 
@@ -2156,7 +2156,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your orthopedic clinic's patient acquisition campaigns are driven by 32+ certified healthcare marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your orthopedic clinic's patient acquisition campaigns are driven by 32+ certified healthcare marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2221,7 +2221,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Orthopedic Surgeons</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your patient OPD consultations, optimizing Google PPC ads, and building clinic authority with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your patient OPD consultations, optimizing Google PPC ads, and building clinic authority with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

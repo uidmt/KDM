@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Connect with concerned parents, scale child assessment bookings, boost student admissions, and build trusted clinical authority with <a href="Default.aspx">King of Digital Marketing</a>.
+          Connect with concerned parents, scale child assessment bookings, boost student admissions, and build trusted clinical authority with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, reaching concerned parents requires deep emotional empathy and clinical credibility. Parents experiencing developmental delays in their toddler or school struggles in their child are often anxious, overwhelmed, and hesitant. They conduct extensive online research on Google Maps, read therapist credentials, inspect facility sensory room photos, and review parent testimonials before making an assessment appointment.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has championed the growth of over 110+ special education schools, therapy clinics, and child developmental centres across India, the US, the UK, and the Middle East, generating more than 38,000 verified child assessment bookings.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has championed the growth of over 110+ special education schools, therapy clinics, and child developmental centres across India, the US, the UK, and the Middle East, generating more than 38,000 verified child assessment bookings.
             </p>
             <p>
               Our patient-centric growth system combines Google Maps 3-Pack domination, interactive developmental milestone screening quizzes, hyper-targeted local Meta ads for parents of toddlers, and automated WhatsApp booking and reminder CRMs. We help your centre fill its therapy slots with high-intent, appreciative families.
@@ -1790,7 +1790,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> CLINICAL TRUST &amp; HEALTHCARE LEADERSHIP</span>
-          <h2 class="kdm-why-title">Why Special Education Centres Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Special Education Centres Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand parent psychology, child developmental milestones, local catchment geography, and empathetic healthcare funnels.
           </p>
@@ -2150,7 +2150,7 @@
         <div class="kdm-faq-header-wrapper">
           <div class="kdm-faq-badge-pill"><i class="fa fa-question-circle"></i> FREQUENTLY ASKED QUESTIONS</div>
           <h2 class="kdm-faq-main-title">Frequently Asked Questions About <span>Digital Marketing for Special Education</span></h2>
-          <p class="kdm-faq-main-subtitle">Get clear, transparent answers to common questions about therapy centre growth, Google Maps 3-Pack, milestone screening quizzes, and ROI with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.</p>
+          <p class="kdm-faq-main-subtitle">Get clear, transparent answers to common questions about therapy centre growth, Google Maps 3-Pack, milestone screening quizzes, and ROI with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="row">

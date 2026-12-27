@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Sell high-margin domestic and international holiday tour packages, capture high-intent travelers on Google Search, and scale customized vacation bookings with high-converting Meta reels, local SEO, and automated WhatsApp quotation pipelines from <a href="Default.aspx">King of Digital Marketing</a>.
+            Sell high-margin domestic and international holiday tour packages, capture high-intent travelers on Google Search, and scale customized vacation bookings with high-converting Meta reels, local SEO, and automated WhatsApp quotation pipelines from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, most travel agencies struggle with endless 'quote shoppers' who demand detailed customized day-wise itineraries, only to ghost counselors or purchase from cut-rate unlicensed operators. In addition, rising cost-per-click (CPC) on generic travel search terms, extreme post-holiday seasonal droughts, and sluggish manual follow-up workflows erode agency profit margins and counselor productivity.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered high-ROAS lead generation, search domination, and direct booking systems for premier travel agencies, inbound tour operators, and outbound holiday planners across India and international markets. Our specialized travel marketing framework combines multi-step traveler qualification quizzes, high-intent destination Google PPC, local Google Map pack dominance, and automated WhatsApp quotation follow-ups that turn casual travel inquiries into paid booking deposits.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has pioneered high-ROAS lead generation, search domination, and direct booking systems for premier travel agencies, inbound tour operators, and outbound holiday planners across India and international markets. Our specialized travel marketing framework combines multi-step traveler qualification quizzes, high-intent destination Google PPC, local Google Map pack dominance, and automated WhatsApp quotation follow-ups that turn casual travel inquiries into paid booking deposits.
               </p>
               <p>
                 Through authentic traveler video testimonials, clear pricing transparency, and targeted MICE/corporate travel funnels, we empower travel agencies to scale package sales and maintain steady bookings throughout the entire year.
@@ -1802,7 +1802,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> HOLIDAY BOOKING ACCELERATION MASTERY</span>
-            <h2 class="kdm-why-title">Why Travel Agencies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Travel Agencies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering tour operators, destination planners, and travel agencies with pre-qualified holiday inquiries, dominant local presence, and record advance booking deposits.
             </p>
@@ -1933,7 +1933,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Travel Agencies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From destination sector audit to multi-step qualification quizzes and paid booking advance deposits, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your holiday bookings.
+              From destination sector audit to multi-step qualification quizzes and paid booking advance deposits, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your holiday bookings.
             </p>
           </div>
 
@@ -2157,7 +2157,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your holiday tour package lead generation and search marketing campaigns are driven by 32+ certified travel digital marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your holiday tour package lead generation and search marketing campaigns are driven by 32+ certified travel digital marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2222,7 +2222,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Travel Agencies</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating tour package leads, dominating local search, and scaling your travel business with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating tour package leads, dominating local search, and scaling your travel business with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

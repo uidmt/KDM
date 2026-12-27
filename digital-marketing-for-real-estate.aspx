@@ -192,7 +192,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -209,7 +209,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Drive high-quality homebuyer leads, pre-booked site visits, and NRI property investments for your housing projects with high-ROAS Meta Ads, Google PPC, and Real Estate SEO from <a href="Default.aspx">King of Digital Marketing</a>.
+            Drive high-quality homebuyer leads, pre-booked site visits, and NRI property investments for your housing projects with high-ROAS Meta Ads, Google PPC, and Real Estate SEO from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -250,7 +250,7 @@
                 If your real estate project does not maintain a commanding online presence, high-value apartment buyers and commercial investors go directly to competing housing developments. Strategic Real Estate SEO, Meta Lead Ads, Google Search PPC, and 3D Virtual Tour Micro-Sites ensure your project dominates high-intent property searches.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering property builders, housing developers, plotted development firms, and commercial brokers worldwide. Our expert team crafts high-ROI Meta Lead Ads, Google PPC, and automated WhatsApp nurturing funnels designed to deliver pre-screened, verified homebuyer leads.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering property builders, housing developers, plotted development firms, and commercial brokers worldwide. Our expert team crafts high-ROI Meta Lead Ads, Google PPC, and automated WhatsApp nurturing funnels designed to deliver pre-screened, verified homebuyer leads.
               </p>
               <p>
                 Through budget selection filters, high-definition drone walkthrough Reels, and automated site-visit cab coordination, we turn online inquiries into actual on-site visits and closed booking agreements.
@@ -1997,7 +1997,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Real Estate Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Real Estate Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering property developers, builders, housing project leads, and channel partners with data-driven sales strategies designed specifically for the real estate industry.
             </p>
@@ -2129,7 +2129,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Real Estate Companies</h2>
             <p class="kdm-yoga-process-subtitle">
-              From project landing page creation to predictable site visit footfalls and sales closures, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your real estate business.
+              From project landing page creation to predictable site visit footfalls and sales closures, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically expands your real estate business.
             </p>
           </div>
 
@@ -2355,7 +2355,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your property site visit pipelines are driven by 32+ certified digital marketing specialists, real estate media buyers, SEO strategists, and video walkthrough creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your property site visit pipelines are driven by 32+ certified digital marketing specialists, real estate media buyers, SEO strategists, and video walkthrough creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2420,7 +2420,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Real Estate</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your real estate site visits, optimizing ad spend, and building buyer trust with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your real estate site visits, optimizing ad spend, and building buyer trust with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

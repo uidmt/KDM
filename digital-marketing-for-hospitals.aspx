@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Attract high-intent OPD consultations, drive 24/7 emergency &amp; ICU admissions, dominate Google Maps Local 3-Pack, capture international medical tourism leads, and build 5-star medical trust with <a href="Default.aspx">King of Digital Marketing</a>.
+          Attract high-intent OPD consultations, drive 24/7 emergency &amp; ICU admissions, dominate Google Maps Local 3-Pack, capture international medical tourism leads, and build 5-star medical trust with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, healthcare institutions operate under stringent advertising regulations (NABH, MCI/NMC, HIPAA) and face intense skepticism from anxious patients. Winning in hospital marketing requires establishing deep clinical authority, showcasing senior doctor qualifications, presenting transparent insurance TPA cashless facilities, and providing sub-second mobile booking portals with instant 24/7 emergency dispatch lines.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been India's premier digital growth partner for over 180+ multispecialty hospitals, super-specialty healthcare networks, and medical tourism facilitators across India, the UAE, the UK, and international patient markets, generating over 1.2 Million verified patient inquiries and admissions.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been India's premier digital growth partner for over 180+ multispecialty hospitals, super-specialty healthcare networks, and medical tourism facilitators across India, the UAE, the UK, and international patient markets, generating over 1.2 Million verified patient inquiries and admissions.
             </p>
             <p>
               Our omnichannel healthcare growth framework combines department-specific clinical SEO, high-intent 24/7 Emergency Call-Only PPC ads, doctor thought-leadership video reels on YouTube &amp; Meta, automated WhatsApp OPD booking desks, and global medical tourism lead funnels. We help you build an internationally acclaimed healthcare institution.
@@ -1804,7 +1804,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> HEALTHCARE MARKETING LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Hospitals Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Hospitals Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand clinical decision psychology, healthcare ad policies, doctor branding, and medical tourism.
           </p>

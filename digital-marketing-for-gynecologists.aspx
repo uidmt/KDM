@@ -205,7 +205,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -224,7 +224,7 @@
           <p class="kdm-service-hero-subtitle">
             Scale your gynecology practice, IVF center, maternity clinic, or women's healthcare facility with
             high-converting Google Local PPC, GMB Top 3 Map Ranks, Meta Patient Acquisition Ads, and Healthcare SEO from
-            <a href="Default.aspx">King of Digital Marketing</a>.
+            <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -281,7 +281,7 @@
                 stands out as the most trusted healthcare choice in your region.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong>
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong>
                 has been the preferred digital growth partner empowering doctors, gynecologists, and healthcare
                 institutions nationwide. Our expert media team crafts high-ROI Google PPC Search campaigns, compliant
                 Meta patient awareness ads, and automated WhatsApp appointment booking workflows designed to deliver
@@ -2049,7 +2049,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Gynecologists Choose <a href="Default.aspx" class="kdm-brand-link-dark">King
+            <h2 class="kdm-why-title">Why Gynecologists Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King
                 of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering gynecologists, maternity hospitals, IVF specialists, and women's health clinics with
@@ -2205,7 +2205,7 @@
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Gynecologists</h2>
             <p class="kdm-yoga-process-subtitle">
               From clinic search audit to predictable daily patient consultations and long-term practice growth,
-              discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically
+              discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically
               expands your medical practice.
             </p>
           </div>
@@ -2455,7 +2455,7 @@
             </h2>
             <p class="kdm-yoga-experts-subtitle">
               Your clinic's patient acquisition campaigns are driven by 32+ certified healthcare marketing specialists,
-              SEO strategists, Google PPC managers, and video creators at <a href="Default.aspx"
+              SEO strategists, Google PPC managers, and video creators at <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
@@ -2530,7 +2530,7 @@
             </h2>
             <p class="kdm-faq-main-subtitle">
               Get clear, transparent answers to common questions about scaling your patient consultations, optimizing
-              Google PPC ads, and building local practice reputation with <a href="Default.aspx"
+              Google PPC ads, and building local practice reputation with <a href="https://www.kingofdigitalmarketing.com/"
                 class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>

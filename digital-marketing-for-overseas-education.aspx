@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Fill university intake batches, acquire high-intent student leads, and scale study abroad admissions for USA, UK, Canada, Australia &amp; Europe with high-ROAS Google Ads, Meta Reels, university fair promotions, and CRM nurturing from <a href="Default.aspx">King of Digital Marketing</a>.
+            Fill university intake batches, acquire high-intent student leads, and scale study abroad admissions for USA, UK, Canada, Australia &amp; Europe with high-ROAS Google Ads, Meta Reels, university fair promotions, and CRM nurturing from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -254,7 +254,7 @@
               Study Abroad & Overseas Education Clients <span class="kdm-blue-gradient">We Have Worked With</span>
             </h2>
             <p class="kdm-client-subtitle">
-              From leading study abroad consultants, overseas education agencies, and test prep academies to top global immigration firms — explore verified clients filling university intakes and scaling student enrollments with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              From leading study abroad consultants, overseas education agencies, and test prep academies to top global immigration firms — explore verified clients filling university intakes and scaling student enrollments with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -1012,7 +1012,7 @@
                 However, study abroad agencies face immense marketing challenges: rising cost-per-click (CPC) on top keywords, fluctuating visa policies, seasonal enrollment lulls between major intakes, and generic social media campaigns that produce non-serious leads with inadequate academic scores or insufficient financial backing. Running standard ads without strict profile filtering results in wasted counselor hours and disappointing conversion rates.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has spearheaded student acquisition and branding campaigns for leading overseas education consultancies, university recruitment representatives, and IELTS/PTE training academies across India and global markets. Our full-funnel digital framework integrates multi-step scholarship quizzes, targeted Google Search PPC, local Google Map pack dominance, and automated CRM WhatsApp workflows that deliver pre-qualified, serious student applicants directly to your counseling team.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has spearheaded student acquisition and branding campaigns for leading overseas education consultancies, university recruitment representatives, and IELTS/PTE training academies across India and global markets. Our full-funnel digital framework integrates multi-step scholarship quizzes, targeted Google Search PPC, local Google Map pack dominance, and automated CRM WhatsApp workflows that deliver pre-qualified, serious student applicants directly to your counseling team.
               </p>
               <p>
                 Through authentic alumni success stories, global education fair promotions, and high-conversion intake funnels, we help overseas education consultancies scale their enrollment volumes and maximize institutional commissions.
@@ -3016,7 +3016,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> STUDY ABROAD MARKETING MASTERY</span>
-            <h2 class="kdm-why-title">Why Overseas Education Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Overseas Education Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering study abroad consultancies, foreign university representatives, and test prep academies with pre-qualified student applicants, record intake enrollments, and dominant local presence.
             </p>
@@ -3147,7 +3147,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Overseas Education</h2>
             <p class="kdm-yoga-process-subtitle">
-              From country course audit to scholarship assessment quizzes and confirmed university enrollments, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your university intakes.
+              From country course audit to scholarship assessment quizzes and confirmed university enrollments, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your university intakes.
             </p>
           </div>
 
@@ -3371,7 +3371,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your overseas education student lead generation and admission campaigns are driven by 32+ certified education marketers, Google Ads media buyers, and SEO strategists at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your overseas education student lead generation and admission campaigns are driven by 32+ certified education marketers, Google Ads media buyers, and SEO strategists at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -3436,7 +3436,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Overseas Education</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about filling university intakes, acquiring qualified student leads, and scaling your study abroad agency with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about filling university intakes, acquiring qualified student leads, and scaling your study abroad agency with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

@@ -83,7 +83,7 @@
 
                                 <h4 class="text-tranf" id="2">A Look Ahead: The Evolving Landscape of Video Content</h4>
 
-                                <p class="span">Now that we've established video's dominance, let's peer into the future. Here are some key trends that are shaping the exciting world of <a href="https://www.kingofdigitalmarketing.com/youtube-marketing-services.aspx">video content marketing</a>:
+                                <p class="span">Now that we've established video's dominance, let's peer into the future. Here are some key trends that are shaping the exciting world of <a href="https://www.kingofdigitalmarketing.com/YouTube-Marketing-Services.aspx">video content marketing</a>:
                                     </p>
 
                                     <li class="span" style="line-height: 2em;">The Reign of Short-Form Videos: Our attention spans are shrinking, and video is adapting accordingly. Short-form video formats, popularized by platforms like TikTok and Instagram Reels, are here to stay. These bite-sized bursts of information or entertainment are perfect for grabbing attention on-the-go and delivering messages in a quick and impactful way.</li><br>

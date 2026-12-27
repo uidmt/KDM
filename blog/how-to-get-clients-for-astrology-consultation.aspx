@@ -879,7 +879,7 @@
                         <p>
                             Get a personalized astrology lead generation blueprint and compliant advertising audit from Gaurav Dubey and the King of Digital Marketing team.
                         </p>
-                        <a href="https://www.kingofdigitalmarketing.com/contact-us.aspx" class="kdm-cta-btn">
+                        <a href="https://www.kingofdigitalmarketing.com/Contact-Us.aspx" class="kdm-cta-btn">
                             <i class="fa fa-paper-plane"></i> Book Free Astrology Marketing Consultation
                         </a>
                     </div>

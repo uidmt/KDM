@@ -956,7 +956,7 @@
                             Early adopters who master live selling workflows now will build commanding audience loyalty and creative playbooks that competitors will struggle to match. If you have been waiting for the right moment to scale your paid social campaigns, the time is now.
                         </p>
                         <p>
-                            Ready to engineer high-converting paid social campaigns? <a href="https://www.kingofdigitalmarketing.com/contact-us.aspx">Contact King of Digital Marketing today</a> for a customized ad strategy audit.
+                            Ready to engineer high-converting paid social campaigns? <a href="https://www.kingofdigitalmarketing.com/Contact-Us.aspx">Contact King of Digital Marketing today</a> for a customized ad strategy audit.
                         </p>
                     </div>
 
@@ -1000,7 +1000,7 @@
                         <p>
                             Get a personalized paid social audit, live shopping funnel blueprint, and campaign setup from Gaurav Dubey and the King of Digital Marketing team.
                         </p>
-                        <a href="https://www.kingofdigitalmarketing.com/contact-us.aspx" class="kdm-cta-btn">
+                        <a href="https://www.kingofdigitalmarketing.com/Contact-Us.aspx" class="kdm-cta-btn">
                             <i class="fa fa-paper-plane"></i> Book Free Meta Ads Strategy Call
                         </a>
                     </div>

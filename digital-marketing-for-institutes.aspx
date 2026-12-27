@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Fill batch enrollments fast, dominate Google Maps Local 3-Pack, capture high-intent student admission leads via Google &amp; Meta Ads, and scale career counseling webinars with <a href="Default.aspx">King of Digital Marketing</a>.
+          Fill batch enrollments fast, dominate Google Maps Local 3-Pack, capture high-intent student admission leads via Google &amp; Meta Ads, and scale career counseling webinars with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, many educational institutes struggle with expensive, low-intent leads from third-party aggregators, low demo class attendance rates (under 25%), and aggressive competition from venture-funded EdTech giants. Achieving sustainable batch fill rates requires owning your direct local and digital admission funnels—ranking #1 on Google Maps Local 3-Pack, running high-intent Google Search PPC ads, deploying engaging faculty video reels, and automating student counseling follow-ups on WhatsApp.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted digital growth engine for over 420+ coaching institutes, competitive exam academies, and professional skill development colleges across India, Dubai, the UK, and international education hubs, generating over 1.4 Million verified student inquiries and enrollments.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the trusted digital growth engine for over 420+ coaching institutes, competitive exam academies, and professional skill development colleges across India, Dubai, the UK, and international education hubs, generating over 1.4 Million verified student inquiries and enrollments.
             </p>
             <p>
               Our end-to-end education marketing system pairs sub-second demo booking landing pages with Scholarship Admission Test (SAT) funnels, automated WhatsApp reminder sequences, faculty video branding, and closed-loop counselor CRM tracking. We ensure your classroom and online batches are 100% full every academic session.
@@ -1804,7 +1804,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> EDUCATION MARKETING LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Coaching Institutes Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Coaching Institutes Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand student decision psychology, admission seasonality, counselor workflows, and academic SEO.
           </p>

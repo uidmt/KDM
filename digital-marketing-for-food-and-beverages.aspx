@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale D2C food store orders, dominate Quick Commerce &amp; marketplace sales (Blinkit, Zepto, Amazon), capture B2B distributor leads, and drive viral culinary branding with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale D2C food store orders, dominate Quick Commerce &amp; marketplace sales (Blinkit, Zepto, Amazon), capture B2B distributor leads, and drive viral culinary branding with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, modern food brands face intense shelf-space competition from deeply entrenched FMCG giants, escalating digital customer acquisition costs (CAC), and low repeat purchase rates on single-item orders. Winning in F&amp;B requires high-sensory video appetite appeal, multi-pack starter bundles that increase Average Order Value (AOV), automated WhatsApp 21-day replenishment loops, and structured B2B distributor pipelines for offline retail expansion.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 210+ food and beverage enterprises, D2C snack startups, gourmet cloud kitchens, and FMCG distributors across India, the UAE, the UK, and international markets, driving more than ₹140 Crores in cumulative gross merchandise value (GMV).
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has scaled over 210+ food and beverage enterprises, D2C snack startups, gourmet cloud kitchens, and FMCG distributors across India, the UAE, the UK, and international markets, driving more than ₹140 Crores in cumulative gross merchandise value (GMV).
             </p>
             <p>
               Our comprehensive F&amp;B digital growth framework unites high-converting Shopify eCommerce store architecture, viral foodie video reels on Meta and YouTube, geo-fenced Quick Commerce performance campaigns, Amazon PPC, and automated WhatsApp re-order bots. We help you build a beloved household food brand and accelerate omnichannel sales.
@@ -1804,7 +1804,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> CULINARY ECOMMERCE LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Food &amp; Beverage Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Food &amp; Beverage Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand food consumer craving psychology, Quick Commerce logistics, bundle merchandising, and WhatsApp re-order mechanics.
           </p>

@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Drive showroom walk-ins, high-value bridal jewellery consultations, and D2C online orders with Google Performance Max ads, GMB Map Pack local retail SEO, and viral Instagram Reels from <a href="Default.aspx">King of Digital Marketing</a>.
+            Drive showroom walk-ins, high-value bridal jewellery consultations, and D2C online orders with Google Performance Max ads, GMB Map Pack local retail SEO, and viral Instagram Reels from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 Over 85% of fine jewellery purchases are influenced by digital touchpoints. If your showroom or D2C jewellery brand does not rank prominently on Google for search terms like 'best jewellery showroom near me' or 'designer bridal diamond necklace', affluent shoppers buy from national retail giants. Hyper-local search marketing, captivating video Reels, and targeted Google Shopping ads bridge the gap between digital discovery and high-value in-store purchases.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has powered high-revenue digital customer acquisition for independent jewellery showrooms, heritage gold houses, and fast-growing D2C diamond brands across India and global luxury markets. Our specialized luxury retail marketing team executes high-performing Google Ads campaigns, local showroom SEO, high-aesthetic Instagram video shoots, and automated WhatsApp catalog systems engineered to keep your sales counters buzzing.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has powered high-revenue digital customer acquisition for independent jewellery showrooms, heritage gold houses, and fast-growing D2C diamond brands across India and global luxury markets. Our specialized luxury retail marketing team executes high-performing Google Ads campaigns, local showroom SEO, high-aesthetic Instagram video shoots, and automated WhatsApp catalog systems engineered to keep your sales counters buzzing.
               </p>
               <p>
                 Through certified product transparency, festive campaigns, and 5-star Google review management, we help jewellery brands establish lasting prestige and exceptional customer lifetime value.
@@ -1801,7 +1801,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> LUXURY RETAIL &amp; JEWELLERY TRUST</span>
-            <h2 class="kdm-why-title">Why Jewellery Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Jewellery Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering jewellery showrooms, gold houses, and diamond retailers with high-AOV customer acquisition, local showroom footfall, and prestige brand positioning.
             </p>
@@ -1934,7 +1934,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Jewellery Products</h2>
             <p class="kdm-yoga-process-subtitle">
-              From brand positioning audit to verified daily showroom walk-ins and high-value bridal sales, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your jewellery business.
+              From brand positioning audit to verified daily showroom walk-ins and high-value bridal sales, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your jewellery business.
             </p>
           </div>
 
@@ -2157,7 +2157,7 @@
               About the Experts <span>Behind Your Campaigns</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your jewellery showroom's customer acquisition campaigns are driven by 32+ certified luxury retail marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your jewellery showroom's customer acquisition campaigns are driven by 32+ certified luxury retail marketing specialists, SEO strategists, Google PPC managers, and content writers at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2222,7 +2222,7 @@
               Frequently Asked Questions About <span>Digital Marketing for Jewellery Products</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling your showroom footfall, optimizing Google Shopping ads, and building jewellery brand prestige with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling your showroom footfall, optimizing Google Shopping ads, and building jewellery brand prestige with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

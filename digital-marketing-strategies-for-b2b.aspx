@@ -200,7 +200,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -217,7 +217,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Generate high-value corporate inquiries, accelerate enterprise sales pipelines, and win high-ticket contracts with Account-Based Marketing (ABM), precision LinkedIn Ads, high-intent Google B2B Search PPC, and thought-leadership SEO from <a href="Default.aspx">King of Digital Marketing</a>.
+            Generate high-value corporate inquiries, accelerate enterprise sales pipelines, and win high-ticket contracts with Account-Based Marketing (ABM), precision LinkedIn Ads, high-intent Google B2B Search PPC, and thought-leadership SEO from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -258,7 +258,7 @@
                 However, many B2B companies and industrial manufacturers struggle with digital lead generation. Generic marketing tactics designed for B2C consumer products fail miserably in B2B environments characterized by multi-stakeholder buying committees, 6-to-12-month sales cycles, and high six-figure deal values. Wasting ad budgets on broad search keywords brings unqualified consumer inquiries, while static websites fail to provide the technical documentation, compliance proof, and ROI justification required by corporate decision-makers.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity digital client acquisition systems for over 160+ B2B enterprises, industrial equipment manufacturers, SaaS platforms, corporate logistics providers, and professional service firms across India, the USA, the UK, the UAE, and global markets.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity digital client acquisition systems for over 160+ B2B enterprises, industrial equipment manufacturers, SaaS platforms, corporate logistics providers, and professional service firms across India, the USA, the UK, the UAE, and global markets.
               </p>
               <p>
                 Our specialized B2B framework integrates Account-Based Marketing (ABM) across LinkedIn, high-intent Google Search PPC for commercial procurement terms, technical specification SEO, executive thought leadership, and automated CRM pipeline nurturing. We help you connect directly with decision-makers, shorten sales cycles, and secure lucrative long-term enterprise contracts predictably.
@@ -1800,7 +1800,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> ENTERPRISE B2B GROWTH MASTERY</span>
-            <h2 class="kdm-why-title">Why B2B Companies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why B2B Companies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering B2B enterprises, industrial manufacturers, SaaS providers, and corporate service firms with high-velocity lead pipelines, decision-maker reach, and closed-loop revenue attribution.
             </p>
@@ -1935,7 +1935,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For B2B Businesses</h2>
             <p class="kdm-yoga-process-subtitle">
-              From market positioning and ICP definition to LinkedIn ABM campaigns, high-intent procurement search ads, and closed-won enterprise contracts, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> drives predictable B2B revenue.
+              From market positioning and ICP definition to LinkedIn ABM campaigns, high-intent procurement search ads, and closed-won enterprise contracts, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> drives predictable B2B revenue.
             </p>
           </div>
 
@@ -2162,7 +2162,7 @@
               About the Experts <span>Behind Your B2B Growth</span>
             </h2>
             <p class="kdm-yoga-experts-subtitle">
-              Your B2B client acquisition, LinkedIn ABM campaigns, and technical SEO architecture are directed by 32+ certified enterprise marketers, Google Ads media buyers, and B2B growth architects at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+              Your B2B client acquisition, LinkedIn ABM campaigns, and technical SEO architecture are directed by 32+ certified enterprise marketers, Google Ads media buyers, and B2B growth architects at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
             </p>
           </div>
 
@@ -2227,7 +2227,7 @@
               Frequently Asked Questions About <span>B2B Digital Marketing</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about generating enterprise leads, running LinkedIn ABM campaigns, and scaling corporate sales with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about generating enterprise leads, running LinkedIn ABM campaigns, and scaling corporate sales with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

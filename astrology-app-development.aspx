@@ -45,7 +45,7 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+            "item": "https://www.kingofdigitalmarketing.com/"
           },
           {
             "@type": "ListItem",
@@ -242,7 +242,7 @@
 				<!-- Breadcrumbs Navigation -->
 				<div class="kdm-service-hero-breadcrumbs">
 					<ul>
-						<li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+						<li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
 						<li class="breadcrumb-sep">/</li>
 						<li class="breadcrumb-sep">/</li>
 						<li class="breadcrumb-current">Astrology App Development</li>
@@ -315,7 +315,7 @@
 					<p class="kdm-client-subtitle">
 						We have worked for promotion of multiple astrology apps From live video/audio consultation apps
 						and automated Kundli platforms to AI-driven horoscope solutions — explore the astrology mobile
-						apps built, scaled, and promoted by <a href="Default.aspx" class="kdm-brand-link">King of
+						apps built, scaled, and promoted by <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of
 							Digital Marketing</a>.
 					</p>
 				</div>

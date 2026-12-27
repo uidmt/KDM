@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Fill your dance batches, boost trial class bookings, dominate Google Maps 3-pack, and scale wedding choreography leads with <a href="Default.aspx">King of Digital Marketing</a>.
+          Fill your dance batches, boost trial class bookings, dominate Google Maps 3-pack, and scale wedding choreography leads with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, many talented choreographers and studio owners struggle with high student drop-off rates, empty weekday batches, and poor show-up rates for trial classes. Winning in the dance industry requires a predictable student acquisition machine—ranking in the top 3 on Google Maps for local neighborhood searches, deploying viral choreography video reels that captivate audiences, and automating trial class confirmations on WhatsApp.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has empowered over 240+ dance academies, performing arts institutes, and celebrity choreography teams across India, the UAE, the UK, and the USA, generating hundreds of thousands of student admissions and high-ticket event choreography bookings.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has empowered over 240+ dance academies, performing arts institutes, and celebrity choreography teams across India, the UAE, the UK, and the USA, generating hundreds of thousands of student admissions and high-ticket event choreography bookings.
             </p>
             <p>
               Our end-to-end dance marketing system combines fast mobile trial booking portals with localized Google Maps SEO, hyper-targeted Meta video lead ads, automated WhatsApp reminder sequences, and corporate workshop outreach. We ensure your studio floors stay packed with passionate dancers all year round.
@@ -1832,7 +1832,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> DANCE STUDIO MARKETING LEADERSHIP &amp; TRUST</span>
-          <h2 class="kdm-why-title">Why Dance Academies Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Dance Academies Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand studio trial conversion economics, viral choreography video trends, and performing arts marketing.
           </p>
@@ -1965,7 +1965,7 @@
           <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
           <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For Dance Studios</h2>
           <p class="kdm-yoga-process-subtitle">
-            From in-depth studio audits to predictable student enrollment generation, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your dance batches.
+            From in-depth studio audits to predictable student enrollment generation, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically fills your dance batches.
           </p>
         </div>
 
@@ -2188,7 +2188,7 @@
         <div class="kdm-yoga-experts-header">
           <span class="kdm-yoga-experts-badge"><i class="fa fa-users"></i> LEADERSHIP &amp; EXPERT TEAM</span>
           <h2 class="kdm-yoga-experts-title">About the Experts <span>Behind Your Campaigns</span></h2>
-          <p class="kdm-yoga-experts-subtitle">Your student acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and performing arts video creators at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
+          <p class="kdm-yoga-experts-subtitle">Your student acquisition pipelines are driven by 32+ certified digital marketing specialists, media buyers, SEO strategists, and performing arts video creators at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="kdm-yoga-experts-grid">
@@ -2251,7 +2251,7 @@
             Frequently Asked Questions About <span>Digital Marketing for Dance Classes</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Get clear, transparent answers to common questions about filling your dance studio batches, optimizing Google &amp; Meta ad budgets, and scaling student enrollments with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Get clear, transparent answers to common questions about filling your dance studio batches, optimizing Google &amp; Meta ad budgets, and scaling student enrollments with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

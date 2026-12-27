@@ -74,7 +74,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+          "item": "https://www.kingofdigitalmarketing.com/"
         },
         {
           "@type": "ListItem",
@@ -230,7 +230,7 @@
         <div class="kdm-service-hero-container">
           <div class="kdm-service-hero-breadcrumbs">
             <ul>
-              <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+              <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
               <li class="breadcrumb-sep">/</li>
               <li><a href="industries-we-serve.aspx">Industries</a></li>
               <li class="breadcrumb-sep">/</li>
@@ -247,7 +247,7 @@
           </h1>
 
           <p class="kdm-service-hero-subtitle">
-            Scale donor contributions, secure $10,000/mo Google Ad Grants, recruit dedicated volunteers, and amplify your humanitarian mission with high-impact digital strategies from <a href="Default.aspx">King of Digital Marketing</a>.
+            Scale donor contributions, secure $10,000/mo Google Ad Grants, recruit dedicated volunteers, and amplify your humanitarian mission with high-impact digital strategies from <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
           </p>
 
           <div class="kdm-service-hero-stats-bar">
@@ -288,7 +288,7 @@
                 The primary superpower of digital marketing for non-profits is scalable, transparent impact storytelling. When potential benefactors search for "donate to child education", "animal rescue NGO near me", "cancer patient support trust", or "80G tax deduction donations", your non-profit must appear prominently at the top. Strategic SEO, Google Ad Grants management, and Meta crowdfunding video funnels ensure your foundation captures global donor intent with total transparency.
               </p>
               <p>
-                Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering NGOs, non-profits, religious trusts, and social welfare foundations worldwide. Our specialized team crafts high-conversion donation landing pages, manages Google $10,000/month Ad Grants, executes viral social media campaigns, and builds automated donor retention workflows.
+                Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has been the premier digital marketing agency empowering NGOs, non-profits, religious trusts, and social welfare foundations worldwide. Our specialized team crafts high-conversion donation landing pages, manages Google $10,000/month Ad Grants, executes viral social media campaigns, and builds automated donor retention workflows.
               </p>
               <p>
                 Donation decisions are rooted in trust, emotional resonance, and accountability. Through verified beneficiary stories, audited financial impact dashboards, 80G tax exemption highlights, and educational NGO digital marketing blog insights, we position your organization as a credible, world-changing charitable leader.
@@ -1985,7 +1985,7 @@
         <div class="container">
           <div class="kdm-why-header">
             <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-            <h2 class="kdm-why-title">Why Non-Profits &amp; NGOs Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+            <h2 class="kdm-why-title">Why Non-Profits &amp; NGOs Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
             <p class="kdm-why-subtitle">
               Empowering charitable trusts, humanitarian foundations, and social enterprises with data-driven fundraising frameworks engineered for maximum transparency.
             </p>
@@ -2119,7 +2119,7 @@
             <span class="kdm-yoga-process-badge"><i class="fa fa-cogs"></i> PROVEN ROADMAP TO GROWTH</span>
             <h2 class="kdm-yoga-process-title">9 Steps <span>Digital Marketing Process</span> For NGOs &amp; Non-Profits</h2>
             <p class="kdm-yoga-process-subtitle">
-              From initial charity audits to predictable recurring donor acquisition, discover how <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your non-profit organization.
+              From initial charity audits to predictable recurring donor acquisition, discover how <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a> systematically scales your non-profit organization.
             </p>
           </div>
 
@@ -2407,7 +2407,7 @@
               Frequently Asked Questions About <span>Digital Marketing for NGOs</span>
             </h2>
             <p class="kdm-faq-main-subtitle">
-              Get clear, transparent answers to common questions about scaling donor contributions, managing $10K/mo Google Ad Grants, and expanding your non-profit with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+              Get clear, transparent answers to common questions about scaling donor contributions, managing $10K/mo Google Ad Grants, and expanding your non-profit with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
             </p>
           </div>
 

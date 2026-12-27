@@ -110,7 +110,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -267,7 +267,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -284,7 +284,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Fill your banquet calendar, book high-budget wedding dates, dominate Google Maps 3-pack for 'banquet halls near me', and generate high-converting event inquiries with <a href="Default.aspx">King of Digital Marketing</a>.
+          Fill your banquet calendar, book high-budget wedding dates, dominate Google Maps 3-pack for 'banquet halls near me', and generate high-converting event inquiries with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -325,7 +325,7 @@
               However, banquet hall owners face intense competition and operational bottlenecks. Auspicious wedding dates (Saya dates) are fiercely contested, while mid-week and off-season calendar slots often sit vacant. Furthermore, relying heavily on third-party wedding aggregator portals bleeds profits through exorbitant commission fees and shared leads where ten competitor venues pitch the same customer simultaneously.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-occupancy digital growth architectures for over 160+ banquet halls, luxury wedding lawns, convention centers, and resort event spaces across India, the US, the UK, and the UAE.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-occupancy digital growth architectures for over 160+ banquet halls, luxury wedding lawns, convention centers, and resort event spaces across India, the US, the UK, and the UAE.
             </p>
             <p>
               Our multi-channel venue acquisition system combines hyper-local Google Maps 3-pack SEO capturing families searching in your catchment radius, high-intent Google Search PPC capturing wedding date inquiries, aesthetic drone video reels on Instagram, and automated WhatsApp lookbook funnels. We ensure your banquet calendar remains consistently booked with high-ticket clients all year round.
@@ -1829,7 +1829,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Banquet Owners Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Banquet Owners Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand wedding seasonality, guest count economics, lookbook conversion psychology, and direct venue booking independence.
           </p>
@@ -2169,7 +2169,7 @@
             About the Experts <span>Behind Your Campaigns</span>
           </h2>
           <p class="kdm-yoga-experts-subtitle">
-            Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.
+            Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.
           </p>
         </div>
 
@@ -2238,7 +2238,7 @@
             Frequently Asked Questions About <span>Banquet Digital Marketing</span>
           </h2>
           <p class="kdm-faq-main-subtitle">
-            Clear answers to common questions about our banquet marketing strategies, site-visit funnels, costs, off-season filling, and timeline with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.
+            Clear answers to common questions about our banquet marketing strategies, site-visit funnels, costs, off-season filling, and timeline with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.
           </p>
         </div>
 

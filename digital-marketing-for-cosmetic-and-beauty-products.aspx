@@ -111,7 +111,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kingofdigitalmarketing.com/Default.aspx"
+        "item": "https://www.kingofdigitalmarketing.com/"
       },
       {
         "@type": "ListItem",
@@ -268,7 +268,7 @@
       <div class="kdm-service-hero-container">
         <div class="kdm-service-hero-breadcrumbs">
           <ul>
-            <li><a href="Default.aspx"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="https://www.kingofdigitalmarketing.com/"><i class="fa fa-home"></i> Home</a></li>
             <li class="breadcrumb-sep">/</li>
             <li><a href="industries-we-serve.aspx">Industries</a></li>
             <li class="breadcrumb-sep">/</li>
@@ -285,7 +285,7 @@
         </h1>
 
         <p class="kdm-service-hero-subtitle">
-          Scale your D2C beauty brand, skyrocket ROAS on Meta &amp; Google Shopping, dominate eCommerce SEO rankings, and drive recurring cosmetic orders with <a href="Default.aspx">King of Digital Marketing</a>.
+          Scale your D2C beauty brand, skyrocket ROAS on Meta &amp; Google Shopping, dominate eCommerce SEO rankings, and drive recurring cosmetic orders with <a href="https://www.kingofdigitalmarketing.com/">King of Digital Marketing</a>.
         </p>
 
         <div class="kdm-service-hero-stats-bar">
@@ -326,7 +326,7 @@
               However, building a profitable Direct-to-Consumer (D2C) beauty brand is fraught with fierce challenges. Rising Customer Acquisition Costs (CAC) on Meta Ads, shopping cart abandonment rates exceeding 70%, high Cash on Delivery (COD) Return to Origin (RTO) losses, and relentless competition from funded multinational conglomerates can quickly erode profit margins if your marketing lacks technical precision and creative differentiation.
             </p>
             <p>
-              Since 2013, <strong><a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity digital marketing and e-commerce scaling systems for over 140+ cosmetic brands, skincare laboratories, organic haircare startups, and luxury beauty labels across India, the US, the UK, and the Middle East.
+              Since 2013, <strong><a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a></strong> has engineered high-velocity digital marketing and e-commerce scaling systems for over 140+ cosmetic brands, skincare laboratories, organic haircare startups, and luxury beauty labels across India, the US, the UK, and the Middle East.
             </p>
             <p>
               Our battle-tested beauty marketing architecture combines hyper-converting User-Generated Content (UGC) video ads, Google Performance Max and Shopping campaigns, E-commerce SEO capturing non-branded search demand, automated WhatsApp cart recovery funnels, and repeat-purchase replenishment workflows. We transform your cosmetic brand into a high-margin, scalable market leader.
@@ -1830,7 +1830,7 @@
       <div class="container">
         <div class="kdm-why-header">
           <span class="kdm-why-badge"><i class="fa fa-shield"></i> INDUSTRY LEADERSHIP &amp; EXPERT TRUST</span>
-          <h2 class="kdm-why-title">Why Beauty Brands Choose <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
+          <h2 class="kdm-why-title">Why Beauty Brands Choose <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>?</h2>
           <p class="kdm-why-subtitle">
             We understand cosmetics consumer psychology, skincare formulation storytelling, UGC video dynamics, and high-margin D2C e-commerce unit economics.
           </p>
@@ -2171,7 +2171,7 @@
         <div class="kdm-yoga-experts-header">
           <span class="kdm-yoga-experts-badge"><i class="fa fa-users"></i> LEADERSHIP &amp; EXPERT TEAM</span>
           <h2 class="kdm-yoga-experts-title">About the Experts <span>Behind Your Campaigns</span></h2>
-          <p class="kdm-yoga-experts-subtitle">Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="Default.aspx" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
+          <p class="kdm-yoga-experts-subtitle">Direct leadership from industry veterans with 13+ years of specialized digital marketing, lead generation, and growth experience at <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link-dark">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="kdm-yoga-experts-grid">
@@ -2235,7 +2235,7 @@
         
         <div class="kdm-faq-header-wrapper">
           <h2 class="kdm-faq-main-title">Frequently Asked Questions About <span>Cosmetic Brand Marketing</span></h2>
-          <p class="kdm-faq-main-subtitle">Get clear, transparent answers to common questions about our D2C beauty marketing strategies, ROAS benchmarks, UGC ad creation, and scaling timelines with <a href="Default.aspx" class="kdm-brand-link">King of Digital Marketing</a>.</p>
+          <p class="kdm-faq-main-subtitle">Get clear, transparent answers to common questions about our D2C beauty marketing strategies, ROAS benchmarks, UGC ad creation, and scaling timelines with <a href="https://www.kingofdigitalmarketing.com/" class="kdm-brand-link">King of Digital Marketing</a>.</p>
         </div>
 
         <div class="row">
