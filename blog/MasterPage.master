@@ -152,7 +152,7 @@
 		<link rel="stylesheet" href="css/skins/default.css">
 		<link rel="stylesheet" href="css/info.css?v=12.0">
 		<!-- Component & Custom CSS -->
-		<link rel="stylesheet" href="../css/kdm-global-search.css?v=1.1">
+		<link rel="stylesheet" href="../css/kdm-global-search.css?v=1.2">
 		<link rel="stylesheet" href="../css/kdm-mega-menu-v2.css?v=20.0">
 		<link rel="stylesheet" href="css/carousel.css">
 		<link rel="stylesheet" href="css/packages.css">
