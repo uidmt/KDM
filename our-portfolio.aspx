@@ -6,6 +6,13 @@
             content="SEO Portfolio, SMO Portfolio, PPC portfolio, Website Design Portfolio, Web Development Portfolio, Content Writing Portfolio, SEO Packages portfolio">
         <meta name="description"
             content="KDM is having top clients of Digital Marketing Services, Check SEO Portfolio, SMO Portfolio, PPC portfolio, Web Design Portfolio, Contact for best Online promotion Services in India">
+        <link rel="canonical" href="https://www.kingofdigitalmarketing.com/our-portfolio.aspx" />
+        <meta name="robots" content="index, follow" />
+        <meta property="og:title" content="SEO Services Portfolio, SMO PPC Web Designing Content Writing Portfolio" />
+        <meta property="og:description" content="KDM is having top clients of Digital Marketing Services, Check SEO Portfolio, SMO Portfolio, PPC portfolio, Web Design Portfolio, Contact for best Online promotion Services in India" />
+        <meta property="og:url" content="https://www.kingofdigitalmarketing.com/our-portfolio.aspx" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.kingofdigitalmarketing.com/images/logo.webp" />
         <meta name="Author" content="King of Digital Marketing">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link href="Digital%20Marketing%20Program_files/style.css" rel="stylesheet">
