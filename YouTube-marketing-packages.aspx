@@ -1977,7 +1977,6 @@
 
 
       <script src="js/kdm-faq.js"></script>
-  </asp:Content>
   <svg width="56" height="56" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
     <rect width="60" height="60" rx="14" fill="url(#num_grad_d3)" />
     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
@@ -1995,12 +1994,6 @@
     <p class="kdm-offer-dark-value">Get 20% OFF</p>
     <h5 class="kdm-offer-dark-sub">On 12-Month YouTube Package</h5>
     <h5 class="kdm-offer-dark-desc">Scale your subscribers & brand reach all year while saving BIG!</h5>
-  </div>
-  </div>
-  </div>
-  </div>
-  </div>
-  </div>
   </section>
 
   <!-- Bootstrap JS -->
@@ -2015,4 +2008,5 @@
 
 
     <script src="js/kdm-faq.js"></script>
-    </asp:Content>
+    </div>
+</asp:Content>

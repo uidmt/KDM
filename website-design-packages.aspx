@@ -23,8 +23,6 @@
     <link rel="stylesheet" href="css/images.css">
     <script src="js/kdm-packages.js"></script>
     <script src="js/kdm-faq.js"></script>
-    </div>
-    </div>
   </asp:Content>
   <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
     <div role="main" class="main">
@@ -2203,7 +2201,6 @@ background:rgba(0,0,0,0.7);z-index:10000;justify-content:center;align-items:cent
 
     <script src="js/kdm-packages.js"></script>
     <script src="js/kdm-faq.js"></script>
-  </asp:Content>
   <rect width="60" height="60" rx="14" fill="url(#num_grad_d3)" />
   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
     transform="translate(18, 14)" fill="#F59E0B" stroke="white" stroke-width="1.5" />
@@ -2220,11 +2217,6 @@ background:rgba(0,0,0,0.7);z-index:10000;justify-content:center;align-items:cent
     <p class="kdm-offer-dark-value">Get 20% OFF</p>
     <h5 class="kdm-offer-dark-sub">On Full Online Store Package</h5>
     <h5 class="kdm-offer-dark-desc">Launch your complete online store & save maximum!</h5>
-  </div>
-  </div>
-  </div>
-  </div>
-  </div>
   </div>
   </section>
 
